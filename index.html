@@ -2,20 +2,27 @@
 <html lang="de" data-theme="dark">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#101a25"><title>Linguamania 2.0 – Wissen in Worte fassen</title>
+<meta name="theme-color" content="#111a24"><title>Linguamania 3.0 – Wissen in Worte fassen</title>
 <style>
-:root{color-scheme:dark;--bg:#101822;--panel:#172330;--panel2:#1d2c3b;--line:#334657;--ink:#f2f6f7;--muted:#a9bac8;--accent:#51dfc2;--accentInk:#102e2a;--soft:#21423f;--gold:#ffcf80;--bad:#ff9a9a;--shadow:0 12px 30px #0002}
-[data-theme=light]{color-scheme:light;--bg:#edf3f4;--panel:#fff;--panel2:#f0f5f6;--line:#d6e0e4;--ink:#1d303e;--muted:#526874;--accent:#16816f;--accentInk:#fff;--soft:#def0ec;--gold:#98610a;--bad:#a62f43;--shadow:0 8px 26px #203b4710}
-*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:15px;line-height:1.55} button,input,select,textarea{font:inherit} button,select{cursor:pointer} button{color:inherit} button:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px} button:disabled{opacity:.5;cursor:not-allowed} a{color:var(--accent)} h1,h2,h3,p{margin:0} h1{font-size:clamp(26px,4vw,39px);line-height:1.12;letter-spacing:-.045em} h2{font-size:22px;letter-spacing:-.025em} h3{font-size:17px} small,.muted{color:var(--muted)} .muted{font-size:13px} .wrap{max-width:1380px;margin:auto;padding:0 28px}.shell{display:grid;grid-template-columns:235px minmax(0,1fr);min-height:100vh}.sidebar{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;border-right:1px solid var(--line);padding:26px 18px;gap:26px;background:var(--panel)}.brand{display:flex;gap:11px;align-items:center;text-align:left;background:none;border:0;padding:0}.logo{width:43px;height:43px;border-radius:13px;background:var(--accent);color:var(--accentInk);display:grid;place-items:center;font-size:24px;font-weight:900;letter-spacing:-.13em;padding-right:3px}.brand strong{font-size:19px;letter-spacing:-.06em;display:block;line-height:1}.brand small{font-size:11px}.nav{display:grid;gap:7px}.nav button{display:flex;gap:11px;align-items:center;text-align:left;border:0;background:none;color:var(--muted);padding:11px 12px;border-radius:9px;font-weight:650}.nav button.active{background:var(--soft);color:var(--accent)}.nav button:hover{background:var(--panel2)}.sidebottom{margin-top:auto;display:grid;gap:10px}.top{min-height:79px;display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line)}.stats{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.stat{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:8px 13px;font-size:13px;font-weight:700;white-space:nowrap}.stat.xp{color:var(--gold)}.stat.streak{color:var(--accent)}.avatar{width:38px;height:38px;display:grid;place-items:center;background:var(--soft);color:var(--accent);border-radius:12px;font-weight:800}.main{padding-top:27px;padding-bottom:58px}.section{margin-top:27px}.section-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}.hero{background:linear-gradient(112deg,#183d3b,#15313c 72%);color:#f4fffe;padding:clamp(22px,4vw,37px);border:1px solid #3a7069;position:relative;overflow:hidden;border-radius:20px;min-height:244px;display:flex;align-items:center;box-shadow:var(--shadow)}.hero:after,.hero:before{content:"";position:absolute;border:1px solid #71dfc437;border-radius:50%;width:310px;height:310px;right:-71px;top:-115px}.hero:after{width:240px;height:240px;right:-25px;top:-60px;box-shadow:0 0 0 29px #67d8c213,0 0 0 58px #67d8c20a}.hero-content{max-width:570px;position:relative;z-index:1}.hero p{color:#ceedeb;margin:12px 0 19px;max-width:485px}.hero-tag{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.11em;color:#8ef0d9;margin-bottom:10px}.primary,.secondary,.ghost,.chip{border:0;border-radius:10px;padding:11px 17px;font-weight:750;transition:background .15s,transform .15s}.primary{background:var(--accent);color:var(--accentInk)}.hero .primary{color:#102e2a;background:#51dfc2}.primary:hover{filter:brightness(.93)}.secondary{background:var(--panel2);border:1px solid var(--line)}.secondary:hover,.ghost:hover{background:var(--soft)}.ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}.small{padding:7px 11px;font-size:13px}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.space{justify-content:space-between}.grid{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr))}.mode,.world,.panel{background:var(--panel);border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow)}.panel{padding:19px}.mode,.world{text-align:left;padding:17px;display:flex;flex-direction:column;gap:8px;min-height:138px;transition:transform .15s,border .15s}.mode:hover,.world:hover{transform:translateY(-2px);border-color:var(--accent)}.mode.active,.world.active{border:2px solid var(--accent);background:var(--soft)}.tile-icon{font-size:22px;line-height:1;width:42px;height:42px;border-radius:11px;display:grid;place-items:center;background:var(--tone,#23483f);color:#fff;font-weight:800}.mode h3,.world h3{line-height:1.2}.mode p,.world p{font-size:13px;color:var(--muted);line-height:1.4}.tile-bottom{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--accent);font-weight:700}.world{min-height:110px}.world-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.world .tile-icon{width:36px;height:36px;font-size:18px}.bar{height:8px;background:var(--panel2);border-radius:9px;overflow:hidden}.bar>span{display:block;height:100%;background:var(--accent);border-radius:9px;transition:width .3s}.daily{display:flex;gap:15px;align-items:center;flex-wrap:wrap}.daily>div:nth-child(2){flex:1;min-width:160px}.daily p{color:var(--muted);font-size:13px}.formrow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.field{display:grid;gap:6px;color:var(--muted);font-size:13px;font-weight:650} select,textarea,input[type=text]{width:100%;border:1px solid var(--line);border-radius:10px;background:var(--panel2);color:var(--ink);padding:12px} textarea{resize:vertical;min-height:155px;line-height:1.65} .wide{width:100%}.session{max-width:830px;margin:0 auto}.taskhead{display:flex;justify-content:space-between;gap:10px;align-items:center}.task-panel{padding:clamp(18px,4vw,31px);margin-top:16px}.context{padding:15px 17px;background:var(--panel2);border-left:3px solid var(--accent);border-radius:9px;margin:12px 0 17px}.context p{font-size:15px}.question{font-size:clamp(20px,3vw,27px);line-height:1.32;font-weight:740;letter-spacing:-.025em;margin:18px 0 12px}.label{font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}.seg{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.chip{padding:7px 11px;background:var(--panel2);border:1px solid var(--line);font-size:13px}.chip.active{background:var(--soft);border-color:var(--accent);color:var(--accent)}.help{background:var(--soft);border:1px solid var(--line);border-radius:11px;padding:13px;margin:8px 0 15px}.word{display:inline-block;padding:5px 9px;border-radius:7px;background:var(--panel);border:1px solid var(--line);margin:3px 4px 3px 0;font-size:13px}.answer-row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.options{display:grid;gap:9px;margin:15px 0}.option{display:flex;gap:11px;text-align:left;align-items:center;padding:13px;border:1px solid var(--line);background:var(--panel2);border-radius:10px}.option:hover{border-color:var(--accent)}.option.correct{background:var(--soft);border-color:var(--accent)}.option.wrong{border-color:var(--bad);color:var(--bad)}.option span:first-child{width:25px;height:25px;display:grid;place-items:center;border:1px solid var(--line);border-radius:6px;font-weight:700;flex-shrink:0}.feedback{background:var(--panel2);border:1px solid var(--line);padding:16px;border-radius:11px;margin:16px 0}.feedback h3{color:var(--accent)}.feedback p{margin:7px 0}.checklist{display:grid;gap:8px;margin:12px 0}.checklist label{display:flex;align-items:start;gap:9px;cursor:pointer}.checklist input{accent-color:var(--accent);margin-top:5px;width:16px;height:16px;flex-shrink:0}.puzzle{min-height:66px;background:var(--panel2);border:1px dashed var(--line);padding:12px;border-radius:10px;display:flex;gap:7px;flex-wrap:wrap;align-items:center}.piece{border:1px solid var(--line);background:var(--panel);padding:9px 11px;border-radius:8px;font-weight:650;text-align:left}.piece:hover{border-color:var(--accent)}.chart{margin:14px 0;display:grid;gap:8px}.chartrow{display:grid;grid-template-columns:62px minmax(0,1fr) 68px;gap:10px;align-items:center;font-size:13px}.chartbar{height:24px;border-radius:5px;background:var(--panel2);overflow:hidden}.chartbar span{display:block;height:100%;background:var(--accent);border-radius:5px}.recording{display:grid;gap:10px;justify-items:center;padding:22px;background:var(--panel2);border-radius:12px}.timer{font-size:36px;font-weight:800;font-variant-numeric:tabular-nums}.recording audio{max-width:100%}.result{padding:36px;text-align:center}.result .big{font-size:52px;font-weight:900;color:var(--accent);line-height:1.1;margin:7px 0}.result .row{justify-content:center}.table{width:100%;border-collapse:collapse;font-size:14px}.table th,.table td{text-align:left;border-bottom:1px solid var(--line);padding:10px 6px}.table th{color:var(--muted);font-size:12px}.notice{font-size:12px;color:var(--muted);line-height:1.45}.error{color:var(--bad);font-size:13px}.mobile-nav{display:none}.hide{display:none!important}.toast{position:fixed;bottom:18px;right:18px;max-width:calc(100% - 36px);padding:10px 17px;background:var(--panel);border:1px solid var(--accent);border-radius:11px;box-shadow:var(--shadow);z-index:9}.empty{padding:26px;text-align:center;color:var(--muted)}@media(max-width:980px){.shell{grid-template-columns:190px minmax(0,1fr)}.sidebar{padding:22px 12px}.wrap{padding:0 19px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:220px}.brand strong{font-size:17px}}@media(max-width:700px){.shell{display:block}.sidebar{display:none}.mobile-nav{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;background:var(--panel);border-top:1px solid var(--line);padding:5px 5px max(5px,env(safe-area-inset-bottom));justify-content:space-around}.mobile-nav button{background:none;border:0;font-size:11px;color:var(--muted);font-weight:700;display:grid;justify-items:center;gap:0;min-width:56px;padding:5px}.mobile-nav button span{font-size:21px}.mobile-nav button.active{color:var(--accent)}.wrap{padding:0 14px}.top{min-height:64px}.top .breadcrumb{font-size:12px}.stat{font-size:11px;padding:6px 8px}.stats{gap:5px}.avatar{display:none}.main{padding-top:17px;padding-bottom:100px}.hero{padding:24px 18px}.grid{gap:9px}.mode,.world{padding:13px;min-height:132px}.mode h3,.world h3{font-size:16px}.world{min-height:100px}.formrow{grid-template-columns:1fr}.section-title h2{font-size:20px}.panel{padding:14px}.task-panel{padding:16px}.chartrow{grid-template-columns:50px 1fr 57px}.hero:before,.hero:after{opacity:.4}}@media(max-width:380px){.grid{grid-template-columns:1fr}.top .breadcrumb{display:none}}
-
-.hero-secondary{background:#ffffff12;border:1px solid #a8d7ce80;color:#f4fffe;padding:10px 16px;border-radius:10px;font-weight:750}.hero-secondary:hover{background:#ffffff24}.mission-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.mission-panel{display:grid;gap:12px}.mission-mix,.mission-steps{display:flex;gap:4px;height:7px}.mission-mix span,.mission-steps span{border-radius:8px}.mix-closed,.dot-closed{background:var(--accent)}.mix-open,.dot-open{background:#b18ed8}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}.mission-steps span{flex:1;background:var(--line)}.mission-steps span.complete.step-closed,.mission-steps span.current.step-closed{background:var(--accent)}.mission-steps span.complete.step-open,.mission-steps span.current.step-open{background:#b18ed8}.mission-steps span.current{outline:2px solid var(--ink);outline-offset:2px}.training-tabs .chip{flex:1;padding:13px}.option.chosen{border:2px solid var(--accent);background:var(--soft)}.option:disabled,.piece:disabled,.word-choice:disabled{opacity:1;cursor:default}.option.correct{outline:1px solid var(--accent)}.incorrect-feedback h3{color:var(--bad)}.word-choice{cursor:pointer;color:var(--ink)}.word-choice:hover{border-color:var(--accent)}.text-puzzle{display:grid;grid-template-columns:1fr;align-items:stretch}.text-puzzle .piece{text-align:left;line-height:1.55}.order-index{display:inline-block;color:var(--accent);font-weight:850;margin-right:5px}.result-stats{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:15px 0}.result-stats>div{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px 20px;min-width:170px}.result-stats strong{font-size:23px;display:block}.result-stats small{display:block}.review-item{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}.review-item summary{cursor:pointer}.review-item p{margin:8px 0}.option>span:first-child{flex-shrink:0}.option>span:nth-child(2){min-width:0;overflow-wrap:anywhere}.taskhead strong{text-align:center;line-height:1.2}.piece{overflow-wrap:anywhere;max-width:100%}.world.active,.mode.active{outline:0}.mode{min-height:145px}.tile-bottom span:first-child{max-width:90%;overflow-wrap:anywhere}.mission-panel .row:first-child>div{min-width:120px}.mode .tile-bottom{font-size:11px}@media(max-width:850px){.mission-grid{grid-template-columns:1fr}}@media(max-width:700px){.mission-panel .row:first-child .secondary{width:100%}.taskhead{flex-wrap:wrap}.taskhead strong{flex:1}.mission-panel .row.space{gap:4px;font-size:12px}.result-stats>div{min-width:125px;padding:10px 13px}.training-tabs .chip{font-size:12px;padding:10px 8px}.text-puzzle .piece{font-size:14px}.mode{min-height:150px}.hero .row .hero-secondary{padding:10px}.top .breadcrumb strong{font-size:14px}}
+:root{color-scheme:dark;--bg:#101820;--panel:#192633;--panel2:#223342;--text:#f2f6f7;--muted:#a9bdcb;--line:#354c5e;--accent:#65dfbd;--accentink:#112c27;--soft:#214640;--gold:#ffcf77;--bad:#ff9da7;--badbg:#512f3b;--shadow:0 12px 32px #0002;--nav:#14202b;--purple:#bda3ee}
+[data-theme=light]{color-scheme:light;--bg:#eef3f1;--panel:#fff;--panel2:#edf3f4;--text:#1b303a;--muted:#566d76;--line:#d1dee1;--accent:#147c68;--accentink:#fff;--soft:#daf1e9;--gold:#925607;--bad:#a62e44;--badbg:#fce5e9;--shadow:0 8px 26px #1c425411;--nav:#fff;--purple:#7654af}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:95px}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.53 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;color:inherit}button:disabled{cursor:default}button:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,5vw,47px);line-height:1.04;letter-spacing:-.048em}h2{font-size:clamp(19px,3vw,24px);letter-spacing:-.025em;line-height:1.25}h3{font-size:16px;line-height:1.25}.muted,small{color:var(--muted);font-size:13px}.caption{font-size:12px;color:var(--muted);line-height:1.5}.label{font-size:11px;letter-spacing:.085em;text-transform:uppercase;font-weight:800;color:var(--muted)}.shell{max-width:1160px;margin:auto;padding:0 24px}.barhead{position:sticky;top:0;z-index:10;background:var(--nav);border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}.header{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:77px}.brand{border:0;background:none;display:flex;gap:9px;align-items:center;padding:0;text-align:left}.brand-mark{background:var(--accent);color:var(--accentink);height:40px;width:40px;display:grid;place-items:center;border-radius:12px;font-size:25px;font-weight:900;letter-spacing:-.12em;padding-right:3px;box-shadow:0 3px 0 #0002}.brand strong{display:block;font-size:21px;letter-spacing:-.06em;line-height:1}.brand small{font-size:11px}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.spread{justify-content:space-between}.stats{display:flex;align-items:center;gap:7px}.stat{display:flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--panel);padding:7px 11px;border-radius:10px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap;font-size:13px}.stat.xp,.stat.coin{color:var(--gold)}.stat.flame{color:var(--accent)}.nav{display:flex;gap:6px;justify-content:center}.nav button{background:transparent;border:0;border-bottom:3px solid transparent;color:var(--muted);font-weight:700;padding:10px 12px;font-size:14px}.nav button.active{border-color:var(--accent);color:var(--accent)}.nav button:hover{color:var(--text)}.mobile-nav{display:none}.main{padding-top:27px;padding-bottom:70px}.section{margin-top:24px}.section-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}.primary,.secondary,.ghost,.chip{font-weight:790;border-radius:11px;padding:11px 16px;display:inline-flex;align-items:center;justify-content:center;gap:7px;line-height:1.3;text-align:center;border:1px solid transparent;transition:transform .12s,filter .12s,background .12s}.primary{background:var(--accent);color:var(--accentink);box-shadow:0 3px 0 #0002}.primary:hover:not(:disabled){filter:brightness(.94);transform:translateY(-1px)}.secondary{background:var(--panel2);border-color:var(--line)}.secondary:hover:not(:disabled),.ghost:hover:not(:disabled){background:var(--soft)}.ghost{background:transparent;border-color:var(--line);color:var(--muted)}.small{padding:7px 10px;font-size:12px}.primary:disabled,.secondary:disabled,.ghost:disabled,.chip:disabled{opacity:.42}.wide{width:100%}.hero{background:linear-gradient(112deg,#183e39,#153544 72%,#142c3d);border:1px solid #406a66;color:#f5fff9;border-radius:22px;position:relative;overflow:hidden;padding:clamp(21px,4vw,36px);min-height:230px;display:flex;align-items:center;box-shadow:var(--shadow)}.hero-content{max-width:640px;position:relative;z-index:1}.hero .label{color:#86e8ca}.hero h1{margin-top:9px}.hero p{color:#d0ede6;margin:11px 0 17px;max-width:560px}.hero .primary{background:#65dfbd;color:#112c27}.hero .ghost{color:#f2fcff;border-color:#94c4bb80;background:#ffffff0b}.hero:after,.hero:before{content:"";position:absolute;width:292px;height:292px;border-radius:50%;border:1px solid #9df9d831;right:-60px;top:-75px;pointer-events:none}.hero:after{width:220px;height:220px;right:-24px;top:-39px;box-shadow:0 0 0 27px #9df9d811,0 0 0 55px #9df9d809}.hero-badge{position:absolute;right:55px;top:50%;transform:translateY(-50%) rotate(-8deg);width:116px;height:116px;border-radius:28px;background:linear-gradient(135deg,#62e0bb,#359e93);color:#103832;display:grid;place-items:center;font-size:54px;font-weight:900;box-shadow:0 14px 35px #061a2666;border:5px solid #a9f5da66}.hero-badge:after{content:"";position:absolute;border-radius:23px;border:2px solid #1b7a706b;inset:8px}.hero .goals{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:18px}.hero .goal{padding:5px 10px;border:1px solid #a3d8d344;border-radius:7px;font-size:12px;color:#dcf6f4}.path-head{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}.path-progress{width:245px;max-width:100%}.progress{height:8px;background:var(--panel2);border-radius:9px;overflow:hidden}.progress>span{display:block;height:100%;background:var(--accent);border-radius:9px;transition:width .25s}.quick-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.quick{display:grid;gap:10px}.quick .topline{display:flex;align-items:center;gap:11px}.quick .topline>div{flex:1;min-width:0}.quick .tile-icon{background:var(--soft);color:var(--accent)}.tile-icon{width:46px;height:46px;border-radius:13px;flex-shrink:0;display:grid;place-items:center;background:var(--tone,#335e58);color:white;font-size:22px;font-weight:850;box-shadow:0 3px 0 #0002}.daily-meter{display:grid;grid-template-columns:1fr 1fr;gap:12px}.daily-meter .progress{margin-top:5px}.path{display:grid;gap:12px;position:relative}.chapter{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:16px;display:grid;grid-template-columns:minmax(210px,1fr) minmax(0,1.65fr);align-items:center;gap:18px}.chapter-info{display:flex;align-items:center;gap:12px}.chapter-info .tile-icon{width:52px;height:52px;font-size:25px}.chapter-info h3{font-size:17px}.chapter-info p{margin-top:4px;font-size:12px;color:var(--muted)}.nodes{display:grid;grid-template-columns:1fr 1fr;gap:9px}.nodes.single{grid-template-columns:1fr}.node{text-align:left;display:flex;align-items:center;gap:9px;border:1px solid var(--line);background:var(--panel2);border-radius:12px;padding:11px;min-height:70px;transition:border .15s,background .15s;min-width:0}.node>.node-icon{font-size:21px;color:var(--accent);width:31px;height:36px;border-radius:9px;background:var(--soft);display:grid;place-items:center;flex-shrink:0;font-weight:900}.node-info{min-width:0;flex:1}.node-info strong{display:block;line-height:1.25;font-size:13px}.node-info span{font-size:13px;white-space:nowrap;letter-spacing:1px}.node:not(:disabled):hover{border-color:var(--accent)}.node.locked{opacity:.6;background:transparent}.node.locked .node-icon{background:var(--panel2);color:var(--muted)}.node.next{border:2px solid var(--accent);background:var(--soft);box-shadow:0 0 0 3px #68dec418}.node.done .node-icon{color:var(--gold);background:var(--panel)}.stars{color:var(--gold);font-size:17px;letter-spacing:1px;font-weight:800}.stars .off{color:var(--line)}.tag{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:6px;padding:4px 8px;font-size:11px;font-weight:800;color:var(--muted);white-space:nowrap}.tag.good{color:var(--accent);border-color:var(--accent)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.train-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.train-card{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:8px;padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:14px;min-height:116px}.train-card:hover{border-color:var(--accent)}.train-card .tile-icon{height:39px;width:39px;font-size:19px}.train-card p{color:var(--muted);font-size:13px}.train-card .meta{margin-top:auto;color:var(--accent);font-size:12px;font-weight:750}.settings-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:grid;gap:6px;color:var(--muted);font-size:13px;font-weight:700}select,textarea,input[type=text]{width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:11px 12px;min-width:0}textarea{resize:vertical;min-height:145px;line-height:1.6}.accordion{border:1px solid var(--line);border-radius:13px;background:var(--panel);margin-bottom:10px;overflow:hidden}.accordion summary{display:flex;align-items:center;gap:11px;padding:15px;cursor:pointer;font-weight:750;list-style:none}.accordion summary:after{content:"+";margin-left:auto;color:var(--accent);font-size:23px;line-height:1}.accordion[open] summary:after{content:"−"}.accordion .train-grid{padding:0 15px 15px}.session{max-width:820px;margin:auto}.session-top{display:flex;justify-content:space-between;align-items:center;gap:10px}.session-top strong{min-width:0;text-align:center;font-size:14px;line-height:1.25}.session-top .ghost{flex-shrink:0}.session-stat{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:7px 10px;color:var(--gold);font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}.steps{display:flex;height:8px;gap:5px;margin:9px 0 16px}.steps span{background:var(--line);flex:1;border-radius:6px}.steps span.active{outline:2px solid var(--text);outline-offset:2px}.steps span.current-closed,.steps span.success{background:var(--accent)}.steps span.current-open,.steps span.open{background:var(--purple)}.steps span.fail{background:var(--bad)}.task{padding:clamp(17px,4vw,29px)}.task-title{display:flex;align-items:center;gap:11px;margin-bottom:14px}.task-title>div:last-child{flex:1;min-width:0}.task-title strong{font-size:16px}.question{font-size:clamp(19px,3.8vw,25px);line-height:1.36;letter-spacing:-.019em;font-weight:790;margin:17px 0 15px;overflow-wrap:anywhere;white-space:pre-line}.context{background:var(--panel2);border-left:3px solid var(--accent);border-radius:9px;padding:14px 16px;margin:12px 0 17px;line-height:1.6}.context>.label{margin-bottom:5px}.options{display:grid;gap:9px;margin:14px 0}.option{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:13px 15px;line-height:1.45;min-height:52px}.option .letter{width:26px;height:26px;flex-shrink:0;display:grid;place-items:center;border:1px solid var(--line);border-radius:7px;color:var(--muted);font-size:12px;font-weight:820}.option>span:last-child{overflow-wrap:anywhere;min-width:0}.option:not(:disabled):hover{border-color:var(--accent)}.option.selected{border:2px solid var(--accent);background:var(--soft);padding:12px 14px}.option.correct{background:var(--soft);border:2px solid var(--accent);padding:12px 14px}.option.wrong{border:2px solid var(--bad);background:var(--badbg);padding:12px 14px}.option.eliminated{opacity:.35;text-decoration:line-through}.puzzle{border:1px dashed var(--line);background:var(--panel2);border-radius:11px;padding:12px;min-height:66px;display:flex;gap:7px;flex-wrap:wrap;align-items:center}.pieces{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.piece{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-weight:650;max-width:100%;overflow-wrap:anywhere;text-align:left}.piece:not(:disabled):hover{border-color:var(--accent)}.list-pieces{display:grid;grid-template-columns:1fr;align-items:stretch}.wordbank{display:flex;gap:7px;flex-wrap:wrap;margin:8px 0 13px}.word{padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel2);color:var(--text);font-weight:700}.word:not(:disabled):hover{border-color:var(--accent)}.feedback{border:1px solid var(--line);background:var(--panel2);padding:17px;border-radius:12px;margin:16px 0 0}.feedback.good{border-color:var(--accent)}.feedback.bad{border-color:var(--bad)}.feedback.good h3{color:var(--accent)}.feedback.bad h3{color:var(--bad)}.feedback p{margin:7px 0}.feedback .primary{margin-top:12px}.chart{display:grid;gap:8px;margin:10px 0 0}.chart-row{display:grid;grid-template-columns:64px minmax(0,1fr) 92px;align-items:center;gap:10px;font-size:13px}.chart-row strong{font-variant-numeric:tabular-nums;white-space:nowrap}.chart-bar{height:23px;background:var(--panel);border-radius:5px;overflow:hidden}.chart-bar>span{height:100%;display:block;background:var(--accent);border-radius:5px}.seg{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.chip{background:var(--panel2);border-color:var(--line);padding:7px 11px;font-size:13px}.chip.active{background:var(--soft);border-color:var(--accent);color:var(--accent)}.help{padding:12px 15px;background:var(--soft);border:1px solid var(--line);border-radius:11px;margin:10px 0 14px}.help .word{font-size:12px;display:inline-block;margin:3px 3px 3px 0;padding:5px 9px}.checklist{display:grid;gap:8px;margin:11px 0}.checklist label{display:flex;gap:8px;align-items:flex-start;cursor:pointer}.checklist input{accent-color:var(--accent);flex-shrink:0;width:17px;height:17px;margin-top:3px}.error{font-size:13px;color:var(--bad);margin-top:8px}.combo{color:var(--gold);font-weight:850}.result{text-align:center;padding:clamp(22px,6vw,43px)}.result-icon{width:72px;height:72px;border:1px solid #ffd78b88;background:var(--soft);color:var(--gold);border-radius:24px;margin:0 auto 13px;display:grid;place-items:center;font-size:34px}.result .stars{font-size:44px;text-align:center;letter-spacing:8px;margin:13px 0 8px}.result h1{font-size:35px}.result p{margin:9px 0}.score-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:16px 0}.score-cell{padding:13px 8px;background:var(--panel2);border:1px solid var(--line);border-radius:11px}.score-cell strong{display:block;font-size:22px;line-height:1.15;font-variant-numeric:tabular-nums}.score-cell small{font-size:11px;display:block;margin-top:4px}.badge-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.achievement{padding:13px;border:1px solid var(--line);border-radius:12px;background:var(--panel2);display:flex;gap:9px;align-items:center}.achievement .symbol{font-size:24px;min-width:32px;text-align:center;color:var(--gold)}.achievement.locked{opacity:.51}.achievement small{display:block;font-size:11px}.achievement strong{font-size:13px}.record-table{width:100%;border-collapse:collapse;font-size:14px}.record-table th,.record-table td{border-bottom:1px solid var(--line);padding:9px 7px;text-align:left}.record-table th{color:var(--muted);font-size:12px}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:20;background:var(--panel);border:1px solid var(--accent);box-shadow:var(--shadow);border-radius:11px;padding:11px 18px;font-weight:750;max-width:calc(100% - 24px);text-align:center}.hide{display:none!important}.recording{display:grid;gap:10px;justify-items:center;padding:16px;background:var(--panel2);border-radius:12px;margin:12px 0}.recording audio{max-width:100%}.recording .time{font-size:28px;font-weight:850;font-variant-numeric:tabular-nums}.review-item{border-top:1px solid var(--line);padding:11px 0}.review-item summary{font-weight:750;cursor:pointer}.review-item p{margin:7px 0}.end-buttons{justify-content:center;margin-top:17px}.theme-button{background:transparent;border:1px solid var(--line);color:var(--muted);width:37px;height:37px;border-radius:10px;font-size:19px}.footer-note{text-align:center;color:var(--muted);font-size:12px;margin-top:30px}
+@media(min-width:950px){.hero-content{max-width:72%}}@media(max-width:950px){.nav{display:none}.mobile-nav{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:9;background:var(--nav);border-top:1px solid var(--line);padding:6px 6px max(6px,env(safe-area-inset-bottom));justify-content:space-around;gap:6px}.mobile-nav button{background:transparent;border:0;display:grid;gap:0;justify-items:center;align-content:center;color:var(--muted);font-size:11px;font-weight:750;min-width:64px;padding:4px 6px}.mobile-nav button span{font-size:22px;line-height:1.1}.mobile-nav button.active{color:var(--accent)}.main{padding-bottom:100px}.toast{bottom:76px}.hero-badge{display:none}}
+@media(max-width:680px){.shell{padding:0 13px}.header{min-height:62px;gap:7px}.brand-mark{height:34px;width:34px;font-size:22px;border-radius:9px}.brand strong{font-size:17px}.brand small{display:none}.stats{gap:4px}.stat{font-size:11px;padding:6px 7px;gap:3px}.stat .unit{display:none}.theme-button{width:30px;height:31px;font-size:16px}.main{padding-top:14px;padding-bottom:96px}.hero{min-height:initial;padding:23px 17px;border-radius:17px}.hero .row{gap:7px}.hero .primary,.hero .ghost{font-size:13px;padding:10px 12px}.hero .goals{margin-bottom:13px}.hero:before,.hero:after{opacity:.4}.quick-grid{gap:10px;grid-template-columns:1fr}.panel{padding:15px}.chapter{grid-template-columns:1fr;gap:11px;padding:13px}.chapter-info .tile-icon{height:43px;width:43px;font-size:20px}.nodes{gap:7px}.node{padding:9px;min-height:65px;gap:7px}.node>.node-icon{width:27px;height:32px;font-size:17px}.node-info strong{font-size:12px}.node-info span{font-size:12px}.section-head h2{font-size:20px}.path-progress{width:100%}.settings-grid{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.train-grid{gap:8px}.train-card{padding:12px;min-height:112px}.train-card h3{font-size:14px}.train-card p{font-size:12px}.task{padding:16px}.session-top{gap:6px;flex-wrap:wrap}.session-top strong{flex:1}.session-stat{font-size:12px;padding:5px 8px}.option{padding:11px 10px;gap:9px;font-size:14px}.option.selected,.option.correct,.option.wrong{padding:10px 9px}.chart-row{grid-template-columns:53px minmax(0,1fr) 84px;font-size:12px;gap:7px}.steps{gap:4px}.badge-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.achievement{padding:10px;gap:5px}.achievement strong{font-size:12px}.achievement small{font-size:10px}.record-table{font-size:12px}.score-cell strong{font-size:19px}.score-cell small{font-size:10px}.primary,.secondary,.ghost{font-size:14px}.daily-meter{gap:7px}.section{margin-top:18px}}
+@media(max-width:355px){.brand strong{font-size:15px}.stat{padding:5px}.brand-mark{display:none}.train-grid{grid-template-columns:1fr}.node-info strong{font-size:11px}.task-title .tile-icon{width:37px;height:37px;font-size:19px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="shell">
-<aside class="sidebar"><button class="brand" data-nav="home"><span class="logo">L.</span><span><strong>linguamania</strong><small>Wissen in Worte fassen</small></span></button><nav class="nav" id="nav"></nav><div class="sidebottom"><div class="panel"><div class="row space"><strong id="level">Level 1</strong><small id="levelXP">0/300 XP</small></div><div class="bar" style="margin:10px 0"><span id="levelBar"></span></div><small id="rank">Sprachstarter</small></div><button class="ghost wide" data-action="theme">◐ Layout wechseln</button></div></aside>
-<div><header class="top wrap"><div class="breadcrumb"><strong id="pageTitle">Start</strong><div class="muted">Bildungs- und Fachsprache Deutsch</div></div><div class="stats"><div class="stat xp" id="xpStat">★ 0 XP</div><div class="stat streak" id="streakStat">⚡ 0 Tage</div><button class="avatar" data-nav="profile" aria-label="Profil öffnen">L</button><button class="ghost small" data-action="theme" aria-label="Helles oder dunkles Layout">◐</button></div></header><main id="app" class="main wrap"></main></div>
-</div><nav id="mobileNav" class="mobile-nav"></nav><div id="toast" class="toast hide" role="status"></div>
+<header class="barhead"><div class="shell header">
+<button class="brand" data-nav="home"><span class="brand-mark">L.</span><span><strong>linguamania</strong><small>Wissen in Worte fassen</small></span></button>
+<nav id="nav" class="nav" aria-label="Hauptnavigation"></nav>
+<div class="stats"><div class="stat xp" id="xpStat" title="Erfahrungspunkte">★ 0 <span class="unit">XP</span></div><div class="stat coin" id="coinStat" title="Linguacoins">◈ 0</div><div class="stat flame" id="streakStat" title="Tage in Folge">⚡ 0</div><button class="theme-button" data-act="theme" aria-label="Layout wechseln" title="Layout wechseln">◐</button></div>
+</div></header>
+<main id="app" class="shell main"><div class="panel">Linguamania wird geladen …</div></main>
+<nav id="mobileNav" class="mobile-nav" aria-label="Mobile Navigation"></nav>
+<div class="toast hide" id="toast" role="status" aria-live="polite"></div>
+<noscript><div class="shell panel">Aktiviere JavaScript in deinem Browser, um Linguamania zu spielen.</div></noscript>
 <script>
 "use strict";
 const worlds=[
@@ -332,214 +339,721 @@ charts.forEach((ch,chartIndex)=>{
  cm("c-chart",ch.w,"Richtig oder falsch? Der Wert bei „"+lo+"“ liegt "+(isTrue?"unter":"über")+" dem Wert bei „"+hi+"“. ",isTrue?"Richtig":"Falsch",[isTrue?"Falsch":"Richtig"],"Bei „"+lo+"“ beträgt der Wert "+display(low)+", bei „"+hi+"“ dagegen "+display(high)+".","",ch.title);C.at(-1).chart=ch.id;C.at(-1).type="judge";
 });
 
-const navs=[["home","⌂","Start"],["worlds","◎","Fachwelten"],["modes","▦","Spielen"],["profile","↗","Fortschritt"],["records","★","Rekorde"]];
-const $=s=>document.querySelector(s), esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const world=id=>worlds.find(x=>x.id===id),mode=id=>modes.find(x=>x.id===id);
-const dateKey=()=>{let d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
-function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function defaults(){return {xp:0,done:0,history:[],counts:{},worldCounts:{},seen:{},streak:0,lastDate:"",dailyDate:"",theme:"dark",help:"2",focus:"all",length:5,closedStats:{},closedTotal:0,closedCorrect:0,mistakes:[]}}
-let data=defaults(), storageOK=true;try{const v=JSON.parse(localStorage.getItem("linguamania.v1")||"null");if(v&&typeof v==="object")data={...data,...v};}catch(e){storageOK=false}
-function save(){try{localStorage.setItem("linguamania.v1",JSON.stringify(data))}catch(e){storageOK=false}}
-let page="home",session=null, current=null,toastTimer, recorder=null, stream=null, audioURL=null, elapsed=0, ticker=null, recordingPending=false, recordingToken=0;
+// Additional authored mini-units. Each unit connects a real subject situation to
+// precise vocabulary, grammar, cohesion, and a model explanation.
+const U=[];
+function unit(w,id,title,term,def,compound,context,question,pieces,follow,last,words,plain,meaningWrong,grammarWrong,connect,prep,nom,ref){
+ U.push({w,id,title,term,def,compound,context,question,pieces:pieces.split("|"),follow,last,words:words.split("|"),plain,meaningWrong,grammarWrong,connect,prep,nom,ref});
+}
+unit("wirtschaft","deck","Deckungsbeitrag","Deckungsbeitrag","Betrag, der nach Abzug der variablen Kosten vom Erlös zur Deckung der Fixkosten beiträgt.","Deckung|Beitrag",
+"Ein Café verkauft einen Snack um 6 Euro. Die variablen Kosten pro Stück betragen 2 Euro.","Erkläre, was der Deckungsbeitrag in dieser Situation aussagt.",
+"Nach Abzug der variablen Kosten|bleiben pro Snack|vier Euro|zur Deckung der Fixkosten.","Dieser Betrag ist der Deckungsbeitrag pro Stück.","Erst wenn die gesamten Fixkosten gedeckt sind, kann aus dem verbleibenden Betrag ein Gewinn entstehen.",
+"variable Kosten|Erlös|Deckungsbeitrag|Fixkosten","Von den sechs Euro bleiben nach den Kosten fürs Stück vier Euro für die übrigen Kosten übrig.",
+["Der Erlös pro Snack beträgt nach Abzug aller Fixkosten vier Euro.","Der Deckungsbeitrag pro Snack entspricht den gesamten Fixkosten des Betriebs."],
+["Nach Abzug der variablen Kosten bleiben pro Snack vier Euro zur Deckung die Fixkosten.","Nach Abzug der variablen Kosten pro Snack bleiben vier Euro zur Deckung der Fixkosten sind."],
+["Die variablen Kosten betragen 2 Euro. ___ verbleiben vom Erlös von 6 Euro vier Euro. (Folge)","Deshalb",["Trotzdem","Zunächst","Obwohl"]],
+["Pro Snack werden die variablen Kosten ___ Erlös abgezogen.","vom",["zum","für den","beim"]],
+["Weil variable Kosten abgezogen werden, verbleiben vier Euro.","Aufgrund des Abzugs der variablen Kosten","verbleiben vier Euro."],
+["„Dieser Betrag“","Die vier Euro pro Snack.",["Der gesamte Erlös von sechs Euro.","Die variablen Kosten von zwei Euro."]]);
+unit("wirtschaft","skonto","Skonto","Skonto","Preisnachlass bei Zahlung innerhalb einer vereinbarten kurzen Frist.","Zahlung|Frist",
+"Eine Rechnung über 500 Euro enthält das Angebot: 2 % Skonto bei Zahlung innerhalb von zehn Tagen.","Erkläre, wie der Preisnachlass zustande kommt und wie viel zu zahlen ist.",
+"Bei fristgerechter Zahlung|verringert sich der Rechnungsbetrag|um zehn Euro|auf 490 Euro.","Dieser Nachlass wird als Skonto bezeichnet.","Wer erst nach der Skontofrist zahlt, muss im Beispiel den ursprünglichen Betrag von 500 Euro entrichten.",
+"fristgerecht|Rechnungsbetrag|Preisnachlass|Skontofrist","Wenn man rechtzeitig bezahlt, kostet die Rechnung zehn Euro weniger, also 490 Euro.",
+["Der Rechnungsbetrag steigt bei fristgerechter Zahlung um zehn Euro.","Der Preisnachlass beträgt 490 Euro und die Zahlung 10 Euro."],
+["Bei fristgerechter Zahlung verringern sich der Rechnungsbetrag um zehn Euro auf 490 Euro.","Bei fristgerechter Zahlung der Rechnungsbetrag verringert sich um zehn Euro auf 490 Euro."],
+["___ innerhalb von zehn Tagen bezahlt wird, kann Skonto abgezogen werden. (Bedingung)","Wenn",["Obwohl","Nachdem","Damit"]],
+["Die Rechnung wird ___ 500 Euro auf 490 Euro reduziert.","von",["um","seit","bei"]],
+["Weil der Kunde innerhalb der Frist zahlt, erhält er einen Nachlass.","Aufgrund der fristgerechten Zahlung","erhält er einen Nachlass."],
+["„Dieser Nachlass“","Die zehn Euro Preisnachlass.",["Der volle Rechnungsbetrag von 500 Euro.","Die Zehn-Tages-Zahlungsfrist."]]);
+unit("wirtschaft","fix","Fixkosten","Fixkosten","Kosten, die innerhalb eines betrachteten Bereichs nicht von der Produktionsmenge abhängen.","Fix|Kosten",
+"Eine Werkstatt zahlt monatlich 800 Euro Miete, unabhängig davon, ob sie zehn oder zwanzig Aufträge bearbeitet.","Erkläre, weshalb die Miete zu den Fixkosten zählt.",
+"Bei unterschiedlicher Auftragszahl|bleibt die monatliche|Miete der Werkstatt|gleich hoch.","Diese mengenunabhängigen Kosten werden als Fixkosten bezeichnet.","Verteilt man sie auf mehr Aufträge, sinkt der rechnerische Fixkostenanteil pro Auftrag.",
+"mengenunabhängig|Fixkosten|Auftragszahl|Anteil","Egal, wie viele Aufträge reinkommen, die Miete bleibt gleich.",
+["Die monatliche Miete erhöht sich mit jedem zusätzlichen Auftrag.","Der Fixkostenanteil pro Auftrag ist bei zehn Aufträgen gleich hoch wie bei zwanzig."],
+["Bei unterschiedlicher Auftragszahl bleibt die monatlichen Miete der Werkstatt gleich hoch.","Bei unterschiedlicher Auftragszahl die monatliche Miete der Werkstatt gleich hoch bleibt."],
+["Die Anzahl der Aufträge ändert sich, ___ bleibt die Miete gleich. (Gegensatz)","dennoch",["deshalb","danach","folglich"]],
+["Die Miete hängt hier nicht ___ der Auftragszahl ab.","von",["an","um","zu"]],
+["Weil die Auftragszahl steigt, sinkt der Fixkostenanteil pro Auftrag.","Aufgrund der höheren Auftragszahl","sinkt der Fixkostenanteil pro Auftrag."],
+["„Diese mengenunabhängigen Kosten“","Die gleichbleibende monatliche Miete.",["Die Erlöse aus den Aufträgen.","Die Anzahl der Aufträge."]]);
+unit("wirtschaft","brutto","Brutto und Netto","Nettopreis","Preis ohne Umsatzsteuer.","Netto|Preis",
+"Ein Produkt kostet netto 100 Euro. Dazu kommen im Beispiel 20 % Umsatzsteuer.","Erkläre den Unterschied zwischen Netto- und Bruttopreis.",
+"Zum Nettopreis von 100 Euro|werden zwanzig Euro|Umsatzsteuer|hinzugerechnet.","Durch diese Hinzurechnung ergibt sich ein Bruttopreis von 120 Euro.","Der Nettopreis bezeichnet dagegen den Preis ohne Umsatzsteuer.",
+"Nettopreis|Bruttopreis|Umsatzsteuer|hinzurechnen","Auf die 100 Euro kommen noch 20 Euro Steuer dazu.",
+["Die Umsatzsteuer beträgt 120 Euro und der Bruttopreis 20 Euro.","Vom Nettopreis werden 20 Euro Umsatzsteuer abgezogen."],
+["Zum Nettopreis von 100 Euro wird zwanzig Euro Umsatzsteuer hinzugerechnet.","Zum Nettopreis von 100 Euro werden zwanzig Euro Umsatzsteuer hinzurechnen."],
+["Zum Nettopreis kommen 20 Euro Umsatzsteuer hinzu. ___ beträgt der Bruttopreis 120 Euro. (Folge)","Folglich",["Dennoch","Davor","Obwohl"]],
+["Der Bruttopreis setzt sich ___ dem Nettopreis und der Umsatzsteuer zusammen.","aus",["über","für","seit"]],
+["Weil die Umsatzsteuer hinzugerechnet wird, ergibt sich der Bruttopreis.","Aufgrund der Hinzurechnung der Umsatzsteuer","ergibt sich der Bruttopreis."],
+["„diese Hinzurechnung“","Das Hinzurechnen von 20 Euro Umsatzsteuer.",["Den Abzug des Bruttopreises.","Den ursprünglichen Nettopreis allein."]]);
+unit("geo","vers","Hochwasser","Versickerung","Eindringen von Wasser in den Boden.","Hoch|Wasser",
+"Nach starkem Regen sammelt sich auf einem asphaltierten Parkplatz viel Wasser. Auf einer Wiese versickert ein Teil des Regens im Boden.","Erkläre, warum versiegelte Flächen zu einem stärkeren Oberflächenabfluss beitragen können.",
+"Auf versiegelten Flächen|kann das Regenwasser|nur eingeschränkt|im Boden versickern.","Dadurch fließt mehr Wasser oberirdisch ab.","Dieser verstärkte Oberflächenabfluss kann bei Starkregen die Hochwassergefahr erhöhen.",
+"versiegelt|versickern|Oberflächenabfluss|Hochwassergefahr","Auf Asphalt kann das Regenwasser schlechter in die Erde hinein.",
+["Auf asphaltierten Flächen versickert Regenwasser grundsätzlich schneller als auf Wiesen.","Versiegelte Flächen speichern Regenwasser immer vollständig im Boden."],
+["Auf versiegelten Flächen können das Regenwasser nur eingeschränkt im Boden versickern.","Auf versiegelten Flächen das Regenwasser kann nur eingeschränkt im Boden versickern."],
+["Der Boden ist versiegelt. ___ fließt bei Starkregen mehr Wasser oberirdisch ab. (Folge)","Deshalb",["Trotzdem","Bevor","Hingegen"]],
+["Regenwasser dringt ___ den Boden ein.","in",["bei","seit","um"]],
+["Weil der Boden versiegelt ist, versickert weniger Regenwasser.","Aufgrund der Bodenversiegelung","versickert weniger Regenwasser."],
+["„Dadurch“","Durch die eingeschränkte Versickerung auf versiegelten Flächen.",["Durch einen Rückgang des Niederschlags.","Durch eine geringere Hochwassergefahr."]]);
+unit("geo","glets","Gletscher","Gletscherschmelze","Abschmelzen von Gletschereis.","Gletscher|Schmelze",
+"Ein Gebirgsgletscher verliert im Sommer mehr Eis, als durch Schneefall im Winter neu gebildet wird.","Erkläre, wie eine negative Massenbilanz den Gletscher verändert.",
+"Bei einer negativen Massenbilanz|verliert der Gletscher|im betrachteten Zeitraum|mehr Masse, als er hinzugewinnt.","Dieser Masseverlust kann zu einer Abnahme seines Eisvolumens führen.","Hält die Entwicklung an, kann sich der Gletscher langfristig zurückziehen.",
+"Massenbilanz|Masseverlust|Eisvolumen|zurückziehen","Insgesamt kommt weniger Eis dazu, als wegschmilzt.",
+["Der Gletscher gewinnt mehr Masse hinzu, als er verliert.","Die Eismasse bleibt bei negativer Massenbilanz zwangsläufig gleich."],
+["Bei einer negativen Massenbilanz verlieren der Gletscher im betrachteten Zeitraum mehr Masse, als er hinzugewinnt.","Bei einer negative Massenbilanz verliert der Gletscher mehr Masse, als er hinzugewinnt."],
+["___ der Masseverlust dauerhaft größer als der Massegewinn ist, kann der Gletscher schrumpfen. (Bedingung)","Wenn",["Obwohl","Nachdem","Damit"]],
+["Der Gletscher verliert ___ Masse.","an",["auf","mit","zu"]],
+["Weil die Massenbilanz negativ ist, nimmt die Eismasse ab.","Aufgrund der negativen Massenbilanz","nimmt die Eismasse ab."],
+["„Dieser Masseverlust“","Der größere Verlust an Masse als der Zuwachs.",["Der Schneefall im Winter allein.","Die Länge des Sommers allein."]]);
+unit("geo","bevo","Bevölkerungsdichte","Bevölkerungsdichte","Anzahl der Einwohnerinnen und Einwohner bezogen auf eine Flächeneinheit.","Bevölkerung|Dichte",
+"Gemeinde A hat 12.000 Einwohner auf 20 km², Gemeinde B 6.000 Einwohner auf 20 km².","Erkläre, warum die Bevölkerungsdichte in Gemeinde A höher ist.",
+"Bei gleicher Fläche|hat Gemeinde A|doppelt so viele Einwohner|wie Gemeinde B.","Dieses Verhältnis spiegelt sich auch in der Bevölkerungsdichte wider.","Sie beträgt in A 600 und in B 300 Einwohner pro Quadratkilometer.",
+"Bevölkerungsdichte|Fläche|Verhältnis|Quadratkilometer","Beide Gemeinden sind gleich groß, aber in A wohnen doppelt so viele Menschen.",
+["Gemeinde A besitzt bei gleicher Einwohnerzahl doppelt so viel Fläche.","Die Bevölkerungsdichte ist in beiden Gemeinden gleich."],
+["Bei gleicher Fläche haben Gemeinde A doppelt so viele Einwohner wie Gemeinde B.","Bei gleicher Fläche Gemeinde A hat doppelt so viele Einwohner wie Gemeinde B."],
+["Die Fläche ist gleich groß, ___ hat A mehr Einwohner. (Gegensatz)","hingegen",["deshalb","folglich","zunächst"]],
+["Die Bevölkerungsdichte wird ___ Einwohnern pro Quadratkilometer angegeben.","in",["seit","zu","gegen"]],
+["Weil Gemeinde A bei gleicher Fläche mehr Einwohner hat, ist ihre Bevölkerungsdichte höher.","Aufgrund der höheren Einwohnerzahl bei gleicher Fläche","ist ihre Bevölkerungsdichte höher."],
+["„Dieses Verhältnis“","Das Verhältnis von doppelt so vielen Einwohnern bei gleicher Fläche.",["Das Verhältnis der Temperaturen.","Die Fläche von Gemeinde A allein."]]);
+unit("geo","landn","Landnutzung","Landnutzung","Art und Weise, wie der Mensch Flächen nutzt.","Land|Nutzung",
+"Eine Gemeinde wandelt eine Ackerfläche in ein Wohngebiet um. Dabei werden Straßen und Häuser gebaut.","Erkläre, wie sich die Landnutzung verändert und welche Folge das haben kann.",
+"Durch den Bau von Wohnhäusern|wird die bisher landwirtschaftlich|genutzte Fläche|zu einem Siedlungsgebiet.","Diese Nutzungsänderung verringert die landwirtschaftlich verfügbare Fläche.","Zudem kann durch versiegelte Straßen die Versickerung von Regenwasser eingeschränkt werden.",
+"Landnutzung|Siedlungsgebiet|Nutzungsänderung|Flächenversiegelung","Wo vorher ein Feld war, entsteht jetzt ein Wohngebiet.",
+["Durch die Bebauung entsteht eine größere landwirtschaftliche Nutzfläche.","Der Acker bleibt nach der Errichtung der Wohnhäuser unverändert genutzt."],
+["Durch den Bau von Wohnhäuser wird die bisher landwirtschaftlich genutzte Fläche zu einem Siedlungsgebiet.","Durch den Bau von Wohnhäusern werden die bisher landwirtschaftlich genutzte Fläche zu einem Siedlungsgebiet."],
+["Die Ackerfläche wird bebaut. ___ steht sie nicht mehr für den Ackerbau zur Verfügung. (Folge)","Dadurch",["Davor","Dennoch","Während"]],
+["Die Ackerfläche wird ___ ein Siedlungsgebiet umgewandelt.","in",["mit","seit","für"]],
+["Weil Wohnhäuser gebaut werden, ändert sich die Landnutzung.","Aufgrund der Bebauung","ändert sich die Landnutzung."],
+["„Diese Nutzungsänderung“","Die Umwandlung einer Ackerfläche in ein Wohngebiet.",["Der Anbau von Getreide.","Die unveränderte landwirtschaftliche Nutzung."]]);
+unit("natur","dichte","Dichte","Dichte","Masse pro Volumeneinheit.","Masse|Verhältnis",
+"Zwei gleich große Würfel bestehen aus verschiedenen Materialien. Würfel A wiegt 80 g und Würfel B 40 g.","Erkläre, weshalb Würfel A die größere Dichte besitzt.",
+"Bei gleichem Volumen|besitzt Würfel A|die doppelte Masse|von Würfel B.","Dieses Massenverhältnis erklärt den Unterschied in der Dichte.","Die Dichte ergibt sich, indem man die Masse durch das Volumen dividiert.",
+"Masse|Volumen|Dichte|Verhältnis","Beide Würfel sind gleich groß, aber A wiegt doppelt so viel wie B.",
+["Würfel A hat bei gleicher Masse ein doppelt so großes Volumen.","Würfel A besitzt bei gleichem Volumen die halbe Masse von B."],
+["Bei gleichem Volumen besitzen Würfel A die doppelte Masse von Würfel B.","Bei gleichem Volumen Würfel A die doppelte Masse von Würfel B besitzt."],
+["Die Würfel haben das gleiche Volumen, ___ unterscheiden sich ihre Massen. (Gegensatz)","jedoch",["folglich","deshalb","zunächst"]],
+["Zur Berechnung der Dichte dividiert man die Masse ___ das Volumen.","durch",["mit","um","auf"]],
+["Weil Würfel A bei gleichem Volumen eine größere Masse besitzt, hat er eine höhere Dichte.","Aufgrund seiner größeren Masse bei gleichem Volumen","hat Würfel A eine höhere Dichte."],
+["„Dieses Massenverhältnis“","Die doppelte Masse von Würfel A bei gleichem Volumen.",["Die gleiche Masse beider Würfel.","Das Volumen von Würfel B allein."]]);
+unit("natur","strom","Stromkreis","Stromkreis","Geschlossener leitender Weg, in dem elektrischer Strom fließen kann.","Strom|Kreis",
+"Eine Batterie ist über zwei Leitungen mit einer Lampe verbunden. Ein Schalter unterbricht oder schließt den Stromkreis.","Erkläre, warum die Lampe nur bei geschlossenem Stromkreis leuchtet.",
+"Bei geschlossenem Schalter|besteht ein ununterbrochener|leitender Weg|für den elektrischen Strom.","Über diesen Weg kann elektrischer Strom durch die Lampe fließen.","Wird der Schalter geöffnet, ist der Stromkreis unterbrochen und die Lampe erlischt.",
+"Stromkreis|Leitung|unterbrechen|geschlossen","Wenn der Schalter zu ist, kann der Strom durch die Leitungen zur Lampe fließen.",
+["Bei geöffnetem Schalter ist der leitende Weg ununterbrochen.","Die Lampe leuchtet, obwohl die einzige Verbindung zur Batterie getrennt ist."],
+["Bei geschlossenem Schalter bestehen ein ununterbrochener leitender Weg für den elektrischen Strom.","Bei geschlossenem Schalter ein ununterbrochener leitender Weg für den elektrischen Strom besteht."],
+["___ der Schalter geschlossen ist, kann Strom durch die Lampe fließen. (Bedingung)","Wenn",["Obwohl","Nachdem","Damit"]],
+["Elektrischer Strom fließt ___ die angeschlossene Lampe.","durch",["an","seit","auf"]],
+["Weil der Schalter geschlossen ist, kann Strom fließen.","Aufgrund des geschlossenen Stromkreises","kann Strom fließen."],
+["„diesen Weg“","Den ununterbrochenen leitenden Weg des Stromkreises.",["Den geöffneten Schalter allein.","Die Unterbrechung des Stromkreises."]]);
+unit("natur","keim","Keimung","Keimung","Beginn der Entwicklung einer Pflanze aus einem Samen.","Samen|Schale",
+"Zwei Samen liegen bei geeigneter Temperatur auf Watte. Nur einer erhält Wasser.","Erkläre, weshalb Wasser bei der Keimung entscheidend ist.",
+"Für die Keimung|benötigt der Samen|unter anderem|ausreichend Wasser.","Diese Wasseraufnahme ermöglicht unter geeigneten Bedingungen den Beginn von Stoffwechselprozessen.","Ohne ausreichendes Wasser kann der Samen in der Regel nicht keimen.",
+"Keimung|Wasseraufnahme|Stoffwechselprozess|Bedingung","Damit der Samen keimen kann, braucht er genug Wasser.",
+["Wasser ist für die Keimung von Samen grundsätzlich ohne Bedeutung.","Ausschließlich die Temperatur bestimmt, ob ein Samen keimt."],
+["Für die Keimung benötigen der Samen unter anderem ausreichend Wasser.","Für die Keimung der Samen benötigt unter anderem ausreichend Wasser."],
+["Der Samen nimmt Wasser auf. ___ können bei geeigneter Temperatur Stoffwechselprozesse beginnen. (Folge)","Dadurch",["Dennoch","Davor","Obwohl"]],
+["Der Samen nimmt Wasser ___ seiner Umgebung auf.","aus",["auf","seit","zu"]],
+["Weil der Samen Wasser aufnimmt, können bei geeigneten Bedingungen Stoffwechselprozesse beginnen.","Aufgrund der Wasseraufnahme","können bei geeigneten Bedingungen Stoffwechselprozesse beginnen."],
+["„Diese Wasseraufnahme“","Die Aufnahme von ausreichend Wasser durch den Samen.",["Die Temperatur allein.","Die Abgabe von Wasser durch den Samen."]]);
+unit("natur","schall","Schall","Schallausbreitung","Ausbreitung mechanischer Schwingungen in einem Medium.","Schall|Ausbreitung",
+"Eine Stimmgabel schwingt. Die Luftteilchen in ihrer Umgebung werden in Schwingung versetzt.","Erkläre, wie sich Schall in der Luft ausbreitet.",
+"Durch die Schwingung der Stimmgabel|werden die umgebenden Luftteilchen|in Schwingung|versetzt.","Diese Schwingungen werden über benachbarte Teilchen weitergegeben.","Auf diese Weise kann sich die Schallwelle bis zu unserem Ohr ausbreiten.",
+"Schwingung|Luftteilchen|Schallwelle|Ausbreitung","Die Stimmgabel schwingt und bringt dabei die Luftteilchen in Bewegung.",
+["Die Schallwelle entsteht ausschließlich durch Lichtstrahlen.","Bei der Schallausbreitung werden alle Luftteilchen dauerhaft bis zum Ohr transportiert."],
+["Durch die Schwingung der Stimmgabel wird die umgebenden Luftteilchen in Schwingung versetzt.","Durch die Schwingung der Stimmgabel werden die umgebenden Luftteilchen in Schwingung versetzen."],
+["Die Luftteilchen werden in Schwingung versetzt. ___ kann sich die Schallwelle ausbreiten. (Folge)","Dadurch",["Trotzdem","Davor","Während"]],
+["Schall breitet sich ___ der Luft aus.","in",["seit","zu","für"]],
+["Weil die Stimmgabel schwingt, werden Luftteilchen angeregt.","Aufgrund der Schwingung der Stimmgabel","werden Luftteilchen angeregt."],
+["„Diese Schwingungen“","Die Schwingungen der angeregten Luftteilchen.",["Die Bewegung unseres Ohres allein.","Die Lichtwellen in der Umgebung."]]);
+unit("geschichte","wahlrecht","Wahlrecht","Wahlrecht","Recht, an einer Wahl teilzunehmen oder sich wählen zu lassen.","Wahl|Recht",
+"Bei einer Wahl dürfen alle Personen abstimmen, die die gesetzlich festgelegten Voraussetzungen erfüllen.","Erkläre, weshalb das Wahlrecht die politische Mitbestimmung ermöglicht.",
+"Durch die Teilnahme an einer Wahl|können Wahlberechtigte|politische Entscheidungen|mitbeeinflussen.","Diese Form der Mitbestimmung ist ein wesentliches Merkmal demokratischer Verfahren.","Sie setzt unter anderem voraus, dass die Stimmabgabe frei erfolgt.",
+"Wahlberechtigte|Stimmabgabe|Mitbestimmung|frei","Wer wählen darf, kann durch seine Stimme bei politischen Entscheidungen mitreden.",
+["Wahlberechtigte bestimmen unabhängig von ihrer Stimme allein das gesamte Wahlergebnis.","Wahlen schließen die Mitbestimmung der Wahlberechtigten aus."],
+["Durch die Teilnahme an einer Wahl können Wahlberechtigte politische Entscheidungen mitbeeinflusst.","Durch die Teilnahme an einer Wahl Wahlberechtigte können politische Entscheidungen mitbeeinflussen."],
+["Wahlberechtigte geben ihre Stimmen ab. ___ wirken sie an der politischen Willensbildung mit. (Folge)","Dadurch",["Davor","Dennoch","Während"]],
+["Viele Menschen nehmen ___ einer Wahl teil.","an",["bei","seit","um"]],
+["Weil Menschen an Wahlen teilnehmen, können sie politisch mitbestimmen.","Aufgrund der Teilnahme an Wahlen","können Menschen politisch mitbestimmen."],
+["„Diese Form der Mitbestimmung“","Die Mitwirkung an politischen Entscheidungen durch Wahlen.",["Die Ernennung ohne Wahl.","Das vollständige Fehlen jeder Stimmabgabe."]]);
+unit("geschichte","quellen","Quellenkritik","Quellenkritik","Methodische Prüfung historischer Quellen hinsichtlich Herkunft, Kontext und Aussagekraft.","Quellen|Kritik",
+"Zwei Zeitungsberichte aus demselben Jahr schildern ein Ereignis unterschiedlich. Einer stammt von einer politisch beteiligten Person.","Erkläre, welche Bedeutung die Urheberschaft für die Beurteilung einer Quelle hat.",
+"Bei der Beurteilung einer Quelle|muss man unter anderem|die Perspektive ihrer Urheberin|berücksichtigen.","Diese Perspektive kann die Auswahl und Darstellung der Informationen beeinflussen.","Durch den Vergleich mit weiteren Quellen lässt sich die Aussage besser einordnen.",
+"Urheberschaft|Perspektive|Quellenkritik|Vergleich","Man muss darauf achten, wer den Bericht geschrieben hat und aus welcher Sicht.",
+["Bei der Quellenkritik ist nur die Länge der Quelle entscheidend.","Die Perspektive der Schreibenden hat grundsätzlich keinen Einfluss auf einen Bericht."],
+["Bei der Beurteilung einer Quelle muss man unter anderem die Perspektive ihrer Urheberin berücksichtigt.","Bei der Beurteilung einer Quelle man muss unter anderem die Perspektive ihrer Urheberin berücksichtigen."],
+["___ beide Berichte dasselbe Ereignis behandeln, können ihre Darstellungen abweichen. (Gegensatz)","Obwohl",["Weil","Damit","Sobald"]],
+["Historikerinnen vergleichen eine Darstellung ___ weiteren Quellen.","mit",["um","seit","auf"]],
+["Weil die Urheberin eine bestimmte Perspektive hat, kann ihre Darstellung geprägt sein.","Aufgrund der Perspektive der Urheberin","kann ihre Darstellung geprägt sein."],
+["„Diese Perspektive“","Die Sichtweise der Urheberin der Quelle.",["Die Länge des Zeitungsartikels.","Die Anzahl der Zeitungsberichte."]]);
+unit("geschichte","arbeits","Arbeitsteilung","Arbeitsteilung","Aufteilung einer Aufgabe oder Produktion auf verschiedene Personen beziehungsweise Arbeitsschritte.","Arbeit|Teilung",
+"In einer Manufaktur fertigt eine Person die Rohteile, eine andere setzt sie zusammen und eine dritte prüft die Qualität.","Erkläre, wie Arbeitsteilung die Produktion verändern kann.",
+"Durch die Aufteilung der Produktion|übernehmen die Beschäftigten|jeweils einen bestimmten|Arbeitsschritt.","Diese Spezialisierung kann Abläufe beschleunigen, weil einzelne Tätigkeiten häufiger ausgeführt werden.","Gleichzeitig sind die Arbeitsschritte stärker voneinander abhängig.",
+"Arbeitsteilung|Spezialisierung|Ablauf|abhängig","Bei der Herstellung macht jede Person einen bestimmten Teil der Arbeit.",
+["Bei der Arbeitsteilung stellt jede Person unabhängig das gesamte Produkt fertig.","Die Arbeitsschritte werden bei Arbeitsteilung grundsätzlich voneinander unabhängig."],
+["Durch die Aufteilung der Produktion übernimmt die Beschäftigten jeweils einen bestimmten Arbeitsschritt.","Durch die Aufteilung der Produktion die Beschäftigten übernehmen jeweils einen bestimmten Arbeitsschritt."],
+["Die Beschäftigten spezialisieren sich. ___ können einzelne Abläufe schneller werden. (Folge)","Dadurch",["Davor","Dennoch","Obwohl"]],
+["Die Produktion wird ___ mehrere Arbeitsschritte aufgeteilt.","in",["seit","zu","gegen"]],
+["Weil die Arbeit aufgeteilt wird, können sich die Beschäftigten spezialisieren.","Aufgrund der Arbeitsteilung","können sich die Beschäftigten spezialisieren."],
+["„Diese Spezialisierung“","Die Übernahme jeweils eines bestimmten Arbeitsschritts.",["Die Herstellung des gesamten Produkts durch jede Person.","Die Kontrolle aller Ergebnisse allein."]]);
+unit("geschichte","mehr","Mehrheitsentscheidung","Mehrheitsentscheidung","Entscheidung, bei der eine festgelegte Mehrheit der abgegebenen oder maßgeblichen Stimmen ausschlaggebend ist.","Mehrheit|Entscheidung",
+"In der Klasse stimmen 16 Personen für eine Klassenfahrt und 9 dagegen. Es gilt bei dieser Abstimmung die einfache Mehrheit.","Erkläre, wie das Ergebnis zustande kommt und was es für die Minderheit bedeutet.",
+"Bei der einfachen Mehrheit|hat der Vorschlag|mit den meisten Stimmen|in dieser Abstimmung gewonnen.","Dieser Mehrheitsbeschluss gilt in der vereinbarten Abstimmung auch für die Minderheit.","Die Interessen der neun Personen, die dagegen gestimmt haben, sollten dennoch berücksichtigt werden.",
+"Mehrheit|Minderheit|Stimmen|Beschluss","Es gewinnt der Vorschlag, für den in dieser Abstimmung mehr Leute stimmen.",
+["Der Vorschlag mit neun Stimmen gewinnt gegen den mit sechzehn Stimmen.","Die Entscheidung kommt unabhängig von den abgegebenen Stimmen zustande."],
+["Bei der einfachen Mehrheit haben der Vorschlag mit den meisten Stimmen in dieser Abstimmung gewonnen.","Bei der einfachen Mehrheit hat der Vorschlag mit den meisten Stimmen in dieser Abstimmung gewinnen."],
+["Die Mehrheit entscheidet, ___ sollen die Interessen der Minderheit berücksichtigt werden. (Gegensatz)","dennoch",["deshalb","folglich","zunächst"]],
+["16 Personen stimmen ___ den Vorschlag.","für",["um","seit","aus"]],
+["Weil mehr Personen für den Vorschlag stimmten, wurde er angenommen.","Aufgrund der Stimmenmehrheit","wurde der Vorschlag angenommen."],
+["„Dieser Mehrheitsbeschluss“","Die Annahme des Vorschlags mit den meisten Stimmen.",["Die Gegenstimme jeder einzelnen Person.","Die nicht durchgeführte Abstimmung."]]);
+
+unit("mathe","dreieck","Dreiecksfläche","Flächeninhalt","Maß für die Größe einer Fläche.","Fläche|Inhalt",
+"Ein Dreieck hat eine Grundseite von 8 cm und eine zugehörige Höhe von 5 cm.","Erkläre den Rechenweg für den Flächeninhalt des Dreiecks.",
+"Zur Berechnung des Flächeninhalts|multipliziere ich die Grundseite|mit der zugehörigen Höhe|und dividiere durch zwei.","Dieser Rechenweg berücksichtigt, dass ein Dreieck die Hälfte eines Parallelogramms gleicher Grundseite und Höhe einnimmt.","Das Ergebnis beträgt hier 20 Quadratzentimeter.",
+"Grundseite|Höhe|multiplizieren|Flächeninhalt","Ich nehme acht mal fünf und teile das Ganze durch zwei.",
+["Der Flächeninhalt wird durch die Summe von Grundseite und Höhe berechnet.","Man multipliziert die Grundseite mit der Höhe und verdoppelt das Ergebnis."],
+["Zur Berechnung des Flächeninhalts multiplizieren ich die Grundseite mit der zugehörigen Höhe und dividiere durch zwei.","Zur Berechnung des Flächeninhalts ich multipliziere die Grundseite mit der zugehörigen Höhe und dividiere durch zwei."],
+["Zuerst multipliziere ich Grundseite und Höhe. ___ dividiere ich das Ergebnis durch zwei. (Abfolge)","Anschließend",["Dennoch","Hingegen","Obwohl"]],
+["Ich multipliziere die Grundseite ___ der zugehörigen Höhe.","mit",["durch","um","seit"]],
+["Weil das Produkt durch zwei dividiert wird, ergibt sich die Dreiecksfläche.","Aufgrund der Halbierung des Produkts","ergibt sich die Dreiecksfläche."],
+["„Dieser Rechenweg“","Die Multiplikation von Grundseite und Höhe mit anschließender Halbierung.",["Die Addition der beiden Seitenlängen.","Die Verdoppelung der Grundseite."]]);
+unit("mathe","anteil","Prozentpunkte","Prozentpunkt","Einheit für die absolute Differenz zwischen zwei Prozentangaben.","Prozent|Punkt",
+"Eine Teilnahmequote steigt von 40 % auf 50 %. Die Veränderung kann in Prozentpunkten oder relativ in Prozent beschrieben werden.","Erkläre den Unterschied zwischen einer Änderung um Prozentpunkte und einer relativen Prozentänderung.",
+"Die Teilnahmequote erhöht sich|von 40 auf 50 Prozent|und steigt somit|um zehn Prozentpunkte.","Diese Differenz beschreibt die absolute Änderung der Quote.","Bezogen auf den Ausgangswert von 40 Prozent beträgt die relative Zunahme 25 Prozent.",
+"Prozentpunkt|Ausgangswert|Differenz|relativ","Die Quote ist jetzt 50 statt 40 Prozent, also zehn Punkte höher.",
+["Die Teilnahmequote steigt um zehn Prozent relativ zum Ausgangswert.","Die Quote sinkt um zehn Prozentpunkte."],
+["Die Teilnahmequote erhöhen sich von 40 auf 50 Prozent und steigt somit um zehn Prozentpunkte.","Die Teilnahmequote erhöht sich von 40 auf 50 Prozent und somit um zehn Prozentpunkte steigt."],
+["Die Quote beträgt zunächst 40 Prozent. ___ steigt sie auf 50 Prozent. (Abfolge)","Anschließend",["Obwohl","Dennoch","Hingegen"]],
+["Die Quote steigt ___ zehn Prozentpunkte.","um",["auf","von","seit"]],
+["Weil die Quote von 40 auf 50 Prozent steigt, beträgt die Differenz zehn Prozentpunkte.","Aufgrund des Anstiegs von 40 auf 50 Prozent","beträgt die Differenz zehn Prozentpunkte."],
+["„Diese Differenz“","Die Änderung um zehn Prozentpunkte.",["Die relative Zunahme von 25 Prozent.","Der Ausgangswert von 40 Prozent allein."]]);
+unit("mathe","mass","Maßstab","Maßstab","Verhältnis zwischen einer Länge in einer Darstellung und der entsprechenden Länge in der Wirklichkeit.","Karte|Maßstab",
+"Auf einem Plan im Maßstab 1 : 100 ist eine Wand 4 cm lang.","Erkläre, wie du die tatsächliche Länge der Wand berechnest.",
+"Bei einem Maßstab von 1 zu 100|entsprechen vier Zentimeter|auf dem Plan|400 Zentimetern in der Wirklichkeit.","Dieses Ergebnis erhält man durch Multiplikation mit dem Maßstabsfaktor 100.","Nach der Umrechnung in Meter beträgt die tatsächliche Länge vier Meter.",
+"Maßstab|Maßstabsfaktor|Wirklichkeit|umrechnen","Vier Zentimeter auf dem Plan sind in Wirklichkeit 400 Zentimeter.",
+["Vier Zentimeter auf dem Plan entsprechen 0,04 Zentimetern in der Wirklichkeit.","Der Maßstab bedeutet, dass die gezeichnete Wand 100-mal länger als die tatsächliche Wand ist."],
+["Bei einem Maßstab von 1 zu 100 entspricht vier Zentimeter auf dem Plan 400 Zentimetern in der Wirklichkeit.","Bei einem Maßstab von 1 zu 100 entsprechen vier Zentimeter auf dem Plan 400 Zentimeter in die Wirklichkeit."],
+["Die Planlänge beträgt vier Zentimeter. ___ multipliziere ich sie mit 100. (Abfolge)","Anschließend",["Obwohl","Dennoch","Hingegen"]],
+["Vier Zentimeter auf dem Plan entsprechen ___ diesem Maßstab 400 Zentimetern in der Realität.","bei",["seit","durch","um"]],
+["Weil man die Planlänge mit 100 multipliziert, erhält man die reale Länge.","Aufgrund der Multiplikation mit dem Maßstabsfaktor","erhält man die reale Länge."],
+["„Dieses Ergebnis“","Die tatsächliche Länge von 400 Zentimetern.",["Die Planlänge von vier Zentimetern allein.","Der Faktor 100 allein."]]);
+unit("mathe","median","Median","Median","Mittlerer Wert einer geordneten Datenreihe; bei gerader Anzahl Mittel der beiden mittleren Werte.","Daten|Reihe",
+"Die gemessenen Wartezeiten betragen 2, 4, 5, 6 und 18 Minuten.","Erkläre, warum der Median fünf Minuten beträgt und wie er sich vom arithmetischen Mittel unterscheidet.",
+"In der geordneten Datenreihe|steht der Wert fünf|an der mittleren|Position.","Dieser mittlere Wert ist der Median der fünf Beobachtungen.","Der besonders hohe Wert von 18 Minuten beeinflusst dagegen das arithmetische Mittel, nicht aber den Median.",
+"Median|Datenreihe|Position|arithmetisches Mittel","Wenn man die fünf Zahlen ordnet, steht die fünf genau in der Mitte.",
+["Der Median entspricht hier dem größten Messwert von 18 Minuten.","Der Median wird ermittelt, indem alle fünf Werte addiert und durch fünf dividiert werden."],
+["In der geordneten Datenreihe stehen der Wert fünf an der mittleren Position.","In der geordneten Datenreihe der Wert fünf steht an der mittleren Position."],
+["___ ich die fünf Werte geordnet habe, bestimme ich den mittleren Wert. (Abfolge: erst ordnen)","Nachdem",["Obwohl","Wenn auch","Damit"]],
+["Die fünf Werte werden ___ ihrer Größe geordnet.","nach",["seit","zu","gegen"]],
+["Weil fünf an der mittleren Position steht, ist fünf der Median.","Aufgrund seiner mittleren Position","ist der Wert fünf der Median."],
+["„Dieser mittlere Wert“","Der Wert fünf an der mittleren Position.",["Der größte Wert 18.","Das arithmetische Mittel."]]);
+unit("technik","komp","Dateikompression","Dateikompression","Verkleinerung der Datenmenge einer Datei durch ein Kompressionsverfahren.","Datei|Kompression",
+"Ein Bild benötigt unkomprimiert 12 MB. Nach der Kompression ist die Datei 4 MB groß.","Erkläre, welchen Nutzen die Dateikompression hat.",
+"Durch die Kompression|verringert sich der Speicherbedarf|der Bilddatei|von zwölf auf vier Megabyte.","Diese Verringerung spart Speicherplatz und kann die Übertragung beschleunigen.","Je nach Verfahren kann die ursprüngliche Information vollständig erhalten bleiben oder teilweise verloren gehen.",
+"Kompression|Speicherbedarf|Übertragung|Megabyte","Das Bild braucht nach dem Komprimieren acht Megabyte weniger.",
+["Durch die Kompression wächst die Datei von vier auf zwölf Megabyte.","Die Kompression verringert die Größe der Datei auf acht Megabyte."],
+["Durch die Kompression verringern sich der Speicherbedarf der Bilddatei von zwölf auf vier Megabyte.","Durch die Kompression der Speicherbedarf der Bilddatei verringert sich von zwölf auf vier Megabyte."],
+["Die Datei benötigt nach der Kompression weniger Speicherplatz. ___ kann ihre Übertragung schneller erfolgen. (Folge)","Deshalb",["Dennoch","Davor","Obwohl"]],
+["Die Dateigröße wird ___ acht Megabyte reduziert.","um",["auf","seit","von"]],
+["Weil die Datei komprimiert wird, verringert sich ihr Speicherbedarf.","Aufgrund der Dateikompression","verringert sich der Speicherbedarf."],
+["„Diese Verringerung“","Die Reduktion der Dateigröße von zwölf auf vier Megabyte.",["Die Zunahme der Bildauflösung.","Die Dauer der Übertragung allein."]]);
+unit("technik","backup","Datensicherung","Datensicherung","Erstellung von Kopien, um Daten nach einem Verlust wiederherstellen zu können.","Daten|Sicherung",
+"Eine Nutzerin speichert ihre Dokumente zusätzlich auf einem unabhängigen Datenträger. Die interne Festplatte fällt später aus.","Erkläre, warum eine unabhängige Datensicherung sinnvoll ist.",
+"Durch eine zusätzliche Datensicherung|können wichtige Dokumente|nach einem Ausfall der Festplatte|wiederhergestellt werden.","Diese Wiederherstellung ist möglich, wenn die Sicherung intakt und zugänglich ist.","Deshalb sollten Sicherungskopien regelmäßig erstellt und überprüft werden.",
+"Datensicherung|Sicherungskopie|Ausfall|wiederherstellen","Eine extra Kopie hilft, Dateien zurückzubekommen, wenn die Festplatte kaputtgeht.",
+["Eine Datensicherung macht einen Festplattenausfall technisch unmöglich.","Eine Datensicherung löscht grundsätzlich alle Originaldateien."],
+["Durch eine zusätzliche Datensicherung kann wichtige Dokumente nach einem Ausfall der Festplatte wiederhergestellt werden.","Durch eine zusätzliche Datensicherung können wichtige Dokumente nach einem Ausfall der Festplatte wiederherstellen werden."],
+["___ eine funktionsfähige Sicherung vorliegt, können verlorene Daten wiederhergestellt werden. (Bedingung)","Wenn",["Obwohl","Nachdem","Damit"]],
+["Eine Sicherungskopie wird zusätzlich ___ einem unabhängigen Datenträger gespeichert.","auf",["seit","um","zu"]],
+["Weil eine Sicherungskopie vorhanden ist, können Daten wiederhergestellt werden.","Aufgrund der vorhandenen Sicherungskopie","können Daten wiederhergestellt werden."],
+["„Diese Wiederherstellung“","Das Wiederherstellen der Dokumente nach dem Festplattenausfall.",["Das Löschen aller Dateien.","Das Verhindern jedes technischen Defekts."]]);
+unit("technik","netz","Datenübertragung","Datenübertragung","Übermittlung von Daten von einem Sender zu einem Empfänger.","Daten|Übertragung",
+"Eine große Datei wird von einem Computer zu einem anderen übertragen. Die Verbindung schafft pro Sekunde nur eine bestimmte Datenmenge.","Erkläre, wie die Übertragungsrate die benötigte Zeit beeinflusst.",
+"Bei gleicher Dateigröße|kann eine höhere Übertragungsrate|die benötigte Übertragungszeit|verkürzen.","Dieser Zusammenhang ergibt sich aus der pro Sekunde übermittelten Datenmenge.","Weitere Einflüsse wie Netzschwankungen können die tatsächliche Dauer verändern.",
+"Übertragungsrate|Dateigröße|Übertragungszeit|Datenmenge","Wenn gleich große Dateien schneller übertragen werden, dauert es weniger lang.",
+["Eine höhere Übertragungsrate führt bei gleicher Dateigröße zwangsläufig zu einer längeren Übertragungszeit.","Die Dateigröße verkleinert sich automatisch bei höherer Übertragungsrate."],
+["Bei gleicher Dateigröße können eine höhere Übertragungsrate die benötigte Übertragungszeit verkürzen.","Bei gleicher Dateigröße kann eine höhere Übertragungsrate die benötigte Übertragungszeit verkürzt."],
+["Die Übertragungsrate steigt. ___ kann die Übertragung einer gleich großen Datei kürzer dauern. (Folge)","Daher",["Dennoch","Davor","Obwohl"]],
+["Die Übertragungsrate wird in einer Datenmenge ___ Sekunde angegeben.","pro",["seit","zu","gegen"]],
+["Weil die Übertragungsrate höher ist, kann die Übertragungszeit kürzer sein.","Aufgrund der höheren Übertragungsrate","kann die Übertragungszeit kürzer sein."],
+["„Dieser Zusammenhang“","Die mögliche Verkürzung der Zeit bei höherer Übertragungsrate und gleicher Dateigröße.",["Eine Verkleinerung der Datei allein.","Der Stromverbrauch der Computer allein."]]);
+unit("technik","alg2","Schleife","Programmschleife","Programmstruktur, die einen Anweisungsblock wiederholt ausführt.","Programm|Schleife",
+"Ein Programm soll zehn Messwerte einlesen und jeweils anzeigen. Statt zehn gleicher Befehlsblöcke wird eine Schleife verwendet.","Erkläre, warum eine Schleife den Programmcode vereinfachen kann.",
+"Durch die Verwendung einer Schleife|kann derselbe Anweisungsblock|mehrfach|ausgeführt werden.","Diese Wiederholung erspart das mehrmalige Ausschreiben der gleichen Anweisungen.","Eine Abbruchbedingung legt fest, wann die Wiederholung endet.",
+"Schleife|Anweisungsblock|Wiederholung|Abbruchbedingung","Mit einer Schleife kann das Programm denselben Block mehrmals ausführen.",
+["Eine Schleife führt jede Anweisung zwangsläufig nur einmal aus.","Bei Verwendung einer Schleife muss jeder Befehlsblock zehnmal ausgeschrieben werden."],
+["Durch die Verwendung einer Schleife können derselbe Anweisungsblock mehrfach ausgeführt werden.","Durch die Verwendung einer Schleife kann derselbe Anweisungsblock mehrfach ausgeführen werden."],
+["Der Anweisungsblock soll zehnmal ausgeführt werden. ___ bietet sich eine Schleife an. (Folge)","Daher",["Dennoch","Davor","Während"]],
+["Eine Schleife besteht ___ mindestens einer Anweisung und einer Wiederholungslogik.","aus",["über","um","seit"]],
+["Weil eine Schleife verwendet wird, muss man nicht jeden Befehlsblock einzeln ausschreiben.","Aufgrund der Verwendung einer Schleife","muss man nicht jeden Befehlsblock einzeln ausschreiben."],
+["„Diese Wiederholung“","Die mehrfache Ausführung desselben Anweisungsblocks.",["Die einmalige Eingabe eines Messwertes.","Das vollständige Ausschreiben jedes Blocks."]]);
+// A few compounds contain a linking element. Store the embedded form explicitly.
+const correctedCompounds={deck:"Deckungs|Beitrag",skonto:"Zahlungs|Frist",dichte:"Massen|Verhältnis",mehr:"Mehrheits|Entscheidung",dreieck:"Flächen|Inhalt",mass:"Karten|Maßstab",bevo:"Bevölkerungs|Dichte"};
+U.forEach(u=>{if(correctedCompounds[u.id])u.compound=correctedCompounds[u.id]});
+// Convert the additional mini-units into carefully constrained exercise formats.
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const decap=s=>s.charAt(0).toLowerCase()+s.slice(1);
+const canon=s=>String(s).normalize("NFC").trim().toLocaleLowerCase("de-AT");
+const opByName=Object.fromEntries(ops.map(x=>[x.name,x]));
+U.forEach((u,index)=>{
+  const formal=u.pieces.join(" "),model=formal+" "+u.follow+" "+u.last,topic=u.id;
+  S.push({w:u.w,id:u.id,title:u.title,context:u.context,question:u.question,words:u.words,stem:"Zunächst … . Dadurch / In diesem Fall … . Daraus folgt … .",model,concepts:[],term:u.term,def:u.def,pieces:u.pieces,compare:"Vergleiche die dargestellten Ausgangs- und Folgegrößen, sofern vorhanden.",argument:"Erkläre, weshalb der beschriebene Zusammenhang im Alltag oder im Fach wichtig ist."});
+  const mk=(m,p,a,b,why,ctx=u.context)=>cm(m,u.w,p,a,b,why,ctx,u.title,topic);
+  const target=u.words.find(x=>canon(formal).includes(canon(x))&&!canon(u.plain).includes(canon(x)));
+  // Explicit criterion excludes acceptable colloquial paraphrases from the set of correct answers.
+  if(target)mk("c-register","Welche Formulierung gibt die Situation korrekt wieder und verwendet ausdrücklich den Fachausdruck „"+target+"“?",formal,[u.plain,...u.meaningWrong].filter(x=>x!==formal),"Der Satz verwendet „"+target+"“ und beschreibt den Zusammenhang zutreffend.");
+  else mk("c-register","Wähle die fachsprachliche Formulierung mit der Nominal- oder Präpositionalgruppe „"+u.pieces[0].replace(/[,.]$/,"")+"“.",formal,[u.plain,...u.meaningWrong].filter(x=>x!==formal),"Die gewählte Formulierung passt zum vorgegebenen sprachlichen Merkmal und zur Ausgangssituation.");
+  mk("c-polish","Welche fachsprachliche Fassung bewahrt die Aussage „"+u.plain+"“?",formal,u.meaningWrong,"Die Aussage erhält denselben fachlichen Zusammenhang, statt ihn umzukehren oder eine andere Größe zu nennen.");
+  mk("c-error","Welcher Satz ist vollständig und grammatisch korrekt?",formal,u.grammarWrong,"Achte auf die Übereinstimmung von Subjekt und finitem Verb, die Satzstellung und die Kasusformen. Richtig ist: "+formal);
+  mk("c-connect",u.connect[0],u.connect[1],u.connect[2],"„"+u.connect[1]+"“ drückt den verlangten logischen Zusammenhang aus.");
+  cf(u.w,u.prep[0],u.prep[1],[u.prep[1],...u.prep[2]],"Die fachsprachlich richtige Ergänzung lautet „"+u.prep[1]+"“. "+u.prep[0].replace("___",u.prep[1]),u.context,topic);
+  const [modifier,head]=u.compound.split("|"),word=modifier+decap(head);
+  mk("c-compound","Welches Grundwort steht am Ende des zusammengesetzten Wortes „"+word+"“ und bestimmt sein Genus?",head,[modifier,modifier+decap(head)],"Das rechte Glied „"+head+"“ ist das Grundwort. Es bestimmt das Genus des Kompositums.","");
+  co("c-puzzle",u.w,"Baue den vollständigen Erklärungssatz. Beginne genau mit „"+u.pieces[0]+"“. Der Punkt steht am Ende.",u.pieces,"Der Satz beginnt mit dem vorgegebenen Baustein. Achte auf das finite Verb und die zusammengehörenden Satzglieder.",u.context,u.title,topic);
+  co("c-order",u.w,"Ordne die drei Sätze zu einem zusammenhängenden Text. Beginne mit „"+u.pieces[0]+" …“. Die Verweise im zweiten und dritten Satz helfen dir.",[formal,u.follow,u.last],"Der zweite Satz greift den ersten Sachverhalt auf, der letzte erläutert ihn weiter.",u.context,u.title,topic);
+  mk("c-reference","Lies den folgenden Ausschnitt. Worauf bezieht sich "+u.ref[0]+"?",u.ref[1],u.ref[2],"Der Ausdruck verweist auf: "+u.ref[1],formal+" "+u.follow);
+  const [verbal,nominal,tail]=u.nom;
+  const suffix=nominal.replace(/^Aufgrund /,"");
+  mk("c-nominal","Welche nominale Umformung bewahrt den Zusammenhang? „"+verbal+"“",nominal+" "+tail,["Trotz "+suffix+" "+tail,"Vor "+suffix+" "+tail,"Nach "+suffix+" "+tail],"„Aufgrund“ kennzeichnet die Ursache; die Genitivgruppe fasst den Nebensatz zusammen.","");
+  const opNames=["definieren","erklären","beschreiben","zusammenfassen","schlussfolgern","begründen"],on=opNames[index%opNames.length];
+  const prompt={definieren:"Definiere den Fachbegriff "+u.term+".",erklären:u.question,beschreiben:"Beschreibe die dargestellte Ausgangssituation.",zusammenfassen:"Fasse die wichtigsten Informationen aus der Ausgangssituation in eigenen Worten zusammen.",schlussfolgern:"Leite eine nachvollziehbare Schlussfolgerung aus der Ausgangssituation ab.",begründen:"Begründe, weshalb die dargestellte Aussage zutrifft."}[on];
+  const correct=opByName[on].def;
+  const other=opNames.filter(x=>x!==on);
+  const wrong=[0,1,2].map(n=>opByName[other[(index+n)%other.length]].def);
+  mk("c-operator","Die Arbeitsanweisung lautet: „"+prompt+"“ Welche Leistung wird verlangt?",correct,wrong,"Der Operator „"+on+"“ gibt an, welche sprachliche Handlung im Auftrag gefordert wird.");
+});
+// Fachbegriffe across the complete scenario bank: concept-to-term and a precise definition.
+S.forEach((s,i)=>{
+ const not=S.filter(o=>o.w===s.w&&o.id!==s.id&&o.term!==s.term&&o.def!==s.def);
+ const alternatives=[...new Set(not.map(x=>x.term))].slice(i%Math.max(1,not.length-2),(i%Math.max(1,not.length-2))+3);
+ const dec=[...alternatives,...S.filter(x=>x.w!==s.w).map(x=>x.term)].filter(x=>x!==s.term);
+ cm("c-compound",s.w,"Welcher Fachbegriff passt zu dieser Definition? „"+s.def+"“",s.term,[...new Set(dec)].slice(0,3),"„"+s.term+"“ bezeichnet genau den beschriebenen Sachverhalt.","",s.title,s.id);
+});
+// Additional data sets (four per subject). All are explicitly fictional teaching examples.
+const newCharts=[
+["wirtschaft","a-erl","Erlöse nach Produktgruppe","Tsd. €",["A","B","C","D"],[22,35,18,42]],
+["wirtschaft","a-gew","Monatlicher Gewinn","Tsd. €",["Jan.","Feb.","März","Apr."],[4,9,6,12]],
+["wirtschaft","a-kauf","Kaufpreis eines Warenkorbs","€",["2022","2023","2024","2025"],[100,108,116,122]],
+["wirtschaft","a-rab","Rabatt auf vier Artikel","%",["A","B","C","D"],[10,25,15,40]],
+["geo","a-hit","Temperatur an Messstandorten","°C",["Park","Platz","Ufer","Gasse"],[25,33,27,30]],
+["geo","a-ein","Bevölkerungsdichte in vier Gemeinden","Einw./km²",["A","B","C","D"],[120,300,75,210]],
+["geo","a-fluss","Wasserstand an einer Messstelle","cm",["Mo.","Di.","Mi.","Do.","Fr."],[110,130,185,160,125]],
+["geo","a-ver","Flächenanteil versiegelter Böden","%",["A","B","C","D"],[12,38,25,46]],
+["natur","a-kue","Abkühlung eines Getränks","°C",["0 min","10 min","20 min","30 min"],[85,70,58,50]],
+["natur","a-pfl","Pflanzenhöhe im Versuch","cm",["W1","W2","W3","W4"],[3,7,10,16]],
+["natur","a-vol","Volumen von Flüssigkeiten","ml",["A","B","C","D"],[40,80,65,125]],
+["natur","a-wert","Messwerte bei einer Reaktion","g",["Start","10 s","20 s","30 s"],[50,46,41,38]],
+["geschichte","a-wahl","Wahlbeteiligung – fiktive Gemeinde","%",["W1","W2","W3","W4"],[60,72,65,80]],
+["geschichte","a-stadt","Bevölkerung einer Modellstadt","Tsd.",["1850","1870","1890","1910"],[30,55,90,135]],
+["geschichte","a-vertr","Sitze in einer fiktiven Vertretung","Sitze",["A","B","C","D"],[12,8,6,4]],
+["geschichte","a-bibl","Ausleihen einer Modellbibliothek","Tsd.",["2018","2020","2022","2024"],[14,10,18,23]],
+["mathe","a-mess","Längen von vier Strecken","cm",["A","B","C","D"],[12,24,16,30]],
+["mathe","a-zeit","Lösungsdauer von vier Aufgaben","min",["A","B","C","D"],[3,11,7,15]],
+["mathe","a-proz","Anteil richtig bearbeiteter Aufgaben","%",["Gr. A","Gr. B","Gr. C","Gr. D"],[55,70,85,65]],
+["mathe","a-sum","Leseminuten während einer Woche","min",["Mo.","Di.","Mi.","Do.","Fr."],[25,15,40,30,50]],
+["technik","a-daten","Dateigröße vor/nach Bearbeitung","MB",["Original","A","B","C"],[72,50,24,15]],
+["technik","a-strom","PV-Erzeugung an vier Tagen","kWh",["Mo.","Di.","Mi.","Do."],[14,24,18,31]],
+["technik","a-rate","Übertragungsrate an vier Standorten","Mbit/s",["A","B","C","D"],[35,80,55,110]],
+["technik","a-akku","Akkustand im Tagesverlauf","%",["8 Uhr","12 Uhr","16 Uhr","20 Uhr"],[95,75,50,25]]
+];
+newCharts.forEach((r,i)=>{
+ const [w,id,title,unit,labels,vals]=r,high=Math.max(...vals),low=Math.min(...vals),delta=high-low,hi=labels[vals.indexOf(high)],lo=labels[vals.indexOf(low)],diffUnit=unit==="%"?"Prozentpunkte":unit;
+ const value=v=>v+" "+unit,change=v=>v+" "+diffUnit;
+ const ch={w,id,title,unit,labels,vals,words:["Höchstwert","niedrigster Wert","im Vergleich zu","Differenz"],stem:"Der höchste Wert wird bei … erreicht. Im Vergleich dazu … . Der Unterschied beträgt … .",concepts:[],model:"Bei "+hi+" wird mit "+value(high)+" der höchste Wert angegeben. Bei "+lo+" beträgt der Wert dagegen "+value(low)+". Der Unterschied beträgt "+change(delta)+"."};
+ charts.push(ch);
+ function cq(q,a,b,e,type="choice"){cm("c-chart",w,q,a,b,e,"",title,id);C.at(-1).chart=id;C.at(-1).type=type}
+ let first=vals[0],last=vals.at(-1),d=Math.abs(last-first),dir=last>first?"über":"unter",other=dir==="über"?"unter":"über";
+ if(d>0)cq("Welche Aussage vergleicht den letzten dargestellten Wert mit dem ersten korrekt?","Der letzte Wert liegt um "+change(d)+" "+dir+" dem ersten Wert.",["Der letzte Wert liegt um "+change(d)+" "+other+" dem ersten Wert.","Der letzte Wert liegt um "+change(d+1)+" "+dir+" dem ersten Wert.","Der letzte Wert liegt um "+change(d+3)+" "+dir+" dem ersten Wert."],"Vergleiche "+value(first)+" und "+value(last)+". Der Unterschied beträgt "+change(d)+".");
+ cq("Welche Aussage ist sprachlich und zahlenmäßig korrekt?","Der höchste Wert wird bei "+hi+" mit "+value(high)+" erreicht.",["Der höchste Wert liegt bei "+lo+" mit "+value(low)+".","Bei "+hi+" beträgt der Wert "+value(high+2)+".","Der niedrigste Wert wird bei "+hi+" erreicht."],"Der höchste Wert ist "+value(high)+".");
+ cq("Wie lässt sich der Abstand zwischen Höchst- und Tiefstwert korrekt formulieren?","Der Höchstwert übersteigt den Tiefstwert um "+change(delta)+".",["Der Tiefstwert übersteigt den Höchstwert um "+change(delta)+".","Der Höchstwert übersteigt den Tiefstwert um "+change(delta+2)+".","Der Unterschied beträgt "+change(delta+5)+"."],"Die Differenz ist "+high+" − "+low+" = "+delta+" "+diffUnit+".");
+ const truth=i%2===0;
+ cq("Richtig oder falsch? Der Wert bei "+hi+" ist "+(truth?"höher":"niedriger")+" als der Wert bei "+lo+".",truth?"Richtig":"Falsch",[truth?"Falsch":"Richtig"],"Bei "+hi+" werden "+value(high)+" ausgewiesen, bei "+lo+" "+value(low)+".","judge");
+});
+// Normalize existing prompts and remove one overly ambiguous source item if necessary.
+// ---------- Game design ----------
+const CH=[
+{id:"word",name:"Wortprofi",icon:"Aa",color:"#377e70",desc:"Fachbegriffe, Wortbildung, präzise Ausdrücke",skills:["c-compound","c-register","c-polish"],opens:["define","define","explain"],missions:["Wörter entschlüsseln","Wortmeister"]},
+{id:"sentence",name:"Satzprofi",icon:"▦",color:"#4c6e9a",desc:"Satzstellung, Grammatik, Präpositionen",skills:["c-puzzle","c-error","c-prep"],opens:["sentence","sentence","explain"],missions:["Sätze bauen","Satzmeister"]},
+{id:"link",name:"Spracharchitekt",icon:"⇢",color:"#8c7041",desc:"Konnektoren, Ursachen, Folgen, Nominalstil",skills:["c-connect","c-nominal","c-error"],opens:["explain","link","explain"],missions:["Zusammenhänge verbinden","Erklärmeister"]},
+{id:"text",name:"Textdetektiv",icon:"⌕",color:"#655e99",desc:"Operatoren, Textbezüge, logische Textstruktur",skills:["c-reference","c-order","c-operator"],opens:["summary","explain","summary"],missions:["Texte verstehen","Textmeister"]},
+{id:"data",name:"Datenprofi",icon:"▥",color:"#3f7c92",desc:"Diagramme lesen, Vergleiche korrekt formulieren",skills:["c-chart","c-chart","c-chart","c-prep","c-polish"],opens:["chart","chart","explain"],missions:["Daten in Worte fassen","Diagrammmeister"]},
+{id:"final",name:"Sprachmeister",icon:"♛",color:"#927044",desc:"Alle Sprachkompetenzen miteinander verbinden",skills:closedModes.map(x=>x.id),opens:["define","explain","chart"],missions:["Meisterprüfung"]}
+];
+const QUESTS=CH.flatMap((ch,ci)=>ch.missions.map((name,mi)=>({id:ch.id+"-"+(mi+1),name,chapter:ch.id,chapterIndex:ci,stage:mi,required:mi===1||ch.id==="final"?5:4,opens:ch.opens,skills:mi===1||ch.id==="final"?ch.skills:ch.skills.slice(0,2),icon:mi||ch.id==="final"?"♛":ch.icon,boss:mi===1||ch.id==="final"})));
+const ALL_SKILLS=closedModes.map(m=>m.id);
+function trainingSkills(c){const prior=CH.slice(0,CH.indexOf(c)).flatMap(x=>x.skills);return [...new Set(c.skills)].filter(x=>!prior.includes(x))}
+const NAV=[["home","⌂","Spielpfad"],["training","▦","Training"],["records","★","Rekorde"],["profile","◉","Profil"]];
+const $=s=>document.querySelector(s);
+const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const world=id=>worlds.find(x=>x.id===id);
+const skill=id=>closedModes.find(x=>x.id===id);
+const byId=id=>C.find(x=>x.id===id);
+const unitName=id=>world(id)?.name||"Alle Fachwelten";
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function today(){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function yesterday(){const d=new Date();d.setDate(d.getDate()-1);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+const STORAGE="linguamania.v3";
+function defaults(){return {xp:0,coins:0,total:0,correct:0,closedTotal:0,openTotal:0,stars:{},runs:{},seen:[],mistakes:[],skills:{},best:{},history:[],bestCombo:0,perfect:0,questsFinished:0,daysClaimed:0,streak:0,lastDate:"",day:{date:"",done:0,correct:0,claimed:false},theme:"dark",focus:"all",length:10,help:"2",badges:[]}}
+let data=defaults(),storageOK=true;
+try{let from=JSON.parse(localStorage.getItem(STORAGE)||"null");if(from&&typeof from==="object"){data={...data,...from};if(!Array.isArray(data.seen))data.seen=[];if(!Array.isArray(data.mistakes))data.mistakes=[];if(!Array.isArray(data.badges))data.badges=[];if(!Array.isArray(data.history))data.history=[];if(!data.day||typeof data.day!=="object")data.day=defaults().day;if(!data.stars||typeof data.stars!=="object")data.stars={};if(!data.skills||typeof data.skills!=="object")data.skills={};if(!data.best||typeof data.best!=="object")data.best={};if(!data.runs||typeof data.runs!=="object")data.runs={};if(!world(data.focus))data.focus="all";if(![5,10].includes(data.length))data.length=10;if(!["1","2","3"].includes(data.help))data.help="2"}}
+catch(e){storageOK=false}
+if(!["dark","light"].includes(data.theme))data.theme="dark";
 document.documentElement.dataset.theme=data.theme;
-function toast(message){$("#toast").textContent=message;$("#toast").classList.remove("hide");clearTimeout(toastTimer);toastTimer=setTimeout(()=>$("#toast").classList.add("hide"),3000)}
-function activeStreak(){let d=new Date();d.setDate(d.getDate()-1);const prev=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");return data.lastDate===dateKey()||data.lastDate===prev?data.streak:0}
-function updateTop(){const lv=1+Math.floor(data.xp/300);$("#xpStat").textContent="★ "+data.xp+" XP";$("#streakStat").textContent="⚡ "+activeStreak()+" "+(activeStreak()===1?"Tag":"Tage");$("#level").textContent="Level "+lv;$("#levelXP").textContent=(data.xp%300)+"/300 XP";$("#levelBar").style.width=(data.xp%300)/3+"%";$("#rank").textContent=lv<3?"Sprachstarter":lv<6?"Satzprofi":lv<10?"Erklärprofi":"Sprachmeister";const title={home:"Start",worlds:"Fachwelten",modes:"Spielen",profile:"Mein Fortschritt",records:"Rekorde",play:"Lernmission",result:"Ergebnis"};$("#pageTitle").textContent=title[page];for(const id of ["nav","mobileNav"]){$("#"+id).innerHTML=navs.map(([p,i,t])=>'<button data-nav="'+p+'" class="'+(page===p?"active":"")+'"><span aria-hidden="true">'+i+'</span>'+t+'</button>').join("")}}
-function navigate(p){if(session&&page==="play"&&!confirm("Möchtest du die aktuelle Mission beenden? Abgeschlossene Aufgaben bleiben gespeichert."))return;cleanupAudio();session=null;current=null;page=p;render();window.scrollTo(0,0)}
-function worldTiles(){return worlds.map(w=>'<button class="world '+(data.focus===w.id?"active":"")+'" data-world="'+w.id+'"><span class="tile-icon" style="--tone:'+w.color+'">'+w.icon+'</span><h3>'+esc(w.name)+'</h3><p>'+esc(w.desc)+'</p><div class="tile-bottom"><span>'+C.filter(s=>s.w===w.id).length+' geschlossene Aufgaben</span><span>→</span></div></button>').join("")}
-function selectors(){return '<div class="formrow"><label class="field">Fachwelt<select id="focus"><option value="all">Alle Fachwelten</option>'+worlds.map(w=>'<option value="'+w.id+'" '+(data.focus===w.id?"selected":"")+'>'+esc(w.name)+'</option>').join("")+'</select></label><label class="field">Sprachhilfe zum Start<select id="helpDefault"><option value="1" '+(data.help==="1"?"selected":"")+'>Viel Hilfe – Satzanfänge</option><option value="2" '+(data.help==="2"?"selected":"")+'>Wenig Hilfe – Wortschatz</option><option value="3" '+(data.help==="3"?"selected":"")+'>Ohne Hilfe – selbstständig</option></select></label></div><div class="row"><label class="field" style="flex:1">Aufgaben pro Runde (bis zur verfügbaren Anzahl)<select id="length">'+[3,5,8].map(n=>'<option '+(data.length===n?"selected":"")+' value="'+n+'">'+n+' Aufgaben</option>').join("")+'</select></label></div>'}
-function renderRecords(){let items=[...data.history].sort((a,b)=>b.xp-a.xp).slice(0,15);return '<h1>Persönliche Rekorde</h1><p class="muted" style="margin-top:8px">Deine besten abgeschlossenen Runden nach gesammelten XP.</p><div class="panel section">'+(items.length?'<table class="table"><thead><tr><th>Mission</th><th>Aufgaben</th><th>XP</th><th>Datum</th></tr></thead><tbody>'+items.map(x=>'<tr><td>'+esc(x.name)+(x.closedN?'<small style="display:block">'+x.correct+'/'+x.closedN+' richtig</small>':'')+'</td><td>'+x.n+'</td><td style="color:var(--gold);font-weight:750">'+x.xp+'</td><td>'+esc(x.date)+'</td></tr>').join("")+'</tbody></table>':'<div class="empty">Noch keine abgeschlossene Runde. Spiele deine erste Mission!</div><button class="primary wide" data-start="explain">Zur Erklärarena</button>')+'</div>'}
-function render(){updateTop();$("#app").innerHTML=({home:renderHome,worlds:renderWorlds,modes:renderModes,profile:renderProfile,records:renderRecords,play:renderPlay,result:renderResult}[page])(); bindSelects()}
-function bindSelects(){for(const [id,key] of [["focus","focus"],["helpDefault","help"],["length","length"]]){let el=$("#"+id);if(el){el.value=data[key];el.onchange=()=>{data[key]=key==="length"?Number(el.value):el.value;save();if(key==="focus"&&page==="modes")render()}}}}
-function chartContext(s){return '<div class="context"><div class="label">Fiktive Beispieldaten · '+esc(s.unit)+'</div><h3>'+esc(s.title)+'</h3><div class="chart" role="img" aria-label="'+esc(s.labels.map((l,i)=>l+": "+s.vals[i]+" "+s.unit).join(", "))+'">'+s.labels.map((l,i)=>'<div class="chartrow"><span>'+esc(l)+'</span><div class="chartbar"><span style="width:'+100*s.vals[i]/Math.max(...s.vals)+'%"></span></div><strong>'+s.vals[i]+' '+esc(s.unit)+'</strong></div>').join("")+'</div></div>'}
-function initTask(){cleanupAudio();const {m,s}=session.tasks[session.i];if(isClosed(m)){current=initClosed(m,s);return}let c={m,s,help:data.help,answer:"",phase:["word","operator","sentence"].includes(m)?"warmup":"write",selected:null,feedback:false,model:false,self:[],attempts:0,checked:false,passed:false,order:[],bank:[],spoken:false};
-if(m==="sentence"){c.bank=shuffle(s.pieces.map((v,i)=>({v,i})))}
-if(m==="word"){c.options=shuffle([s,...shuffle(S.filter(o=>o.id!==s.id)).slice(0,3)].map(o=>({v:o.def,correct:o.id===s.id})))}
-if(m==="operator"){c.op=ops[Math.floor(Math.random()*ops.length)];c.options=shuffle([c.op,...shuffle(ops.filter(o=>o!==c.op)).slice(0,3)].map(o=>({v:o.def,correct:o===c.op})))}
-current=c}
-function promptFor(c){const {m,s}=c;if(m==="chart")return "Beschreibe den höchsten und niedrigsten Wert bzw. eine auffällige Entwicklung. Vergleiche mindestens zwei konkrete Werte in ganzen Sätzen.";if(m==="sentence")return "Formuliere die Aussage nun mit eigenen Worten und ergänze mindestens einen erklärenden Satz.";if(m==="word")return "Definiere „"+s.term+"“ in einem ganzen Satz und verwende den Begriff in einem zweiten Satz passend zur Ausgangssituation.";if(m==="operator"){return (c.op.prompt||(c.op.name==="vergleichen"?s.compare:c.op.name==="definieren"?"Definiere den Begriff „"+s.term+"“ und gib ein Beispiel.":["begründen","bewerten"].includes(c.op.name)?s.argument:s.question))+" Formuliere mindestens zwei vollständige Sätze."}if(m==="text")return "Gib die wesentlichen Informationen aus dem Text in eigenen Worten wieder. "+s.question;if(m==="arg")return s.argument+" Formuliere mindestens drei zusammenhängende Sätze (Position, Grund, Erläuterung oder Gegenargument).";if(m==="write")return s.question+" Verfasse dazu einen Fachtext aus mindestens drei zusammenhängenden Sätzen: Einleitung, Erklärung und Schluss.";return s.question+" Antworte in mindestens zwei vollständigen Sätzen."}
-function modelFor(c){if(c.m==="word"||c.m==="operator"&&c.op.name==="definieren")return "Die Definition von „"+c.s.term+"“ lautet: "+c.s.def+"\nBeispiel für eine fachsprachliche Erklärung: "+c.s.model; if(c.m==="arg"||c.m==="operator"&&["bewerten","begründen"].includes(c.op.name))return argumentModels[c.s.id]||""; if(c.m==="operator"&&c.op.name==="vergleichen")return compareModels[c.s.id]||""; if(c.m==="operator"&&["beschreiben","schlussfolgern","zusammenfassen"].includes(c.op.name))return "";return c.s.model}
-function helpFor(c){if(c.help==="3")return "";let stem=c.s.stem;if(c.m==="arg"||c.m==="operator"&&["begründen","bewerten"].includes(c.op?.name))stem="Meiner Ansicht nach …, weil … . Ein Beispiel dafür ist … . Allerdings sollte man auch … berücksichtigen."; else if(c.m==="word"||c.m==="operator"&&c.op?.name==="definieren")stem="Unter "+c.s.term+" versteht man … . Ein Beispiel dafür ist … .";else if(c.m==="operator"&&c.op?.name==="vergleichen")stem="Während …, … . Im Vergleich dazu … .";else if(c.m==="text")stem="In dem Text geht es um … . Besonders wichtig ist … . Daraus folgt … .";else if(c.m==="write")stem="Das Thema ist … . Ein wichtiger Zusammenhang besteht darin, dass … . Zusammenfassend lässt sich sagen, dass … .";
-return '<div class="help"><div class="label">Sprachlicher Werkzeugkasten</div>'+c.s.words.map(w=>'<span class="word">'+esc(w)+'</span>').join("")+(c.help==="1"?'<p style="margin-top:9px"><strong>Satzanfänge</strong><br>'+esc(stem)+'</p>':'')+'</div>'}
-function minSentences(c){return c.m==="arg"||c.m==="write"?3:2}
-function criteria(c){if(c.m==="arg"||c.m==="operator"&&["begründen","bewerten"].includes(c.op?.name))return ["Ich habe eine klare Position formuliert.","Ich habe einen nachvollziehbaren Grund und eine Erläuterung genannt.","Ich habe vollständige, zusammenhängende Sätze verwendet."];if(c.m==="word"||c.m==="operator"&&c.op?.name==="definieren")return ["Ich habe den Begriff verständlich definiert.","Ich habe ihn korrekt in einem Beispielsatz verwendet.","Meine Sätze sind vollständig."];if(c.m==="chart")return ["Ich habe mindestens zwei konkrete Werte mit Einheit genannt.","Ich habe die Werte verglichen und keine unbelegte Ursache als Tatsache dargestellt.","Ich habe vollständige, zusammenhängende Sätze verwendet."];return ["Ich habe die Frage bzw. den Arbeitsauftrag beantwortet.","Ich habe den fachlichen Zusammenhang verständlich dargestellt.","Ich habe vollständige, zusammenhängende Sätze verwendet."]}
-function wordCount(str){return (str.match(/[\p{L}\p{N}]+(?:[-’'][\p{L}\p{N}]+)*/gu)||[]).length}
-function sentenceCount(str){return str.replace(/\b(z\.\s*B\.|d\.\s*h\.|bzw\.|usw\.|ca\.)/gi,"") .match(/[^.!?]+[.!?]+/g)?.filter(x=>wordCount(x)>=3).length||0}
-function feedbackHTML(c){if(!c.feedback)return "";let ans=c.answer.trim(),wc=wordCount(ans),sc=sentenceCount(ans),min=minSentences(c), clues=c.s.concepts||[], checkConcept=!["arg","word","text","operator"].includes(c.m), hits=checkConcept?clues.filter(g=>g.some(x=>ans.toLowerCase().includes(x))).length:0;let model=modelFor(c);return '<div class="feedback" aria-live="polite"><h3>Formulierungscheck</h3>'+(c.m==="oral"&&c.spoken&&!ans?'<p>Du hast gesprochen oder selbstständig geübt. Nutze die Checkliste und gegebenenfalls die Aufnahme.</p>':'<p>'+wc+' Wörter · '+sc+' mögliche Satzabschnitte. '+(sc<min?'Versuche, mindestens '+min+' vollständige Sätze mit Schlusszeichen zu formulieren.':'Die Anzahl der Satzabschnitte entspricht dem Ziel. Prüfe, ob jeder Abschnitt ein vollständiger Satz ist.')+'</p>'+(checkConcept?'<p>'+hits+' von '+clues.length+' Begriffshinweisen erkannt. Andere passende Formulierungen sind möglich.</p>':'')+'<p class="notice">Der lokale Check erkennt nur Textmerkmale und Begriffshinweise, nicht die tatsächliche fachliche oder grammatische Richtigkeit.</p>')+'<div class="row" style="margin-top:10px"><button class="secondary small" data-action="revise">Antwort überarbeiten</button><button class="secondary small" data-action="model">'+(c.model?"Beispiel ausblenden":model?"Musterantwort ansehen":"Formulierungshilfe ansehen")+'</button></div>'+(c.model?'<div class="context"><div class="label">'+(model?"Mögliche Formulierung":"Struktur für deine Antwort")+'</div><p style="white-space:pre-line">'+esc(model|| (c.op?.name==="vergleichen"?"Während …, … . Gemeinsam ist … . Ein Unterschied besteht darin, dass … .":c.op?.name==="beschreiben"||c.op?.name==="zusammenfassen"?"Der Sachverhalt zeigt … . Besonders auffällig/wichtig ist … .":"Ich vertrete die Auffassung, dass … . Ein Grund dafür ist … . Beispielsweise … . Andererseits … ."))+'</p></div>':'')+'<h3 style="margin-top:16px">Selbstcheck</h3><p class="notice">Vergleiche deine Antwort mit den Kriterien. Bestätige nur, was tatsächlich zutrifft. Die Fachrichtigkeit wird nicht automatisch bewertet.</p><div class="checklist">'+criteria(c).map((t,i)=>'<label><input type="checkbox" data-check="'+i+'" '+(c.self.includes(i)?"checked":"")+'>'+esc(t)+'</label>').join("")+'</div><div class="row"><button class="primary" data-action="finish">Aufgabe abschließen →</button></div><p id="finishError" class="error" role="alert"></p></div>'}
-function renderPlay(){if(isClosed(current.m))return renderClosedPlay();const c=current,{m,s}=c, info=mode(m),worldObj=world(s.w),n=session.i+1;let html='<div class="session"><div class="taskhead"><button class="ghost small" data-nav="modes">← Beenden</button><strong>'+esc(session.name)+'</strong><span style="color:var(--gold);font-weight:800">★ '+session.xp+' XP</span></div><div class="row space" style="margin:13px 0 7px"><span class="muted">Aufgabe '+n+' von '+session.tasks.length+'</span><span class="muted">'+esc(worldObj.name)+'</span></div><div class="mission-steps">'+session.tasks.map((t,i)=>'<span class="'+(isClosed(t.m)?"step-closed":"step-open")+(i<n-1?" complete":i===n-1?" current":"")+'" title="'+(isClosed(t.m)?"Eindeutige Aufgabe":"Produktive Aufgabe")+'"></span>').join("")+'</div><div class="panel task-panel"><div class="row"><span class="tile-icon" style="--tone:'+info.color+'">'+info.icon+'</span><div><strong>'+info.name+'</strong><div class="muted">Produktive Aufgabe · '+esc(s.title)+'</div></div></div>'+(m==="chart"?chartContext(s):'<div class="context"><div class="label">Ausgangssituation</div><p>'+esc(s.context)+'</p></div>');
-if(c.phase==="warmup"){
-if(m==="sentence"){html+='<h2 class="question">Bringe die Satzteile in eine sinnvolle Reihenfolge.</h2><div class="label">Dein Satz · auf Satzteile tippen, um sie zu entfernen</div><div class="puzzle">'+(c.order.length?c.order.map(i=>'<button class="piece" data-remove="'+i+'">'+esc(s.pieces[i])+'</button>').join(""):'<small>Wähle die Satzteile unten.</small>')+'</div><div class="answer-row">'+c.bank.filter(b=>!c.order.includes(b.i)).map(b=>'<button class="piece" data-piece="'+b.i+'">'+esc(b.v)+'</button>').join("")+'</div><div class="row"><button class="primary" data-action="puzzleCheck" '+(c.order.length!==s.pieces.length?"disabled":"")+'>Reihenfolge prüfen</button><button class="secondary" data-action="puzzleReset">Neu ordnen</button></div>'+(c.checked?'<div class="feedback"><p>'+ (c.passed?"Richtig! Jetzt formulierst du selbst.":"Noch nicht die vorgesehene Reihenfolge. Es kann alternative grammatische Lösungen geben. Orientiere dich am Muster.")+'</p><p><strong>Muster:</strong> '+esc(s.pieces.join(" "))+'</p><button class="primary" data-action="toWrite">Jetzt selbst formulieren →</button></div>':'')}
-else{html+='<h2 class="question">'+(m==="word"?'Was bedeutet „'+esc(s.term)+'“?':'Was verlangt der Operator „'+esc(c.op.name)+'“?')+'</h2><div class="options">'+c.options.map((o,i)=>'<button class="option '+(c.selected!==null&&o.correct?"correct":c.selected===i?"wrong":"")+'" data-option="'+i+'" '+(c.selected!==null?"disabled":"")+'><span>'+String.fromCharCode(65+i)+'</span><span>'+esc(o.v)+'</span></button>').join("")+'</div>'+(c.selected!==null?'<div class="feedback"><h3>'+(c.options[c.selected].correct?"Richtig!":"Das ist noch nicht richtig.")+'</h3><p>'+esc(c.options.find(o=>o.correct).v)+'</p><button class="primary" data-action="toWrite">In ganzen Sätzen anwenden →</button></div>':'')}
-}else{
-html+='<h2 class="question">'+esc(promptFor(c))+'</h2><div class="label">Deine Sprachhilfe</div><div class="seg">'+[["1","Viel Hilfe"],["2","Wenig Hilfe"],["3","Ohne Hilfe"]].map(([v,t])=>'<button class="chip '+(c.help===v?"active":"")+'" data-help="'+v+'">'+t+'</button>').join("")+'</div>'+helpFor(c);
-if(m==="oral"){html+='<div class="recording"><div class="timer" id="timer">'+formatTime(elapsed)+'</div><div class="row"><button class="primary" id="recordBtn" data-action="record">'+(recorder&&recorder.state==="recording"?"■ Aufnahme stoppen":"● Aufnahme starten")+'</button><button class="secondary" data-action="spoken">Ohne Aufnahme üben</button></div><div id="audioPlayback">'+(audioURL?'<audio controls src="'+audioURL+'"></audio>':'')+'</div><p id="recordStatus" class="notice">'+(c.spoken?"Gesprochen markiert. Du kannst jetzt den Selbstcheck starten.":"Optional: Die Aufnahme bleibt im Arbeitsspeicher deines Browsers.")+'</p></div><label class="field" style="margin-top:12px">Optional: Notiere deine Erklärung für den Textcheck</label>'}
-else html+='<label class="field" for="answer">Deine Antwort</label>';
-html+='<textarea id="answer" placeholder="Formuliere deine Erklärung in ganzen Sätzen …" '+(m==="oral"?'style="min-height:100px"':'')+'>'+esc(c.answer)+'</textarea><div class="row space"><span id="wordCounter" class="muted">'+wordCount(c.answer)+' Wörter</span><span class="muted">Kein Zeitdruck beim Formulieren</span></div><p id="inputError" class="error" role="alert"></p><div class="row" style="margin-top:12px"><button class="primary" data-action="feedback">'+(c.feedback?"Erneut prüfen":"Antwort prüfen")+'</button></div>'+feedbackHTML(c)
+function save(){try{localStorage.setItem(STORAGE,JSON.stringify(data))}catch(e){storageOK=false}}
+function ensureDay(){if(data.day.date!==today())data.day={date:today(),done:0,correct:0,claimed:false}}
+ensureDay();
+let page="home",session=null,current=null,toastTimer=null,recorder=null,stream=null,audioURL=null,ticker=null,recSeconds=0,recordingToken=0,pendingAudio=false,trainingOpen=new Set(["word"]);
+function toast(t){$("#toast").textContent=t;$("#toast").classList.remove("hide");clearTimeout(toastTimer);toastTimer=setTimeout(()=>$("#toast").classList.add("hide"),2800)}
+function visibleStreak(){return [today(),yesterday()].includes(data.lastDate)?data.streak:0}
+function level(){return 1+Math.floor(data.xp/300)}
+function rank(){let l=level();return l<3?"Sprachstarter":l<6?"Wortprofi":l<10?"Satzprofi":l<15?"Spracharchitekt":"Linguameister"}
+function questIndex(id){return QUESTS.findIndex(q=>q.id===id)}
+function questStars(id){return Math.max(0,Math.min(3,Number(data.stars[id])||0))}
+function unlocked(i){return i===0||QUESTS.slice(0,i).every(q=>questStars(q.id)>0)}
+function nextQuest(){return QUESTS.find(q=>!questStars(q.id))||QUESTS.at(-1)}
+function cleared(){return QUESTS.filter(q=>questStars(q.id)>0).length}
+function starsTotal(){return QUESTS.reduce((a,q)=>a+questStars(q.id),0)}
+function completedChapters(){return CH.filter(ch=>QUESTS.filter(q=>q.chapter===ch.id).every(q=>questStars(q.id)>0)).length}
+function starsHTML(n=0){return '<span class="stars" aria-label="'+n+' von 3 Sternen">'+Array.from({length:3},(_,i)=>i<n?"★":'<span class="off">★</span>').join("")+'</span>'}
+const ACH=[
+{id:"start",icon:"★",name:"Erster Schritt",desc:"Eine Spielpfadmission bestanden",test:()=>cleared()>=1},
+{id:"combo",icon:"⚡",name:"Serie 5",desc:"Fünf richtige Antworten in Folge",test:()=>data.bestCombo>=5},
+{id:"perfect",icon:"✦",name:"Fehlerfrei",desc:"Eine Mission mit allen 7 Lösungen richtig",test:()=>data.perfect>=1},
+{id:"wordchamp",icon:"Aa",name:"Wortmeister",desc:"Kapitel Wortprofi abgeschlossen",test:()=>questStars("word-2")>0},
+{id:"sentencechamp",icon:"▦",name:"Satzmeister",desc:"Kapitel Satzprofi abgeschlossen",test:()=>questStars("sentence-2")>0},
+{id:"linkchamp",icon:"⇢",name:"Erklärmeister",desc:"Kapitel Spracharchitekt abgeschlossen",test:()=>questStars("link-2")>0},
+{id:"textchamp",icon:"⌕",name:"Textmeister",desc:"Kapitel Textdetektiv abgeschlossen",test:()=>questStars("text-2")>0},
+{id:"datachamp",icon:"▥",name:"Diagrammmeister",desc:"Kapitel Datenprofi abgeschlossen",test:()=>questStars("data-2")>0},
+{id:"explain",icon:"¶",name:"Erklärprofi",desc:"15 eigene Erklärungen bearbeitet",test:()=>data.openTotal>=15},
+{id:"correct50",icon:"✓",name:"50 Treffer",desc:"50 geschlossene Aufgaben richtig",test:()=>data.correct>=50},
+{id:"daily",icon:"☀",name:"Zielstrebig",desc:"Dreimal ein Tagesziel erreicht",test:()=>data.daysClaimed>=3},
+{id:"streak",icon:"⚡",name:"Dranbleiber",desc:"Drei Trainingstage in Folge",test:()=>data.streak>=3},
+{id:"star15",icon:"✦",name:"Sternensammler",desc:"15 Sterne im Spielpfad",test:()=>starsTotal()>=15},
+{id:"complete",icon:"♛",name:"Sprachmeister",desc:"Meisterprüfung bestanden",test:()=>questStars("final-1")>0},
+{id:"star33",icon:"✪",name:"Alle Sterne",desc:"Alle 33 Sterne gesammelt",test:()=>starsTotal()===QUESTS.length*3}
+];
+function awardBadges(){const fresh=ACH.filter(a=>a.test()&&!data.badges.includes(a.id));for(let a of fresh){data.badges.push(a.id);data.xp+=25;data.coins+=3;if(session){session.xp+=25;session.coinsEarned+=3;session.badges.push(a.id)}}return fresh}
+function updateTop(){
+ $("#xpStat").innerHTML="★ "+data.xp+' <span class="unit">XP</span>';$("#coinStat").textContent="◈ "+data.coins;$("#streakStat").textContent="⚡ "+visibleStreak();
+ for(const id of ["nav","mobileNav"]){$("#"+id).innerHTML=NAV.map(([p,i,t])=>'<button data-nav="'+p+'" class="'+(p===page?"active":"")+'">'+(id==="mobileNav"?'<span aria-hidden="true">'+i+'</span>':"")+t+'</button>').join("")}
 }
-return html+'</div><p class="notice" style="margin:13px 5px">XP belohnen Üben und Selbstreflexion, nicht automatisch geprüfte Sprachkompetenz.</p></div>'}
-function updateAnswer(){const a=$("#answer");if(a&&current){current.answer=a.value;const counter=$("#wordCounter");if(counter)counter.textContent=wordCount(a.value)+" Wörter"}}
-function formatTime(n){return String(Math.floor(n/60)).padStart(2,"0")+":"+String(n%60).padStart(2,"0")}
-function cleanupAudio(){recordingToken++;recordingPending=false;clearInterval(ticker);ticker=null; if(recorder&&recorder.state==="recording"){recorder.onstop=null;recorder.stop()}if(stream)stream.getTracks().forEach(t=>t.stop());stream=null;recorder=null;if(audioURL)URL.revokeObjectURL(audioURL);audioURL=null;elapsed=0}
-async function record(){if(recordingPending)return;if(recorder&&recorder.state==="recording"){recorder.stop();clearInterval(ticker);return}if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder){toast("Audioaufnahme ist in diesem Browser nicht verfügbar. Bitte ohne Aufnahme üben.");return}let token=++recordingToken;recordingPending=true;try{const acquired=await navigator.mediaDevices.getUserMedia({audio:true});if(token!==recordingToken||page!=="play"||current?.m!=="oral"){acquired.getTracks().forEach(t=>t.stop());return}stream=acquired;let chunks=[];recorder=new MediaRecorder(stream);recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};recorder.onstop=()=>{if(token!==recordingToken)return;stream?.getTracks().forEach(t=>t.stop());stream=null;clearInterval(ticker);if(audioURL)URL.revokeObjectURL(audioURL);audioURL=URL.createObjectURL(new Blob(chunks,{type:recorder.mimeType||"audio/webm"}));current.spoken=true;updateAnswer();render();};recorder.start();elapsed=0;$("#recordBtn").textContent="■ Aufnahme stoppen";$("#recordStatus").textContent="Aufnahme läuft · maximal 120 Sekunden";ticker=setInterval(()=>{elapsed++;if($("#timer"))$("#timer").textContent=formatTime(elapsed);if(elapsed>=120&&recorder?.state==="recording"){recorder.stop();clearInterval(ticker)}},1000)}catch(e){if(token===recordingToken){stream?.getTracks().forEach(t=>t.stop());stream=null;recorder=null;toast("Mikrofon nicht verfügbar oder Berechtigung verweigert.")}}finally{if(token===recordingToken)recordingPending=false}}
-function isClosed(id){return mode(id)?.kind==="closed"}
-function closedPool(id,focus=data.focus){return C.filter(s=>s.m===id&&(focus==="all"||s.w===focus))}
-let trainingTab="closed";
-function focusName(){return data.focus==="all"?"Alle Fachwelten":world(data.focus)?.name||"Alle Fachwelten"}
-function modeCard(m){
- const n=pool(m.id,data.focus).length,stat=data.closedStats?.[m.id];
- return '<button class="mode" data-start="'+m.id+'"><span class="tile-icon" style="--tone:'+m.color+'">'+m.icon+'</span><h3>'+esc(m.name)+'</h3><p>'+esc(m.desc)+'</p><div class="tile-bottom"><span>'+n+' Aufgaben'+(stat?.total?' · '+Math.round(stat.correct/stat.total*100)+' % richtig':'')+'</span><span>→</span></div></button>';
-}
-function modeTiles(kind="closed",limit=999){return modes.filter(m=>(m.kind==="closed")===(kind==="closed")).slice(0,limit).map(modeCard).join("")}
-function missionPanel(){
- return '<div class="panel mission-panel"><div class="row"><span class="tile-icon" style="--tone:#92703e">★</span><div style="flex:1"><h3>Tagesmission</h3><p class="muted">'+(data.dailyDate===dateKey()?"Heute abgeschlossen · weiter üben möglich":"10 Aufgaben · 40 XP Tagesbonus")+'</p></div><button class="secondary" data-start="daily">'+(data.dailyDate===dateKey()?"Wiederholen":"Starten")+'</button></div><div class="mission-mix"><span class="mix-closed" style="flex:7"></span><span class="mix-open" style="flex:3"></span></div><div class="row space"><small><span class="dot dot-closed"></span>7 eindeutige Aufgaben</small><small><span class="dot dot-open"></span>3 eigene Erklärungen</small></div></div>';
+function setPage(p,ask=true){if(ask&&page==="play"&&session&&!confirm("Mission beenden? Abgeschlossene Aufgaben bleiben gespeichert. Die Mission selbst wird nicht gewertet."))return;cleanupAudio();page=p;session=null;current=null;render();window.scrollTo(0,0)}
+function runModeLabel(s){return s.kind==="quest"?"Spielpfad":s.kind==="record"?"Rekordjagd":s.kind==="daily"?"Tagesmission":s.kind==="mistakes"?"Fehlertraining":"Training"}
+function modeCount(id,f=data.focus){return C.filter(s=>s.m===id&&(f==="all"||s.w===f)).length}
+function getBest(f=data.focus){return data.best[f]||null}
+function recordBestText(f=data.focus){let b=getBest(f);return b?b.score.toLocaleString("de-AT")+" Punkte":"Noch kein Rekord"}
+function questNode(q){
+ const idx=questIndex(q.id),n=questStars(q.id),avail=unlocked(idx),next=nextQuest().id===q.id&&!n;
+ return '<button class="node '+(!avail?"locked":next?"next":n?"done":"")+'" data-quest="'+q.id+'" '+(!avail?"disabled":"")+' aria-label="'+esc(q.name)+(avail?", "+n+" von 3 Sternen":", gesperrt")+'"><span class="node-icon" aria-hidden="true">'+(!avail?"🔒":n?"✓":q.boss?"♛":"▶")+'</span><span class="node-info"><strong>'+esc(q.name)+'</strong>'+starsHTML(n)+'</span></button>';
 }
 function renderHome(){
- return '<div class="hero"><div class="hero-content"><div class="hero-tag">Linguamania 2.0</div><h1>Wissen in Worte fassen.</h1><p>Trainiere die Sprache der Fächer. Löse eindeutige Sprachaufgaben und erkläre anschließend Zusammenhänge in vollständigen Sätzen.</p><div class="row"><button class="primary" data-start="mixed">▶ Gemischte Mission</button><button class="hero-secondary" data-start="explain">Erklärarena</button></div><small style="display:block;margin-top:12px;color:#ceebe3">'+esc(focusName())+' · 10 Aufgaben pro Mission</small></div></div><section class="section mission-grid">'+missionPanel()+'<div class="panel mission-panel"><div class="row"><span class="tile-icon" style="--tone:#407368">≈</span><div style="flex:1"><h3>Themenmission: Wasserkreislauf</h3><p class="muted">Vom Fachwort zum eigenen Erklärungstext.</p></div><button class="secondary" data-start="theme-wass">Starten</button></div><div class="mission-mix"><span class="mix-closed" style="flex:7"></span><span class="mix-open" style="flex:3"></span></div><div class="row space"><small>Geografie</small><small>7 + 3 Aufgaben</small></div></div></section><section class="section"><div class="section-title"><h2>Eindeutig lösbare Aufgaben</h2><button class="ghost small" data-tab="closed">Alle 12 →</button></div><div class="grid">'+modeTiles("closed",6)+'</div></section><section class="section"><div class="section-title"><h2>Selbst formulieren</h2><button class="ghost small" data-tab="open">Alle 9 →</button></div><div class="grid">'+["explain","oral","write"].map(id=>modeCard(mode(id))).join("")+'</div></section><section class="section"><div class="section-title"><h2>Fachwelten</h2><button class="ghost small" data-nav="worlds">Fach auswählen →</button></div><div class="grid world-grid">'+worldTiles()+'</div></section><section class="section panel"><div class="row space"><div><h3>Fehlertraining</h3><p class="muted">'+data.mistakes.length+' Aufgaben zur Wiederholung vorgemerkt</p></div><button class="secondary" data-start="mistakes" '+(!data.mistakes.length?"disabled":"")+'>Fehler wiederholen</button></div></section>';
+ ensureDay();
+ const q=nextQuest(),ch=CH.find(x=>x.id===q.chapter),done=cleared()===QUESTS.length;
+ const day=data.day;
+ return '<section class="hero"><div class="hero-content"><div class="label">'+(done?"Spielpfad abgeschlossen":"Kapitel "+(q.chapterIndex+1)+" · "+esc(ch.name)+(q.boss?" · Prüfung":""))+'</div><h1>'+esc(done?"Du bist Sprachmeister!":q.name)+'</h1><p>'+(done?"Sammle die fehlenden Sterne oder greife deinen persönlichen Rekord an.":esc(ch.desc)+". Löse die Sprachaufgaben und wende dein Wissen in eigenen Sätzen an.")+'</p><div class="goals"><span class="goal">7 Sprachaufgaben</span><span class="goal">3 Erklärungen</span><span class="goal">Ziel: '+q.required+'/7 richtig</span></div><div class="row"><button class="primary" data-quest="'+q.id+'">▶ '+(done?"Meisterprüfung spielen":"Weiterspielen")+'</button><button class="ghost" data-nav="training">Frei trainieren</button></div></div><div class="hero-badge" aria-hidden="true">'+ch.icon+'</div></section>'+
+ '<section class="section quick-grid"><div class="panel quick"><div class="topline"><span class="tile-icon">☀</span><div><h3>Tagesziel</h3><p class="muted">'+(day.claimed?"Belohnung verdient!":"10 Aufgaben · 5 richtige Lösungen")+'</p></div><button class="secondary small" data-act="daily">'+(day.claimed?"Üben":"Mission")+'</button></div><div class="daily-meter"><div><div class="row spread"><small>Aufgaben</small><small>'+Math.min(day.done,10)+'/10</small></div><div class="progress"><span style="width:'+Math.min(100,day.done*10)+'%"></span></div></div><div><div class="row spread"><small>Richtig</small><small>'+Math.min(day.correct,5)+'/5</small></div><div class="progress"><span style="width:'+Math.min(100,day.correct*20)+'%"></span></div></div></div><small style="color:var(--gold);font-weight:750">'+(day.claimed?"✓ +60 XP und 8 Coins erhalten":"Belohnung: +60 XP · 8 Coins")+'</small></div><div class="panel quick"><div class="topline"><span class="tile-icon">★</span><div><h3>Rekordjagd</h3><p class="muted">10 eindeutige Aufgaben · Serienbonus</p></div><button class="secondary small" data-act="record">Angreifen</button></div><div class="row spread"><span class="label">Dein Bestwert</span><strong style="color:var(--gold);font-size:19px">'+esc(recordBestText())+'</strong></div><small>Fachwelt: '+esc(unitName(data.focus))+'</small></div></section>'+
+ '<section class="section"><div class="section-head path-head"><div><h2>Dein Spielpfad</h2><p class="muted">'+cleared()+' / '+QUESTS.length+' Missionen bestanden · '+completedChapters()+' / '+CH.length+' Kapitel</p></div><div class="path-progress"><div class="row spread"><small>Sterne</small><strong style="color:var(--gold)">★ '+starsTotal()+' / '+QUESTS.length*3+'</strong></div><div class="progress"><span style="width:'+100*starsTotal()/(QUESTS.length*3)+'%"></span></div></div></div><div class="path">'+CH.map((c,i)=>'<div class="chapter"><div class="chapter-info"><span class="tile-icon" style="--tone:'+c.color+'">'+c.icon+'</span><div><h3>'+esc(c.name)+'</h3><p>'+esc(c.desc)+'</p></div></div><div class="nodes '+(c.missions.length===1?"single":"")+'">'+QUESTS.filter(q=>q.chapter===c.id).map(questNode).join("")+'</div></div>').join("")+'</div><p class="caption" style="margin-top:11px">Bestandene Missionen schalten die nächste frei. 1 Stern ab 4/7 richtigen Lösungen (Kapitelprüfung: 5/7), 2 ab 6/7, 3 bei 7/7 ohne Joker. Die drei Erklärungen müssen bearbeitet sein.</p></section>'+
+ (data.mistakes.length?'<section class="section panel row spread"><div><h3>Fehlertraining</h3><p class="muted">'+data.mistakes.length+' Aufgaben warten auf ihre Revanche.</p></div><button class="secondary" data-act="mistakes">Fehler wiederholen</button></section>':"")+'<div class="footer-note">Linguamania 3.0 · '+C.length+' eindeutige Aufgaben · lokal gespeichert</div>';
 }
-function renderModes(){
- return '<h1>Training auswählen</h1><div class="panel section"><h3>Deine Einstellungen</h3>'+selectors()+'<div class="row" style="margin-top:14px"><button class="primary" data-start="mixed">10er-Mission starten</button><button class="secondary" data-start="mistakes" '+(!data.mistakes.length?"disabled":"")+'>Fehlertraining ('+data.mistakes.length+')</button></div><p class="notice" style="margin-top:8px">Die gemischte Mission verwendet immer sieben eindeutige und drei produktive Aufgaben. Die eingestellte Rundenlänge gilt für einzelne Trainings.</p></div><div class="section"><div class="seg training-tabs" role="group" aria-label="Trainingsbereich"><button class="chip '+(trainingTab==="closed"?"active":"")+'" data-tab="closed" aria-pressed="'+(trainingTab==="closed")+'">Eindeutig lösbar · 12</button><button class="chip '+(trainingTab==="open"?"active":"")+'" data-tab="open" aria-pressed="'+(trainingTab==="open")+'">Selbst formulieren · 9</button></div><p class="muted" style="margin:10px 0">'+(trainingTab==="closed"?"Automatische Auswertung mit sprachlicher Begründung.":"Schreiben und sprechen mit gestuften Sprachhilfen und Selbstcheck.")+'</p><div class="grid">'+modeTiles(trainingTab)+'</div></div>';
+function fieldSettings(includeLength=true){return '<div class="settings-grid"><label class="field" for="focus">Fachwelt<select id="focus"><option value="all">Alle Fachwelten</option>'+worlds.map(w=>'<option value="'+w.id+'" '+(data.focus===w.id?"selected":"")+'>'+esc(w.name)+'</option>').join("")+'</select></label>'+(includeLength?'<label class="field" for="length">Einzeltraining (bis zur verfügbaren Anzahl)<select id="length"><option value="5" '+(data.length===5?"selected":"")+'>5 Aufgaben</option><option value="10" '+(data.length===10?"selected":"")+'>10 Aufgaben</option></select></label>':"")+'</div>'}
+function renderTraining(){
+ const counts=ALL_SKILLS.reduce((a,m)=>a+modeCount(m),0);
+ return '<h1>Training</h1><section class="section panel"><h3>Fachwelt und Rundenlänge</h3><div style="margin-top:11px">'+fieldSettings()+'</div><p class="caption" style="margin-top:9px">Im Spielpfad wird pro Mission eine Fachwelt verwendet. Mit „Alle Fachwelten“ wechseln die Fächer automatisch.</p></section><section class="section"><div class="section-head"><h2>Direkt spielen</h2><small>'+counts+' eindeutige Aufgaben</small></div><div class="grid"><button class="train-card" data-act="mixed"><span class="tile-icon">⇄</span><h3>Gemischte Mission</h3><p>7 geschlossene + 3 eigene Erklärungen.</p><span class="meta">10 Aufgaben →</span></button><button class="train-card" data-act="oral"><span class="tile-icon" style="--tone:#765e9b">◉</span><h3>Erklärarena · Sprechen</h3><p>Zusammenhängend erklären, optional aufnehmen.</p><span class="meta">3 Erklärungen →</span></button><button class="train-card" data-act="written"><span class="tile-icon" style="--tone:#416c62">✎</span><h3>Erklärarena · Schreiben</h3><p>Eigene Sätze mit Sprachhilfen und Muster.</p><span class="meta">3 Erklärungen →</span></button><button class="train-card" data-act="mistakes" '+(!data.mistakes.length?"disabled style=\"opacity:.55\"":"")+'><span class="tile-icon" style="--tone:#88586d">↻</span><h3>Fehlertraining</h3><p>Unsichere Aufgaben erneut richtig lösen.</p><span class="meta">'+data.mistakes.length+' vorgemerkt →</span></button></div></section><section class="section"><div class="section-head"><h2>Sprachbereiche</h2><small>Gezielt üben</small></div>'+CH.filter(c=>c.id!=="final").map(c=>'<details class="accordion" data-chapter="'+c.id+'" '+(trainingOpen.has(c.id)?"open":"")+'><summary><span class="tile-icon" style="--tone:'+c.color+';width:36px;height:36px;font-size:17px">'+c.icon+'</span>'+esc(c.name)+' <small style="font-weight:500">'+trainingSkills(c).length+' Fertigkeiten</small></summary><div class="train-grid">'+trainingSkills(c).map(m=>{const s=skill(m),st=data.skills[m];return '<button class="train-card" data-skill="'+m+'"><h3>'+esc(s.name)+'</h3><p>'+esc(s.desc)+'</p><span class="meta">'+modeCount(m)+' Aufgaben'+(st?.total?" · "+Math.round(st.right/st.total*100)+" % richtig":"")+' →</span></button>'}).join("")+'</div></details>').join("")+'</section>';
 }
-function renderWorlds(){
- return '<h1>Fachwelten</h1><p class="muted" style="margin:8px 0 18px">Wähle ein Fach für deine Übungen und gemischten Missionen.</p><button class="secondary" data-world="all">◎ Alle Fachwelten</button><div class="grid world-grid" style="margin-top:13px">'+worldTiles()+'</div><section class="panel section"><div class="row space"><div><h3>Themenmission: Wasserkreislauf</h3><p class="muted">Geografie · Wortschatz, Satzbau, Zusammenhänge und eigene Erklärung</p></div><button class="primary" data-start="theme-wass">Mission starten</button></div></section>';
+function renderRecords(){
+ const b=getBest(),hist=data.history.filter(x=>x.kind==="record").sort((a,b)=>b.score-a.score||a.seconds-b.seconds).slice(0,10);
+ return '<h1>Rekorde</h1><section class="section hero"><div class="hero-content"><div class="label">Persönlicher Bestwert · '+esc(unitName(data.focus))+'</div><h1>'+esc(recordBestText())+'</h1><p>10 eindeutige Aufgaben. 100 Punkte pro Treffer, bis zu 40 zusätzliche Punkte pro Serien-Schritt. Kein Zeitlimit – bei Gleichstand zählt die kürzere Bearbeitungszeit.</p><button class="primary" data-act="record">★ Rekord angreifen</button></div><div class="hero-badge" aria-hidden="true">★</div></section><section class="section grid"><div class="panel"><div class="label">Beste richtige Serie</div><h2 style="margin-top:6px;color:var(--gold)">'+data.bestCombo+'</h2></div><div class="panel"><div class="label">Treffer gesamt</div><h2 style="margin-top:6px">'+data.correct+'</h2></div><div class="panel"><div class="label">Sterne</div><h2 style="margin-top:6px;color:var(--gold)">'+starsTotal()+' / '+QUESTS.length*3+'</h2></div></section><section class="section panel"><h2>Bestenliste</h2><p class="muted" style="margin:5px 0 12px">Deine persönlichen Rekordrunden, nach Punkten und Dauer.</p>'+(hist.length?'<table class="record-table"><thead><tr><th>Fachwelt</th><th>Punkte</th><th>Richtig</th><th>Zeit</th></tr></thead><tbody>'+hist.map(x=>'<tr><td>'+esc(unitName(x.focus))+'</td><td style="font-weight:800;color:var(--gold)">'+x.score+'</td><td>'+x.correct+'/'+x.closed+'</td><td>'+clock(x.seconds)+'</td></tr>').join("")+'</tbody></table>':'<p class="muted" style="padding:18px 0">Noch keine Rekordrunde abgeschlossen.</p>')+'</section>';
 }
 function renderProfile(){
- let total=data.closedTotal||0, correct=data.closedCorrect||0;
- return '<h1>Mein Fortschritt</h1><div class="grid section"><div class="panel"><div class="label">Erfahrung</div><h2 style="color:var(--gold)">'+data.xp+' XP</h2></div><div class="panel"><div class="label">Abgeschlossene Aufgaben</div><h2>'+data.done+'</h2></div><div class="panel"><div class="label">Eindeutige Aufgaben richtig</div><h2>'+ (total?Math.round(correct/total*100)+" %":"–")+'</h2><small>'+correct+' / '+total+'</small></div></div><section class="section panel"><div class="row space"><h2>Automatisch auswertbares Training</h2><button class="ghost small" data-start="mistakes" '+(!data.mistakes.length?"disabled":"")+'>Fehler üben ('+data.mistakes.length+')</button></div><p class="muted" style="margin-bottom:12px">Trefferquote bei der ersten Abgabe je geschlossener Aufgabe. Kein standardisierter Kompetenztest.</p>'+closedModes.map(m=>{let st=data.closedStats[m.id]||{total:0,correct:0};return '<div style="margin:13px 0"><div class="row space"><strong>'+esc(m.name)+'</strong><small>'+(st.total?st.correct+' / '+st.total+' richtig':'Noch nicht trainiert')+'</small></div><div class="bar" style="margin-top:6px"><span style="width:'+(st.total?100*st.correct/st.total:0)+'%"></span></div></div>'}).join("")+'</section><section class="section panel"><h2>Produktive Aufgaben</h2><p class="muted">Anzahl abgeschlossener Aufgaben, keine automatische Kompetenzbewertung.</p>'+modes.filter(m=>m.kind!=="closed").map(m=>'<div class="row space" style="margin:10px 0"><strong>'+esc(m.name)+'</strong><small>'+(data.counts[m.id]||0)+' Aufgaben</small></div>').join("")+'</section><section class="section panel"><h2>Fachwelten</h2>'+worlds.map(w=>'<div class="row space" style="margin-top:11px"><span>'+esc(w.name)+'</span><small>'+(data.worldCounts[w.id]||0)+' Aufgaben</small></div>').join("")+'</section><section class="section panel"><h3>Einstellungen</h3>'+selectors()+'<div class="row" style="margin-top:14px"><button class="secondary" data-action="theme">Layout wechseln</button><button class="ghost" data-action="reset">Fortschritt löschen</button></div><p class="notice" style="margin-top:12px">Fortschritt bleibt in diesem Browser gespeichert. Keine Anmeldung, kein Server und keine Übertragung deiner Antworten. '+(!storageOK?"Lokaler Speicher ist nicht verfügbar.":"")+'</p></section>';
+ const total=data.closedTotal,accuracy=total?Math.round(data.correct/total*100)+" %":"–",l=level();
+ return '<h1>Mein Profil</h1><section class="section panel"><div class="row spread"><div><div class="label">Level '+l+'</div><h2>'+esc(rank())+'</h2></div><span class="tile-icon" style="--tone:#927044">★</span></div><div class="row spread" style="margin:14px 0 6px"><span class="muted">Nächstes Level</span><strong>'+data.xp%300+' / 300 XP</strong></div><div class="progress"><span style="width:'+data.xp%300/3+'%"></span></div></section><div class="section grid"><div class="panel"><div class="label">Richtige Antworten</div><h2>'+accuracy+'</h2><small>'+data.correct+' / '+total+'</small></div><div class="panel"><div class="label">Eigene Erklärungen</div><h2>'+data.openTotal+'</h2></div><div class="panel"><div class="label">Trainingstage in Folge</div><h2>'+visibleStreak()+'</h2></div></div><section class="section"><div class="section-head"><h2>Auszeichnungen</h2><strong style="color:var(--gold)">'+data.badges.length+' / '+ACH.length+'</strong></div><div class="badge-grid">'+ACH.map(a=>'<div class="achievement '+(data.badges.includes(a.id)?"":"locked")+'"><span class="symbol">'+(data.badges.includes(a.id)?a.icon:"🔒")+'</span><div><strong>'+esc(a.name)+'</strong><small>'+esc(a.desc)+'</small></div></div>').join("")+'</div></section><section class="section panel"><h2>Sprachkompetenzen</h2><p class="muted">Trefferquote bei geschlossenen Übungen. Keine standardisierte Bewertung der Sprachkompetenz.</p><div style="margin-top:15px">'+closedModes.map(m=>{const st=data.skills[m.id]||{total:0,right:0};return '<div style="margin:12px 0"><div class="row spread"><span>'+esc(m.name)+'</span><small>'+st.right+' / '+st.total+(st.total?" · "+Math.round(st.right/st.total*100)+" %":"")+'</small></div><div class="progress" style="margin-top:5px"><span style="width:'+(st.total?100*st.right/st.total:0)+'%"></span></div></div>'}).join("")+'</div></section><section class="section panel"><h2>Einstellungen</h2><div style="margin-top:12px">'+fieldSettings()+'</div><label class="field" style="margin-top:12px" for="defaultHelp">Sprachhilfe bei offenen Aufgaben<select id="defaultHelp"><option value="1" '+(data.help==="1"?"selected":"")+'>Satzanfänge und Wörter</option><option value="2" '+(data.help==="2"?"selected":"")+'>Wörter</option><option value="3" '+(data.help==="3"?"selected":"")+'>Ohne Hilfe</option></select></label><div class="row" style="margin-top:15px"><button class="secondary" data-act="theme">Layout: '+(data.theme==="dark"?"Noche (dunkel)":"Sol (hell)")+'</button><button class="ghost" data-act="reset">Fortschritt zurücksetzen</button></div><p class="caption" style="margin-top:10px">Alle Spielstände bleiben lokal in diesem Browser; keine Anmeldung oder Übermittlung von Antworten. '+(!storageOK?"Lokaler Speicher ist aktuell nicht verfügbar.":"")+' Die Coins können für zusätzliche Joker eingesetzt werden.</p></section>';
 }
-function pool(m,focus){const list=isClosed(m)?C.filter(s=>s.m===m):m==="chart"?charts:S;return list.filter(s=>focus==="all"||s.w===focus)}
-function orderedCandidates(m,list){
- const seen=data.seen[m]||[];
- return [...shuffle(list.filter(s=>!seen.includes(s.id))),...shuffle(list.filter(s=>seen.includes(s.id)))];
+// ---------- Task construction and selection ----------
+function orderBank(list){
+ const fresh=shuffle(list.filter(s=>!data.seen.includes(s.id)));
+ const old=list.filter(s=>data.seen.includes(s.id)).sort((a,b)=>data.seen.indexOf(a.id)-data.seen.indexOf(b.id));
+ return [...fresh,...old];
 }
-function take(m,focus,n){return orderedCandidates(m,pool(m,focus)).slice(0,n).map(s=>({m,s}))}
-function mixedTasks(focus){
- // Guaranteed format diversity: ordering, input, data interpretation and three further language categories.
- let selected=["c-puzzle","c-prep","c-order","c-chart",...shuffle(closedModes.map(m=>m.id).filter(id=>!["c-puzzle","c-prep","c-order","c-chart"].includes(id))).slice(0,3)];
- let ordered=[...selected.filter(id=>!["c-puzzle","c-order","c-chart"].includes(id)),"c-puzzle","c-order","c-chart"];
- const tasks=ordered.flatMap(id=>take(id,focus,1));
- // The last three always require productive work, and do not have a closed warm-up phase.
- const chosen=new Set();
- for(const m of ["explain",shuffle(["text","chart","oral"])[0],shuffle(["arg","write"])[0]]){
-   const list=orderedCandidates(m,pool(m,focus)).filter(s=>!chosen.has(s.id));const s=list[0]||pool(m,focus)[0];
-   if(s){chosen.add(s.id);tasks.push({m,s})}
+function markSeen(id){data.seen=data.seen.filter(x=>x!==id);data.seen.push(id);if(data.seen.length>1000)data.seen.splice(0,data.seen.length-1000)}
+function chooseClosed(ids,count,focus){
+ const taken=[],topics=new Set();
+ const unique=[...new Set(ids)];
+ // Maintain a deliberate sequence of skills in a chapter, rotating the starting skill.
+ let at=0;let cycle=ids.length===unique.length?shuffle(ids):[...ids];
+ for(let i=0;i<count;i++){
+  const pref=cycle[at++%cycle.length],same=C.filter(q=>q.m===pref&&(focus==="all"||q.w===focus)&&!taken.includes(q));
+  const other=C.filter(q=>unique.includes(q.m)&&(focus==="all"||q.w===focus)&&!taken.includes(q));
+  const key=q=>q.chart||q.topic||q.id;
+  const bank=orderBank(same);
+  let picked=bank.find(q=>!topics.has(key(q)))||bank[0];
+  if(!picked){const alt=orderBank(other);picked=alt.find(q=>!topics.has(key(q)))||alt[0]}
+  if(!picked)break;
+  taken.push(picked);topics.add(key(picked));
  }
- return tasks;
+ return taken.map(s=>({kind:"closed",s}));
 }
-function waterTasks(){
- const s=S.find(x=>x.id==="wass");
- const order=["c-compound","c-register","c-connect","c-prep","c-error","c-puzzle","c-order"];
- const selected=order.map(m=>{const candidates=C.filter(x=>x.m===m&&x.topic==="wass");return {m,s:orderedCandidates(m,candidates)[0]}}).filter(x=>x.s);
- return [...selected,{m:"word",s},{m:"explain",s},{m:"arg",s}];
+function chooseOpen(types,focus,closed=[],oral=false,final=false){
+ const used=new Set(),preferred=closed.map(t=>t.s.chart||t.s.topic).filter(Boolean);
+ return types.map((type,i)=>{
+  let bank=(type==="chart"?charts:S).filter(s=>focus==="all"||s.w===focus).filter(s=>!used.has(s.id));
+  if(final&&i===types.length-1){const elaborate=bank.filter(s=>U.some(u=>u.id===s.id)||s.id.startsWith("a-"));if(elaborate.length)bank=elaborate}
+  if(!bank.length)bank=(type==="chart"?charts:S).filter(s=>!used.has(s.id));
+  const sorted=orderBank(bank);
+  const s=sorted.find(s=>preferred.includes(s.id)&&!data.seen.includes(s.id))||sorted.find(s=>preferred.includes(s.id))||sorted[0];
+  if(!s)return null;
+  used.add(s.id);
+  return {kind:"open",type,s,oral,min:final&&i===types.length-1?3:2};
+ }).filter(Boolean);
 }
-function start(m){
- cleanupAudio();
- let tasks, f=data.focus, name;
- if(m==="daily"||m==="mixed"){tasks=mixedTasks(f);name=m==="daily"?"Tagesmission":"Gemischte Mission"}
- else if(m==="theme-wass"){tasks=waterTasks();name="Themenmission: Wasserkreislauf";f="geo"}
- else if(m==="mistakes"){tasks=shuffle(C.filter(s=>data.mistakes.includes(s.id))).slice(0,data.length).map(s=>({m:s.m,s}));name="Fehlertraining";f="all"}
- else{tasks=take(m,f,data.length);name=mode(m)?.name}
- if(!tasks?.length){toast("Für diese Auswahl sind keine Aufgaben vorhanden.");return}
- session={mode:m,tasks,i:0,xp:0,done:0,name,focus:f,closedN:0,closedCorrect:0,openN:0,review:[]};
+function pickWorld(offset=0){return data.focus!=="all"&&world(data.focus)?data.focus:worlds[(data.questsFinished+data.history.length+offset)%worlds.length].id}
+function begin(opts,tasks){cleanupAudio();if(!tasks.length){toast("Für diese Auswahl gibt es noch keine Aufgaben.");return}
+ session={...opts,tasks,i:0,done:0,right:0,wrong:0,open:0,xp:0,coinsEarned:0,spent:0,combo:0,maxCombo:0,score:0,jokers:0,freeJoker:1,started:Date.now(),answers:[],review:[],badges:[],dayBonus:false,newRecord:false};
  page="play";initTask();render();window.scrollTo(0,0);
 }
-function initClosed(m,s){
- const c={m,s,phase:"closed",selected:null,answer:"",order:[],bank:[],checked:false,passed:false,committed:false};
- if(s.type==="choice")c.options=shuffle([s.answer,...s.distractors]);
- if(s.type==="judge")c.options=["Richtig","Falsch"];
- if(s.type==="order"){c.bank=shuffle(s.pieces.map((v,i)=>({v,i})));if(c.bank.every((x,i)=>x.i===i))c.bank.reverse()}
- return c;
+function startQuest(id){let idx=questIndex(id),q=QUESTS[idx];if(!q||!unlocked(idx))return;
+ let f=pickWorld(idx+(data.runs[id]||0)),closed=chooseClosed(q.skills,7,f);
+ if(closed.length!==7){toast("Nicht genügend Aufgaben für diese Fachwelt.");return}
+ const open=chooseOpen(q.opens,f,closed,false,q.boss);
+ begin({kind:"quest",name:q.name,quest:q,focus:f,filter:data.focus},[...closed,...open]);
 }
-function normClosed(x){return String(x??"").normalize("NFC").trim().toLocaleLowerCase("de-AT").replace(/\s+/g," ")}
-function correctClosed(c){
- const s=c.s;
- if(s.type==="order")return c.order.length===s.pieces.length&&c.order.every((v,i)=>v===i);
- if(s.type==="fill")return normClosed(c.answer)===normClosed(s.answer);
- return c.selected!==null&&c.options[c.selected]===s.answer;
+function startMixed(kind="mixed"){
+ const f=pickWorld(kind==="daily"?new Date().getDate():3);
+ const ids=["c-compound","c-puzzle","c-connect","c-reference","c-chart",...shuffle(ALL_SKILLS.filter(x=>!["c-compound","c-puzzle","c-connect","c-reference","c-chart"].includes(x))).slice(0,2)];
+ const closed=chooseClosed(ids,7,f),open=chooseOpen(["define","explain","chart"],f,closed);
+ begin({kind,name:kind==="daily"?"Tagesmission":"Gemischte Mission",focus:f,filter:data.focus},[...closed,...open]);
 }
-function checkClosed(){
- let c=current;if(!c||!isClosed(c.m)||c.checked)return;
- const s=c.s;
- if(s.type==="fill"){c.answer=$("#closedAnswer")?.value??c.answer;if(!c.answer.trim()){const err=$("#closedError");if(err)err.textContent="Gib ein Wort aus der Wortbank ein.";return}}
+function startSkill(id){const m=skill(id);if(!m)return;const tasks=chooseClosed([id],data.length,data.focus);begin({kind:"drill",name:m.name,focus:data.focus,filter:data.focus,skill:id},tasks)}
+function startRecord(){
+ const tasks=chooseClosed(ALL_SKILLS,10,data.focus);begin({kind:"record",name:"Rekordjagd",focus:data.focus,filter:data.focus,previousBest:getBest()},tasks)
+}
+function startMistakes(){let list=orderBank(data.mistakes.map(byId).filter(Boolean)).slice(0,data.length).map(s=>({kind:"closed",s}));if(!list.length){toast("Keine Fehler zur Wiederholung vorgemerkt.");return}begin({kind:"mistakes",name:"Fehlertraining",focus:"all",filter:"all"},list)}
+function startOpen(oral){const f=data.focus,tasks=chooseOpen(["define","explain","chart"],f,[],oral);begin({kind:oral?"oral":"written",name:oral?"Erklärarena · Sprechen":"Erklärarena · Schreiben",focus:f,filter:f},tasks)}
+function restart(s){
+ if(s.kind==="quest")startQuest(s.quest.id);else if(s.kind==="record")startRecord();else if(s.kind==="daily")startMixed("daily");else if(s.kind==="mixed")startMixed();else if(s.kind==="drill")startSkill(s.skill);else if(s.kind==="mistakes")startMistakes();else startOpen(s.kind==="oral");
+}
+function initTask(){
+ cleanupAudio();let t=session.tasks[session.i],s=t.s;
+ current={t,s,phase:t.kind==="closed"?"choose":"write",selected:null,answer:"",order:[],bank:[],options:[],eliminated:[],hintUsed:false,hint:"",correct:false,self:[],help:data.help,spoken:false,credited:false};
+ if(t.kind==="closed"){
+  if(s.type==="order"){current.bank=shuffle(s.pieces.map((v,i)=>({v,i})));if(current.bank.every((x,i)=>x.i===i))current.bank.reverse()}
+  else if(s.type==="fill"){current.bank=shuffle(s.bank.map((v,i)=>({v,i})))}
+  else current.options=s.type==="judge"?["Richtig","Falsch"]:shuffle([s.answer,...s.distractors]);
+ }
+}
+function clock(n){return String(Math.floor(n/60)).padStart(2,"0")+":"+String(n%60).padStart(2,"0")}
+function correctClosed(c){const s=c.s;if(s.type==="order")return c.order.length===s.pieces.length&&c.order.every((v,i)=>v===i);if(s.type==="fill")return canon(c.answer).replace(/\s+/g," ")===canon(s.answer).replace(/\s+/g," ");return c.selected!==null&&c.options[c.selected]===s.answer}
+function chartHTML(ch){return '<div class="context"><div class="label">Fiktive Beispieldaten · '+esc(ch.unit)+'</div><strong>'+esc(ch.title)+'</strong><div class="chart" role="img" aria-label="'+esc(ch.title+": "+ch.labels.map((l,i)=>l+" "+ch.vals[i]+" "+ch.unit).join(", "))+'">'+ch.labels.map((l,i)=>'<div class="chart-row"><span>'+esc(l)+'</span><div class="chart-bar"><span style="width:'+100*ch.vals[i]/Math.max(...ch.vals)+'%"></span></div><strong>'+ch.vals[i]+' '+esc(ch.unit)+'</strong></div>').join("")+'</div></div>'}
+function taskHeader(){
+ let p=session.i+1;
+ const stats=session.kind==="record"?'<span class="session-stat">'+session.score+' P.</span>':'<span class="session-stat">★ '+session.xp+' XP</span>';
+ return '<div class="session-top"><button class="ghost small" data-nav="home">← Beenden</button><strong>'+esc(session.name)+'</strong>'+stats+'</div><div class="row spread" style="margin-top:13px"><span class="muted">Aufgabe '+p+' / '+session.tasks.length+' · '+esc(unitName(current.s.w))+'</span><span class="combo">'+(session.combo?"⚡ Serie "+session.combo:"")+'</span></div><div class="steps" aria-label="Missionsfortschritt">'+session.tasks.map((t,i)=>'<span class="'+(i<session.i?(session.answers[i]?.status||"open"):i===session.i?"active "+(t.kind==="closed"?"current-closed":"current-open"):"")+'" title="'+(t.kind==="closed"?"Eindeutige Aufgabe":"Eigene Erklärung")+'"></span>').join("")+'</div>';
+}
+function availableHint(c){return c.t.kind==="closed"&&session.kind!=="record"&&c.phase==="choose"&&!c.hintUsed&&c.s.type!=="judge"&&(c.s.type!=="order"||c.order.length<c.s.pieces.length)&&(session.freeJoker>0||data.coins>=5)}
+function showHint(){
+ const c=current;if(!availableHint(c))return;
+ if(session.freeJoker>0)session.freeJoker--;else{data.coins-=5;session.spent+=5}
+ session.jokers++;c.hintUsed=true;
+ if(c.s.type==="order"){let at=0;while(c.order[at]===at&&at<c.s.pieces.length)at++;if(at<c.s.pieces.length){c.order=Array.from({length:at+1},(_,i)=>i);c.hint="Der bisherige Anfang ist nun korrekt. Ergänze die übrigen Bausteine."}}
+ else if(c.s.type==="fill"){c.hint="Die Lösung beginnt mit „"+c.s.answer.charAt(0)+"“."}
+ else{const wrong=shuffle(c.options.map((o,i)=>({o,i})).filter(x=>x.o!==c.s.answer)).slice(0,Math.min(2,c.options.length-2));c.eliminated=wrong.map(x=>x.i);if(c.eliminated.includes(c.selected))c.selected=null;c.hint="Eine oder zwei falsche Antworten wurden ausgeschlossen."}
+ save();render();
+}
+function renderClosed(){
+ const c=current,s=c.s,m=skill(s.m),checked=c.phase==="review",disabled=checked?"disabled":"";
+ let content='<div class="task-title"><span class="tile-icon" style="--tone:'+m.color+'">'+m.icon+'</span><div><strong>'+esc(m.name)+'</strong><div class="muted">Eindeutig lösbare Aufgabe</div></div><span class="tag">+20 XP</span></div>';
+ if(s.chart)content+=chartHTML(charts.find(ch=>ch.id===s.chart));else if(s.context)content+='<div class="context"><div class="label">Ausgangssituation</div>'+esc(s.context)+'</div>';
+ content+='<h2 class="question">'+esc(s.question)+'</h2>';
+ if(s.type==="order"){let list=s.m==="c-order"?" list-pieces":"";
+ content+='<div class="label">'+(s.m==="c-order"?"Dein Text":"Dein Satz")+' · zum Entfernen Baustein antippen</div><div class="puzzle'+list+'">'+(c.order.length?c.order.map((v,i)=>'<button class="piece" data-remove="'+v+'" '+disabled+'>'+(s.m==="c-order"?'<strong style="color:var(--accent)">'+(i+1)+'.</strong> ':"")+esc(s.pieces[v])+'</button>').join(""):'<small>Wähle die Bausteine unten.</small>')+'</div><div class="pieces'+list+'">'+c.bank.filter(b=>!c.order.includes(b.i)).map(b=>'<button class="piece" data-piece="'+b.i+'" '+disabled+'>'+esc(b.v)+'</button>').join("")+'</div>';
+ }else if(s.type==="fill"){
+ content+='<div class="label">Wortbank · antippen oder selbst eingeben</div><div class="wordbank">'+c.bank.map(b=>'<button class="word" data-word="'+esc(b.v)+'" '+disabled+'>'+esc(b.v)+'</button>').join("")+'</div><label class="field" for="fill">Fehlenden Ausdruck einsetzen<input id="fill" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="60" placeholder="Antwort eingeben" value="'+esc(c.answer)+'" '+disabled+'></label>';
+ }else{
+ content+='<div class="options" role="group" aria-label="Antwort auswählen">'+c.options.map((v,i)=>'<button class="option '+(checked&&v===s.answer?"correct":checked&&c.selected===i?"wrong":c.selected===i?"selected":c.eliminated.includes(i)?"eliminated":"")+'" data-option="'+i+'" aria-pressed="'+(c.selected===i)+'" '+(checked||c.eliminated.includes(i)?"disabled":"")+'><span class="letter">'+(checked&&v===s.answer?"✓":String.fromCharCode(65+i))+'</span><span>'+esc(v)+'</span></button>').join("")+'</div>';
+ }
+ if(!checked){
+ const enabled=s.type==="order"?c.order.length===s.pieces.length:s.type==="fill"?!!c.answer.trim():c.selected!==null;
+ content+=(c.hint?'<div class="help"><strong>Joker</strong><p>'+esc(c.hint)+'</p></div>':"")+'<div class="row" style="margin-top:13px"><button class="primary" data-act="check" '+(!enabled?"disabled":"")+'>Antwort prüfen</button>'+(s.type==="order"?'<button class="secondary" data-act="resetOrder">Neu ordnen</button>':"")+(session.kind!=="record"&&s.type!=="judge"?'<button class="ghost" data-act="hint" '+(!availableHint(c)?"disabled":"")+'>✧ Joker '+(session.freeJoker?"(1 frei)":"(5 ◈)")+'</button>':"")+'</div><p class="error" id="taskError" role="alert"></p>';
+ }else{
+ const solution=s.type==="order"?s.pieces.join(" "):s.answer;
+ content+='<div class="feedback '+(c.correct?"good":"bad")+'" role="status"><h3>'+(c.correct?"✓ Richtig! +"+c.earned+" XP":"Noch nicht richtig. +3 XP fürs Üben")+'</h3><p><strong>'+(c.correct?"Lösung":"Richtige Lösung")+':</strong> '+esc(solution)+'</p><p>'+esc(s.why)+'</p>'+(!c.correct?'<p class="caption">Diese Aufgabe ist jetzt im Fehlertraining vorgemerkt.</p>':c.bonus?'<p class="combo">⚡ Serienbonus +'+c.bonus+' XP!</p>':"")+'<button class="primary wide" data-act="next">'+(session.i+1===session.tasks.length?"Ergebnis anzeigen":"Weiter →")+'</button></div>';
+ }
+ return content;
+}
+function wordCount(s){return (String(s).match(/[\p{L}\p{N}]+(?:[-’'][\p{L}\p{N}]+)*/gu)||[]).length}
+function sentenceCount(s){return (String(s).replace(/\b(z\.\s*B\.|d\.\s*h\.|bzw\.|usw\.|ca\.)/gi,"").match(/[^.!?]+[.!?]+/g)||[]).filter(x=>wordCount(x)>=2).length}
+function openSpec(c){
+ const t=c.t,s=c.s;
+ if(t.type==="chart")return {name:"Daten erklären",icon:"▥",question:"Beschreibe die dargestellten Werte. Vergleiche mindestens zwei konkrete Werte mit Einheit und formuliere eine auffällige Entwicklung oder einen Unterschied.",context:chartHTML(s),model:s.model,stem:s.stem,words:s.words,checks:["Meine Aussagen bestehen aus vollständigen, zusammenhängenden Sätzen.","Ich nenne mindestens zwei konkrete Werte mit Einheit.","Ich formuliere den Vergleich oder die Veränderung sprachlich präzise."]};
+ const base={name:"Erklärarena",icon:"✎",question:s.question,context:'<div class="context"><div class="label">Ausgangssituation</div>'+esc(s.context)+'</div>',model:s.model,stem:s.stem,words:s.words,checks:["Meine Aussagen bestehen aus vollständigen, zusammenhängenden Sätzen.","Ich habe den fachlichen Zusammenhang nachvollziehbar erläutert.","Ich verwende passende Fachbegriffe."]};
+ if(t.type==="define")return {...base,name:"Fachbegriffe anwenden",icon:"Aa",question:"Erkläre den Begriff „"+s.term+"“ in einem vollständigen Satz. Erläutere anschließend das Beispiel in mindestens einem weiteren Satz.",model:"Mit dem Begriff „"+s.term+"“ ist Folgendes gemeint: "+s.def+" "+s.model,stem:"Unter „"+s.term+"“ versteht man … . Im vorliegenden Beispiel … .",words:[s.term,...s.words.filter(x=>x!==s.term)].slice(0,5),checks:["Meine Aussagen bestehen aus vollständigen Sätzen.","Ich habe den Fachbegriff verständlich definiert.","Ich habe das Beispiel dazu erläutert."]};
+ if(t.type==="sentence")return {...base,name:"Sätze selbst bauen",icon:"▦",question:s.question+" Verbinde deine Aussagen sinnvoll, zum Beispiel mit einem Haupt- und einem Nebensatz.",checks:["Meine Aussagen bestehen aus vollständigen, zusammenhängenden Sätzen.","Die Stellung der Verben und die Satzverbindungen sind verständlich.","Ich habe den Arbeitsauftrag beantwortet."]};
+ if(t.type==="link")return {...base,name:"Zusammenhänge erklären",icon:"⇢",question:s.question+" Verwende mindestens einen passenden Ausdruck für eine Ursache, eine Folge, eine Bedingung oder einen Gegensatz.",stem:"Weil …, … . Dadurch / Deshalb … . Falls …, … .",words:[...new Set([...s.words.slice(0,3),"weil","dadurch","aufgrund"])],checks:["Meine Aussagen bestehen aus vollständigen, zusammenhängenden Sätzen.","Ich mache den fachlichen Zusammenhang nachvollziehbar.","Ich verwende eine passende sprachliche Verknüpfung."]};
+ if(t.type==="summary")return {...base,name:"Inhalte in Worte fassen",icon:"⌕",question:"Fasse die Ausgangssituation mit eigenen Worten zusammen. "+s.question,stem:"In diesem Beispiel geht es um … . Besonders wichtig ist … . Daraus folgt … .",checks:["Meine Aussagen bestehen aus vollständigen, zusammenhängenden Sätzen.","Ich habe die wesentlichen Informationen in eigenen Worten wiedergegeben.","Ich stelle den Zusammenhang verständlich dar."]};
+ return base;
+}
+function renderOpen(){
+ const c=current,t=c.t,spec=openSpec(c),review=c.phase==="review";
+ let content='<div class="task-title"><span class="tile-icon" style="--tone:#765e9b">'+(t.oral?"◉":spec.icon)+'</span><div><strong>'+esc(t.oral?"Mündlich erklären":spec.name)+'</strong><div class="muted">Produktive Aufgabe · Selbstcheck</div></div><span class="tag">+30 XP</span></div>'+spec.context+'<h2 class="question">'+esc(spec.question)+'</h2><p style="font-weight:750;color:var(--purple);margin:-4px 0 12px">Formuliere mindestens '+t.min+' vollständige, zusammenhängende Sätze.</p><div class="label">Sprachhilfe</div><div class="seg">'+[["1","Satzanfänge & Wörter"],["2","Nur Wörter"],["3","Ohne Hilfe"]].map(([n,label])=>'<button class="chip '+(c.help===n?"active":"")+'" data-help="'+n+'" aria-pressed="'+(c.help===n)+'">'+label+'</button>').join("")+'</div>';
+ if(c.help!=="3")content+='<div class="help"><div class="label">Formulierungshilfe</div>'+spec.words.map(w=>'<span class="word">'+esc(w)+'</span>').join("")+(c.help==="1"?'<p style="margin-top:8px">'+esc(spec.stem)+'</p>':"")+'</div>';
+ if(t.oral){
+  content+='<div class="recording"><div class="time" id="recTime">'+clock(recSeconds)+'</div><div class="row"><button id="mic" class="secondary" data-act="mic" '+(review?"disabled":"")+'>'+(recorder?.state==="recording"?"■ Aufnahme stoppen":"● Aufnahme starten")+'</button><button class="primary" data-act="spoken" '+(review?"disabled":"")+'>'+(c.spoken?"✓ Gesprochen":"Ohne Aufnahme sprechen")+'</button></div><div id="audioPlayback">'+(audioURL?'<audio controls src="'+audioURL+'"></audio>':"")+'</div><p class="caption">'+(c.spoken?"Mündliche Übung markiert. Du kannst nun mit dem Selbstcheck vergleichen.":"Optional: Aufnahme bleibt nur in dieser Browsersitzung. Du kannst auch ohne Aufnahme üben.")+'</p></div><label class="field" for="answer">Optional: Notiere deine Erklärung für den Textcheck</label>';
+ }else content+='<label class="field" for="answer">Deine Erklärung</label>';
+ content+='<textarea id="answer" '+(review?"readonly":"")+' placeholder="Schreibe in ganzen Sätzen …" '+(t.oral?'style="min-height:92px"':"")+'>'+esc(c.answer)+'</textarea><div class="row spread"><span class="caption" id="wordCounter">'+wordCount(c.answer)+' Wörter</span><span class="caption">Kein Zeitdruck</span></div><p id="taskError" class="error" role="alert"></p>';
+ if(!review)content+='<button class="primary wide" style="margin-top:11px" data-act="review">Meine Erklärung vergleichen →</button>';
+ else{
+  const cnt=sentenceCount(c.answer),note=t.oral&&!c.answer.trim()?"Prüfe deine gesprochene Erklärung anhand der Kriterien unten.":cnt>=t.min?"Der Text enthält mindestens "+t.min+" Satzabschnitte. Prüfe, ob sie auch grammatisch und fachlich richtig sind.":"Der Text enthält "+cnt+" erkennbare Satzabschnitte. Ergänze bei Bedarf vollständige Sätze.";
+  content+='<div class="feedback" aria-live="polite"><h3>Vergleiche mit der Musterantwort</h3><p class="caption">'+esc(note)+'</p><div class="context" style="margin:12px 0"><div class="label">Mögliche Formulierung</div>'+esc(spec.model)+'</div><h3>Selbstcheck</h3><div class="checklist">'+spec.checks.map((text,i)=>'<label><input type="checkbox" data-self="'+i+'" '+(c.self.includes(i)?"checked":"")+'>'+esc(text)+'</label>').join("")+'</div><p class="caption">Deine offenen Antworten werden nicht automatisch fachlich bewertet. XP belohnen deine Formulierung und Selbstkontrolle.</p><p id="selfError" class="error" role="alert"></p><div class="row" style="margin-top:10px"><button class="primary" data-act="finishOpen">Abschließen →</button><button class="ghost" data-act="revise">Überarbeiten</button></div></div>';
+ }
+ return content;
+}
+function renderPlay(){const isOpen=current.t.kind==="open";return '<div class="session">'+taskHeader()+'<div class="panel task">'+(isOpen?renderOpen():renderClosed())+'</div>'+(isOpen?'<p class="caption" style="margin:12px 3px">Jetzt wendest du das zuvor geübte Sprachwissen in eigenen vollständigen Sätzen an.</p>':"")+'</div>'}
+// ---------- Awards and state transitions ----------
+function creditActivity({right=false,closed=false,earned=0,coins=0}={}){
+ ensureDay();const day=today();
+ if(data.lastDate!==day){data.streak=data.lastDate===yesterday()?data.streak+1:1;data.lastDate=day}
+ data.total++;data.day.done++;data.xp+=earned;data.coins+=coins;session.xp+=earned;session.coinsEarned+=coins;
+ if(closed){data.closedTotal++;if(right){data.correct++;data.day.correct++}}else data.openTotal++;
+ if(!data.day.claimed&&data.day.done>=10&&data.day.correct>=5){
+  data.day.claimed=true;data.daysClaimed++;data.xp+=60;data.coins+=8;session.xp+=60;session.coinsEarned+=8;session.dayBonus=true;toast("☀ Tagesziel erreicht! +60 XP · +8 Coins")
+ }
+ const fresh=awardBadges();if(fresh.length&&!session.dayBonus)toast("Auszeichnung: "+fresh.map(a=>a.name).join(" · "));
+ save();
+}
+function check(){
+ const c=current;if(!c||c.t.kind!=="closed"||c.phase!=="choose")return;
+ let s=c.s;
+ if(s.type==="fill"){c.answer=$("#fill")?.value??c.answer;if(!c.answer.trim()){const e=$("#taskError");if(e)e.textContent="Setze zuerst einen Ausdruck ein.";return}}
  if(s.type==="order"&&c.order.length!==s.pieces.length)return;
  if((s.type==="choice"||s.type==="judge")&&c.selected===null)return;
- c.passed=correctClosed(c);c.checked=true;render();
-}
-function closedFeedback(c){
- if(!c.checked)return "";
- const s=c.s,solution=s.type==="order"?s.pieces.join(" "):s.answer;
- return '<div class="feedback '+(c.passed?"":"incorrect-feedback")+'" role="status"><h3>'+(c.passed?"✓ Richtig! +20 XP beim Abschluss":"Nicht ganz richtig. +5 XP für die Bearbeitung")+'</h3><p><strong>'+ (c.passed?"Lösung":"Richtige Lösung") +':</strong> '+esc(solution)+'</p><p><strong>Sprachlicher Hinweis:</strong> '+esc(s.why)+'</p>'+(!c.passed?'<p class="notice">Diese Aufgabe wird automatisch für dein Fehlertraining vorgemerkt.</p>':'')+'<button class="primary" data-action="closedNext">'+(session.i+1===session.tasks.length?"Ergebnis anzeigen":"Weiter zur nächsten Aufgabe →")+'</button></div>';
-}
-function renderClosedPlay(){
- const c=current,s=c.s,info=mode(c.m),w=world(s.w),n=session.i+1;
- let html='<div class="session"><div class="taskhead"><button class="ghost small" data-nav="modes">← Beenden</button><strong>'+esc(session.name)+'</strong><span style="color:var(--gold);font-weight:800">★ '+session.xp+' XP</span></div><div class="row space" style="margin:13px 0 7px"><span class="muted">Aufgabe '+n+' von '+session.tasks.length+'</span><span class="muted">'+esc(w.name)+'</span></div><div class="mission-steps">'+session.tasks.map((t,i)=>'<span class="'+(isClosed(t.m)?"step-closed":"step-open")+(i<n-1?" complete":i===n-1?" current":"")+'" title="'+(isClosed(t.m)?"Eindeutige Aufgabe":"Produktive Aufgabe")+'"></span>').join("")+'</div><div class="panel task-panel"><div class="row"><span class="tile-icon" style="--tone:'+info.color+'">'+info.icon+'</span><div><strong>'+esc(info.name)+'</strong><div class="muted">Eindeutig lösbar · Automatische Auswertung</div></div></div>'+(s.chart?chartContext(charts.find(ch=>ch.id===s.chart)):s.context?'<div class="context"><div class="label">Ausgangssituation</div><p>'+esc(s.context)+'</p></div>':"")+'<h2 class="question">'+esc(s.question)+'</h2>';
- if(s.type==="order"){
-  html+='<div class="label">'+(s.m==="c-order"?"Dein Text":"Dein Satz")+' · Bausteine antippen, um sie zu entfernen</div><div class="puzzle '+(s.m==="c-order"?"text-puzzle":"")+'">'+(c.order.length?c.order.map((v,i)=>'<button class="piece" data-c-remove="'+v+'" '+(c.checked?"disabled":"")+'>'+(s.m==="c-order"?"<span class='order-index'>"+(i+1)+".</span> ":"")+esc(s.pieces[v])+'</button>').join(""):'<small>Wähle die Bausteine unten.</small>')+'</div><div class="answer-row '+(s.m==="c-order"?"text-puzzle":"")+'">'+c.bank.filter(b=>!c.order.includes(b.i)).map(b=>'<button class="piece" data-c-piece="'+b.i+'" '+(c.checked?"disabled":"")+'>'+esc(b.v)+'</button>').join("")+'</div>';
-  if(!c.checked)html+='<div class="row"><button class="primary" data-action="closedCheck" '+(c.order.length!==s.pieces.length?"disabled":"")+'>Reihenfolge prüfen</button><button class="secondary" data-action="closedReset">Neu ordnen</button></div>';
- }else if(s.type==="fill"){
-  html+='<div class="help"><div class="label">Wortbank · genau ein Wort einsetzen</div>'+s.bank.map(w=>'<button class="word word-choice" data-c-word="'+esc(w)+'" '+(c.checked?"disabled":"")+'>'+esc(w)+'</button>').join("")+'</div><label class="field" for="closedAnswer">Fehlendes Wort<input id="closedAnswer" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="40" value="'+esc(c.answer)+'" '+(c.checked?"disabled":"")+' placeholder="Präposition eingeben …"></label><p class="error" id="closedError" role="alert"></p>';
-  if(!c.checked)html+='<button class="primary" style="margin-top:12px" data-action="closedCheck">Antwort prüfen</button>';
+ c.correct=correctClosed(c);c.phase="review";
+ let earned=c.correct?20:3,coins=c.correct?2:0,bonus=0;
+ const st=data.skills[s.m]||{total:0,right:0};st.total++;if(c.correct)st.right++;data.skills[s.m]=st;
+ if(c.correct){
+  session.right++;session.combo++;session.maxCombo=Math.max(session.maxCombo,session.combo);data.bestCombo=Math.max(data.bestCombo,session.combo);
+  if([3,5,7,10].includes(session.combo)){bonus=10;coins+=2;earned+=bonus}
+  session.score+=100+Math.min(4,session.combo-1)*10;
+  data.mistakes=data.mistakes.filter(x=>x!==s.id);
  }else{
-  html+='<div class="options" role="group" aria-label="Antwort auswählen">'+c.options.map((o,i)=>'<button class="option '+(c.checked&&o===s.answer?"correct":c.checked&&c.selected===i?"wrong":c.selected===i?"chosen":"")+'" data-c-option="'+i+'" aria-pressed="'+(c.selected===i)+'" '+(c.checked?"disabled":"")+'><span>'+String.fromCharCode(65+i)+'</span><span>'+esc(o)+'</span></button>').join("")+'</div>';
-  if(!c.checked)html+='<button class="primary" data-action="closedCheck" '+(c.selected===null?"disabled":"")+'>Antwort prüfen</button>';
+  session.wrong++;session.combo=0;if(!data.mistakes.includes(s.id))data.mistakes.push(s.id);
+  session.review.push({id:s.id,question:s.question,solution:s.type==="order"?s.pieces.join(" "):s.answer,why:s.why,m:s.m});
  }
- return html+closedFeedback(c)+'</div></div>';
+ c.earned=earned;c.bonus=bonus;c.credited=true;session.answers.push({status:c.correct?"success":"fail"});session.done++;
+ markSeen(s.id);creditActivity({right:c.correct,closed:true,earned,coins});render();
 }
-function commitClosed(){
- const c=current;if(!c||!isClosed(c.m)||!c.checked||c.committed)return;
- c.committed=true;const earned=c.passed?mode(c.m).xp:5;
- const st=data.closedStats[c.m]||{total:0,correct:0};st.total++;if(c.passed)st.correct++;data.closedStats[c.m]=st;data.closedTotal++;if(c.passed)data.closedCorrect++;
- if(c.passed){data.mistakes=data.mistakes.filter(id=>id!==c.s.id)}else if(!data.mistakes.includes(c.s.id)){data.mistakes.push(c.s.id)}
- session.closedN++;if(c.passed)session.closedCorrect++;
- session.review.push({m:c.m,id:c.s.id,w:c.s.w,title:c.s.title,question:c.s.question,correct:c.passed,solution:c.s.type==="order"?c.s.pieces.join(" "):c.s.answer,why:c.s.why});
- applyCompletion(earned);
+function reviewOpen(){
+ const c=current;if(!c||c.t.kind!=="open"||c.phase!=="write")return;
+ c.answer=$("#answer")?.value??c.answer;const e=$("#taskError"),min=c.t.min;
+ if(recorder?.state==="recording"){if(e)e.textContent="Beende zuerst die Aufnahme.";return}
+ if(c.t.oral&&!c.spoken&&sentenceCount(c.answer)<min){if(e)e.textContent="Sprich deine Erklärung zuerst oder notiere vollständige Sätze.";return}
+ if(!c.t.oral&&sentenceCount(c.answer)<min){if(e)e.textContent="Schreibe mindestens "+min+" erkennbare Sätze mit Schlusszeichen. Formuliere den Zusammenhang in eigenen Worten.";return}
+ c.phase="review";c.self=[];render();const el=document.querySelector(".feedback");el?.scrollIntoView?.({block:"nearest",behavior:"smooth"});
 }
-function handleClosed(d){
- if(!current||!isClosed(current.m))return false;
- let c=current;
- if(c.checked){if(d.action==="closedNext")commitClosed();return true}
- if(d.cOption!==undefined){c.selected=Number(d.cOption);render();return true}
- if(d.cWord!==undefined){c.answer=d.cWord;render();$("#closedAnswer")?.focus();return true}
- if(d.cPiece!==undefined){let i=Number(d.cPiece);if(!c.order.includes(i))c.order.push(i);render();return true}
- if(d.cRemove!==undefined){c.order=c.order.filter(i=>i!==Number(d.cRemove));render();return true}
- if(d.action==="closedReset"){c.order=[];render();return true}
- if(d.action==="closedCheck"){checkClosed();return true}
- return true;
+function finishOpen(){
+ const c=current;if(!c||c.t.kind!=="open"||c.phase!=="review"||c.credited)return;
+ if(!c.self.includes(0)){const e=$("#selfError");if(e)e.textContent="Prüfe und bestätige, dass du vollständige Sätze verwendet hast.";return}
+ if(!c.t.oral&&sentenceCount(c.answer)<c.t.min){const e=$("#selfError");if(e)e.textContent="Ergänze deine Antwort auf mindestens "+c.t.min+" vollständige Sätze.";return}
+ let earned=20+Math.round(10*c.self.length/3);
+ c.credited=true;session.open++;session.done++;session.answers.push({status:"open"});markSeen(c.s.id);
+ creditActivity({closed:false,earned,coins:1});advance();
 }
-function finishTask(){
- const c=current;if(!c.feedback)return;const err=$("#finishError");
- if(c.m!=="oral"&&sentenceCount(c.answer)<minSentences(c)){if(err)err.textContent="Ergänze deine Antwort auf mindestens "+minSentences(c)+" erkennbare Sätze mit Schlusszeichen. Nutze anschließend erneut den Formulierungscheck.";return}
- if(!c.self.includes(2)){if(err)err.textContent="Überprüfe und bestätige im Selbstcheck, dass deine Sätze vollständig und zusammenhängend sind.";return}
- const m=mode(c.m),base=Math.round(m.xp*.6),earned=base+Math.round((m.xp-base)*c.self.length/3);
- session.openN++;applyCompletion(earned);
+function advance(){
+ const c=current;if(!c?.credited)return;
+ if(session.i+1<session.tasks.length){session.i++;initTask();render();window.scrollTo(0,0)}
+ else finishSession();
 }
-function applyCompletion(earned){
- const c=current;
- data.xp+=earned;data.done++;data.counts[c.m]=(data.counts[c.m]||0)+1;data.worldCounts[c.s.w]=(data.worldCounts[c.s.w]||0)+1;
- const list=data.seen[c.m]||[];if(!list.includes(c.s.id))list.push(c.s.id);if(list.length>=pool(c.m,"all").length)list.length=0;data.seen[c.m]=list;
- const today=dateKey();if(data.lastDate!==today){let d=new Date();d.setDate(d.getDate()-1);const prev=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");data.streak=data.lastDate===prev?data.streak+1:1;data.lastDate=today}
- session.xp+=earned;session.done++;
- if(session.i+1===session.tasks.length){
-  if(session.mode==="daily"&&data.dailyDate!==today){data.dailyDate=today;data.xp+=40;session.xp+=40;session.bonus=true}
-  data.history.push({name:session.name,n:session.done,xp:session.xp,date:today,closedN:session.closedN,correct:session.closedCorrect,openN:session.openN});if(data.history.length>100)data.history.shift();
-  save();cleanupAudio();current=null;page="result";render();window.scrollTo(0,0)
- }else{save();session.i++;initTask();render();window.scrollTo(0,0);toast("+"+earned+" XP · Aufgabe abgeschlossen")}
+function finishSession(){
+ const s=session;if(!s||s.finished)return;
+ s.finished=true;s.seconds=Math.max(1,Math.round((Date.now()-s.started)/1000));
+ const closed=s.right+s.wrong;
+ if(closed===7&&s.right===7&&s.open===3)data.perfect++;
+ if(s.kind==="quest"){
+  const q=s.quest;data.runs[q.id]=(data.runs[q.id]||0)+1;data.questsFinished++;
+  const n=s.open===3&&s.right>=q.required?(s.right===7&&s.jokers===0?3:s.right>=6?2:1):0;
+  s.stars=n;s.previousStars=questStars(q.id);
+  if(n>s.previousStars){const gain=n-s.previousStars;data.stars[q.id]=n;const bonus=20*gain,coins=4*gain;data.xp+=bonus;data.coins+=coins;s.xp+=bonus;s.coinsEarned+=coins;s.newStars=gain}
+ }
+ if(s.kind==="record"){
+  const old=data.best[s.filter],candidate={score:s.score,seconds:s.seconds,correct:s.right,date:today()};
+  if(!old||candidate.score>old.score||candidate.score===old.score&&candidate.seconds<old.seconds){data.best[s.filter]=candidate;s.newRecord=true}
+ }
+ awardBadges();
+ data.history.push({kind:s.kind,name:s.name,focus:s.filter,subject:s.focus,score:s.score,seconds:s.seconds,correct:s.right,closed,open:s.open,xp:s.xp,date:today(),stars:s.stars||0});
+ if(data.history.length>120)data.history.shift();
+ save();cleanupAudio();page="result";current=null;render();window.scrollTo(0,0);
 }
+function resultCell(value,label){return '<div class="score-cell"><strong>'+value+'</strong><small>'+esc(label)+'</small></div>'}
 function renderResult(){
- const s=session,miss=s.review.filter(r=>!r.correct);
- return '<div class="session"><div class="panel result"><div class="tile-icon" style="--tone:#967042;margin:0 auto;width:65px;height:65px;font-size:33px">★</div><h1 style="margin-top:17px">Mission abgeschlossen!</h1><div class="big">+'+s.xp+' XP</div><p>'+s.done+' von '+s.tasks.length+' Aufgaben bearbeitet.</p><div class="result-stats">'+(s.closedN?'<div><strong>'+s.closedCorrect+' / '+s.closedN+'</strong><small>Eindeutige Aufgaben richtig</small></div>':'')+(s.openN?'<div><strong>'+s.openN+'</strong><small>Produktive Aufgaben abgeschlossen</small></div>':'')+'</div><p class="muted" style="margin:8px 0 22px">'+(s.bonus?"Tagesmissionsbonus: 40 XP. ":"")+(storageOK?"Dein Fortschritt wurde lokal gespeichert.":"Dein Fortschritt wurde für diese Sitzung erfasst.")+'</p><div class="row"><button class="primary" data-start="'+s.mode+'">Neue Runde</button><button class="secondary" data-nav="home">Zum Start</button><button class="ghost" data-nav="profile">Mein Fortschritt</button></div></div>'+(miss.length?'<div class="panel section"><div class="row space"><h2>Aus Fehlern lernen</h2><button class="secondary" data-start="mistakes">Fehler wiederholen</button></div>'+miss.map(r=>'<details class="review-item"><summary><strong>'+esc(mode(r.m).name)+'</strong> · '+esc(world(r.w).name)+'</summary><p>'+esc(r.question)+'</p><p><strong>Lösung:</strong> '+esc(r.solution)+'</p><p>'+esc(r.why)+'</p></details>').join("")+'</div>':'')+'</div>';
+ const s=session,closed=s.right+s.wrong,isQuest=s.kind==="quest",passed=s.stars>0,record=s.kind==="record";
+ let head=isQuest?(passed?"Mission bestanden!":"Mission abgeschlossen"):record?(s.newRecord?"Neuer persönlicher Rekord!":"Rekordjagd abgeschlossen"):"Runde abgeschlossen!";
+ let sub=isQuest?(passed?(s.newStars?"Du hast "+s.newStars+" neue"+(s.newStars===1?"n Stern":" Sterne")+" verdient.":"Dein Bestwert bleibt gespeichert."):"Für den nächsten Stern brauchst du mindestens "+s.quest.required+" richtige Lösungen und drei bearbeitete Erklärungen."):record?(s.previousBest?"Bisheriger Bestwert: "+s.previousBest.score+" Punkte.":"Dein erster Bestwert ist gespeichert."):"Du hast "+s.done+" Aufgaben bearbeitet.";
+ let cells=record?resultCell(s.score,"Punkte")+resultCell(s.right+"/"+closed,"Richtig")+resultCell(clock(s.seconds),"Dauer"):resultCell("+"+s.xp,"Erfahrungspunkte")+resultCell(closed?s.right+"/"+closed:s.open,closed?"Richtig":"Erklärungen")+resultCell("+"+s.coinsEarned,"Coins verdient");
+ const idx=isQuest?questIndex(s.quest.id):-1,next=isQuest&&passed&&idx+1<QUESTS.length&&unlocked(idx+1)?QUESTS[idx+1]:null;
+ return '<div class="session"><div class="panel result"><div class="result-icon">'+(record?"★":passed?"♛":isQuest?"↻":"✓")+'</div><h1>'+esc(head)+'</h1>'+(isQuest?starsHTML(s.stars):"")+'<p class="muted">'+esc(sub)+'</p><div class="score-grid">'+cells+'</div><div class="row" style="justify-content:center;gap:12px"><small>⚡ Beste Serie: '+s.maxCombo+'</small>'+(s.open?'<small>'+s.open+' eigene Erklärungen</small>':"")+(s.jokers?'<small>'+s.jokers+' Joker</small>':"")+'</div>'+(s.dayBonus?'<p style="color:var(--gold);font-weight:850">☀ Tagesziel erreicht · 60 XP + 8 Coins</p>':"")+(s.newStars?'<p class="caption">Neue Sterne: +'+20*s.newStars+' XP · +'+4*s.newStars+' Coins</p>':"")+(s.badges.length?'<div class="help"><strong>Neue Auszeichnungen</strong><p>'+s.badges.map(id=>esc(ACH.find(a=>a.id===id)?.name)).join(" · ")+'</p></div>':"")+'<div class="row end-buttons">'+(next?'<button class="primary" data-quest="'+next.id+'">Nächste Mission →</button>':'<button class="primary" data-act="again" '+(s.kind==="mistakes"&&!data.mistakes.length?"disabled":"")+'>'+(isQuest&&!passed?"Mission wiederholen":record?"Rekord erneut angreifen":"Erneut spielen")+'</button>')+(next?'<button class="secondary" data-act="again">Sterne verbessern</button>':"")+'<button class="ghost" data-nav="home">Zum Spielpfad</button></div><p class="caption">'+(storageOK?"Spielstand lokal gespeichert.":"Der lokale Speicher ist nicht verfügbar.")+'</p></div>'+(s.review.length?'<section class="section panel"><div class="row spread"><h2>Deine Lernchancen</h2><button class="secondary small" data-act="mistakes">Fehlertraining</button></div><p class="caption" style="margin:6px 0 12px">Löse die vorgemerkten Aufgaben später erneut.</p>'+s.review.map(r=>'<details class="review-item"><summary>'+esc(skill(r.m).name)+'</summary><p>'+esc(r.question)+'</p><p><strong>Lösung:</strong> '+esc(r.solution)+'</p><p>'+esc(r.why)+'</p></details>').join("")+'</section>':"")+'</div>';
 }
-
-document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.id==="closedAnswer"&&current&&isClosed(current.m)&&!current.checked){e.preventDefault();checkClosed()}});
-document.addEventListener("input",e=>{if(e.target.id==="closedAnswer"&&current&&isClosed(current.m)){current.answer=e.target.value;return}if(e.target.id==="answer"){updateAnswer();if(current?.feedback){current.feedback=false;current.model=false;current.self=[];document.querySelector(".feedback")?.remove();const b=document.querySelector('[data-action="feedback"]');if(b)b.textContent="Antwort prüfen"}}});
-document.addEventListener("change",e=>{if(e.target.matches("[data-check]")&&current){let i=Number(e.target.dataset.check);current.self=e.target.checked?[...new Set([...current.self,i])]:current.self.filter(x=>x!==i)}});
-document.addEventListener("click",e=>{let b=e.target.closest("button");if(!b||b.disabled)return;let d=b.dataset;
-if(d.tab){trainingTab=d.tab;if(page==="modes")render();else navigate("modes");return}if(d.nav){navigate(d.nav);return}if(d.world){data.focus=d.world;save();navigate("modes");return}if(d.start){start(d.start);return}if(d.action==="theme"){data.theme=data.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=data.theme;save();return}if(d.action==="reset"){if(confirm("Möchtest du alle XP, Rekorde und Lernfortschritte in diesem Browser löschen?")){data={...defaults(),theme:data.theme};save();render();toast("Fortschritt gelöscht.")}return}if(page!=="play"||!current)return;if(handleClosed(d))return;let c=current;updateAnswer();
-if(d.help){c.help=d.help;render();return}
-if(d.piece!==undefined){c.order.push(Number(d.piece));c.checked=false;render();return}
-if(d.remove!==undefined){c.order=c.order.filter(i=>i!==Number(d.remove));c.checked=false;render();return}
-if(d.option!==undefined&&c.selected===null){c.selected=Number(d.option);render();return}
-switch(d.action){case "puzzleCheck":c.checked=true;c.passed=c.order.every((v,i)=>v===i);render();break;case "puzzleReset":c.order=[];c.checked=false;render();break;case "toWrite":c.phase="write";render();break;case "feedback":if(c.m==="oral"&&!c.spoken&&wordCount(c.answer)<5){$("#inputError").textContent="Sprich zuerst deine Erklärung ein oder übe ohne Aufnahme.";return}if(c.m!=="oral"&&wordCount(c.answer)<5){$("#inputError").textContent="Verfasse zunächst eine eigene Antwort mit mindestens fünf Wörtern.";return}if(recorder?.state==="recording"){toast("Bitte beende zuerst die Aufnahme.");return}c.feedback=true;c.attempts++;c.self=[];render();document.querySelector(".feedback")?.scrollIntoView({block:"nearest",behavior:"smooth"});break;case "model":c.model=!c.model;render();break;case "revise":c.feedback=false;c.model=false;c.self=[];render();$("#answer")?.focus();break;case "finish":finishTask();break;case "record":record();break;case "spoken":if(recorder?.state==="recording"){toast("Bitte beende zuerst die Aufnahme.");return}c.spoken=true;render();toast("Mündliche Übung markiert.");break}
+// ---------- Optional local-only voice recording ----------
+function cleanupAudio(){recordingToken++;pendingAudio=false;clearInterval(ticker);ticker=null;if(recorder&&recorder.state==="recording"){recorder.onstop=null;try{recorder.stop()}catch(e){}}if(stream)stream.getTracks().forEach(t=>t.stop());stream=null;recorder=null;if(audioURL){URL.revokeObjectURL(audioURL);audioURL=null}recSeconds=0}
+async function recordVoice(){
+ if(pendingAudio)return;
+ if(recorder?.state==="recording"){recorder.stop();return}
+ if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder){toast("Aufnahme nicht verfügbar. Du kannst ohne Aufnahme sprechen.");return}
+ const token=++recordingToken;pendingAudio=true;
+ try{
+  const acquired=await navigator.mediaDevices.getUserMedia({audio:true});
+  if(token!==recordingToken||page!=="play"||!current?.t.oral||current.phase!=="write"){acquired.getTracks().forEach(t=>t.stop());return}
+  stream=acquired;let chunks=[];recorder=new MediaRecorder(stream);
+  recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};
+  recorder.onstop=()=>{if(token!==recordingToken)return;clearInterval(ticker);stream?.getTracks().forEach(t=>t.stop());stream=null;if(audioURL)URL.revokeObjectURL(audioURL);audioURL=URL.createObjectURL(new Blob(chunks,{type:recorder.mimeType||"audio/webm"}));current.spoken=true;render()};
+  recorder.start();recSeconds=0;render();
+  ticker=setInterval(()=>{recSeconds++;if($("#recTime"))$("#recTime").textContent=clock(recSeconds);if(recSeconds>=120&&recorder?.state==="recording")recorder.stop()},1000);
+ }catch(e){if(token===recordingToken){stream?.getTracks().forEach(t=>t.stop());stream=null;recorder=null;toast("Mikrofon nicht verfügbar oder Berechtigung verweigert.")}}
+ finally{if(token===recordingToken)pendingAudio=false}
+}
+function setAnswerFromDOM(){if(!current)return;const el=current.t.kind==="open"?$("#answer"):current.s.type==="fill"?$("#fill"):null;if(el)current.answer=el.value}
+function render(){
+ updateTop();const f={home:renderHome,training:renderTraining,records:renderRecords,profile:renderProfile,play:renderPlay,result:renderResult}[page];$("#app").innerHTML=f();
+ const focus=$("#focus");if(focus){focus.value=data.focus;focus.onchange=()=>{data.focus=focus.value;save();render()}}
+ const len=$("#length");if(len){len.value=String(data.length);len.onchange=()=>{data.length=Number(len.value);save();render()}}
+ const help=$("#defaultHelp");if(help){help.value=data.help;help.onchange=()=>{data.help=help.value;save()}}
+}
+document.addEventListener("toggle",e=>{const el=e.target;if(el.dataset?.chapter){if(el.open)trainingOpen.add(el.dataset.chapter);else trainingOpen.delete(el.dataset.chapter)}},true);
+document.addEventListener("input",e=>{
+ if(page!=="play"||!current)return;
+ if(e.target.id==="fill"){current.answer=e.target.value;const b=document.querySelector('[data-act="check"]');if(b)b.disabled=!current.answer.trim()}
+ else if(e.target.id==="answer"){current.answer=e.target.value;const wc=$("#wordCounter");if(wc)wc.textContent=wordCount(current.answer)+" Wörter"}
 });
-render();
+document.addEventListener("change",e=>{if(e.target.dataset?.self!==undefined&&current?.t.kind==="open"&&current.phase==="review"){const n=Number(e.target.dataset.self);current.self=e.target.checked?[...new Set([...current.self,n])]:current.self.filter(x=>x!==n)}});
+document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.id==="fill"&&current?.phase==="choose"){e.preventDefault();check()}});
+document.addEventListener("click",e=>{
+ const b=e.target.closest?.("button");if(!b||b.disabled)return;const d=b.dataset;
+ if(d.nav){setPage(d.nav);return}
+ if(d.quest){startQuest(d.quest);return}
+ if(d.skill){startSkill(d.skill);return}
+ if(d.act==="theme"){data.theme=data.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=data.theme;save();if(page==="profile")render();return}
+ if(d.act==="reset"){if(confirm("Alle Sterne, XP, Coins, Auszeichnungen und Rekorde wirklich löschen?")){data={...defaults(),theme:data.theme};ensureDay();save();setPage("home",false)}return}
+ if(d.act==="daily"){startMixed("daily");return}if(d.act==="mixed"){startMixed();return}if(d.act==="record"){startRecord();return}if(d.act==="mistakes"){startMistakes();return}if(d.act==="oral"){startOpen(true);return}if(d.act==="written"){startOpen(false);return}
+ if(d.act==="again"){const prev=session;restart(prev);return}
+ if(page!=="play"||!current)return;
+ setAnswerFromDOM();const c=current;
+ if(c.t.kind==="closed"){
+  if(d.act==="next"&&c.phase==="review"){advance();return}
+  if(c.phase!=="choose")return;
+  if(d.option!==undefined&&!c.eliminated.includes(Number(d.option))){c.selected=Number(d.option);render();return}
+  if(d.piece!==undefined){const i=Number(d.piece);if(!c.order.includes(i))c.order.push(i);render();return}
+  if(d.remove!==undefined){c.order=c.order.filter(i=>i!==Number(d.remove));render();return}
+  if(d.word!==undefined){c.answer=d.word;render();$("#fill")?.focus();return}
+  if(d.act==="resetOrder"){c.order=[];render();return}
+  if(d.act==="hint"){showHint();return}
+  if(d.act==="check"){check();return}
+ }else{
+  if(d.help){c.help=d.help;render();return}
+  if(d.act==="review"){reviewOpen();return}
+  if(d.act==="revise"){c.phase="write";c.self=[];render();$("#answer")?.focus();return}
+  if(d.act==="finishOpen"){finishOpen();return}
+  if(d.act==="mic"){recordVoice();return}
+  if(d.act==="spoken"){if(recorder?.state==="recording"){toast("Beende zuerst die Aufnahme.");return}c.spoken=true;render();return}
+ }
+});
+try{render()}catch(error){console.error(error);document.querySelector("#app").innerHTML='<div class="panel"><h2>Beim Laden ist ein Fehler aufgetreten.</h2><p>Bitte lade die Seite neu. Wenn der Fehler erneut erscheint, teste sie in einem neuen privaten Browserfenster.</p></div>'}
+
 </script>
-</body></html>
+</body>
+</html>
